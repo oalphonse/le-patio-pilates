@@ -1,255 +1,539 @@
-# Textes du site Le Patio (numéros T)
+# Textes du site Le Patio
 
-Généré le 14/11 depuis les pages françaises. Le code complet à me donner est **page-T**, par exemple « 2-T07 ». Les pages anglaises (`en/`) reprennent les mêmes numéros précédés de EN.
+## 1 · Accueil  (/)
 
-**220 textes** au total sur les 6 pages. Les blocs des propositions A / B / C de la page Première séance n'ont pas encore de numéros.
+- 1-T01 : Ouverture le 1er février à Senlis · Première séance : une séance achetée, une séance offerte · Voir l'offre
+- 1-T02 : Votre nouveau studio de Pilates à Senlis
+- 1-T03 : Votre nouveau studio de Pilates à Senlis Prenez le temps de bien bouger.
+- 1-T04 : Cours tous niveaux Sans frais d'inscription Sans engagement
+- 1-T05 : Offre exclusive première séance
+- 1-T06 : Une séance achetée, une séance offerte.
+- 1-T07 : Réserver →
+- 1-T08 : Offre de bienvenue
+- 1-T09 : Une séance achetée, une séance offerte.
+- 1-T10 : 35 €, valables 3 semaines. Tous niveaux, sans engagement.
+- 1-T12 : Deux cours Reformer d'une heure 6 élèves maximum, accompagnés de bout en bout 0 € de frais d'inscription
+- 1-T13 : Réservez en ligne sur notre site ou l'application Le Patio, en quelques secondes.
+- 1-T14 : Le studio
+- 1-T15 : Un club à taille humaine, calme et lumineux.
+- 1-T16 : Six Reformers seulement, pour que chaque élève soit vu, corrigé et accompagné tout au long du cours.
+- 1-T17 : Débutant ou habitué, le Reformer s'adapte à votre corps : on progresse à son rythme, en toute sérénité.
+- 1-T18 : Les petites attentions qui changent tout.
+- 1-T19 : Vestiaires et douches
+- 1-T20 : Un vestiaire femmes, un vestiaire hommes, des douches à disposition et tout ce qui va avec.
+- 1-T21 : Parking et accès sécurisés
+- 1-T22 : Accès au studio sécurisé, parking privé avec six places dédiées aux élèves du studio, ainsi qu'un parking public en complément.
+- 1-T23 : Chaussettes sur place
+- 1-T24 : Les chaussettes antidérapantes sont un indispensable et sont obligatoires pour pratiquer le Pilates Reformer au Patio. Vous n'en avez pas ou les avez oubliées ? Pas de panique, vous en trouverez en vente sur place.
+- 1-T25 : Espace lounge
+- 1-T26 : Un espace dédié à la détente, avant ou après le cours, avec des boissons chaudes et froides à disposition.
+- 1-T27 : Les cours
+- 1-T28 : Le Pilates Reformer, en petit groupe.
+- 1-T30 : Durée : 1 heure. Tous niveaux. Six personnes maximum, pour un suivi attentif et personnalisé.
+- 1-T35 : Offre exclusive première séance
+- 1-T36 : Une séance achetée, une séance offerte.
+- 1-T37 : Réserver →
+- 1-T41 : Votre professeure
+- 1-T42 : Olivia
+- 1-T43 : Danseuse et patineuse pendant plus de vingt ans, j'ai fait du mouvement ma passion avant d'en faire mon métier. En cours, je vous guide avec précision et contrôle. Mon objectif ? Allier souplesse et renforcement pour favoriser la mobilité, avec un travail en profondeur et des exercices adaptés à votre corps, que vous soyez débutants ou plus avancés. Découvrir l'histoire du Patio →
+- 1-T44 : Planning
+- 1-T45 : 7 cours / jour, 5 jours / semaine
+- 1-T46 : Le matin, le soir ou entre midi et deux : choisissez le créneau qui vous convient le mieux.
+- 1-T47 : Voir le planning →
+- 1-T48 : Tarifs
+- 1-T49 : Choisissez votre formule.
+- 1-T50 : À la séance 35 € valable 2 semaines
+- 1-T51 : Forfaits dès 27 € la séance, sans engagement
+- 1-T52 : Abonnements dès 150 € par mois, engagement 6 mois
+- 1-T53 : Voir les tarifs →
+- 1-T54 : Infos pratiques
+- 1-T55 : Venir au studio, en toute simplicité.
+- 1-T58 : Adresse
+- 1-T59 : 43 avenue Félix Louat 60300 Senlis
+- 1-T60 : Horaires des cours
+- 1-T61 : Du lundi au vendredi, de 8h30 à 20h00 Samedi : créneaux bientôt annoncés
+- 1-T62 : Il est conseillé d'arriver 5 min avant le début de votre cours.
+- 1-T63 : Parking
+- 1-T64 : Parking privé avec six places dédiées aux élèves du studio, ainsi qu'un parking public en complément.
+- 1-T65 : Accès
+- 1-T66 : Accès au studio sécurisé. Les codes du parking et du studio vous sont envoyés à la réservation.
+- 1-T67 : Ils en parlent
+- 1-T68 : Ce que disent nos élèves.
+- 1-T70 : « [Avis client à venir : un extrait de deux ou trois lignes, choisi parmi les meilleurs commentaires.] »
+- 1-T71 : [Prénom N.] · avis Google
+- 1-T72 : « [Avis client à venir : un extrait de deux ou trois lignes, choisi parmi les meilleurs commentaires.] »
+- 1-T73 : [Prénom N.] · avis Google
+- 1-T74 : « [Avis client à venir : un extrait de deux ou trois lignes, choisi parmi les meilleurs commentaires.] »
+- 1-T75 : [Prénom N.] · avis Google
+- 1-T77 : L'application Le Patio
+- 1-T78 : Votre studio, dans votre poche.
+- 1-T79 : Téléchargez l'application Le Patio pour réserver vos cours où que vous soyez, en quelques secondes.
+- 1-T80 : Réservez et annulez vos cours en quelques secondes Consultez le planning à jour en temps réel Suivez vos séances et le solde de votre forfait Recevez un rappel avant chacun de vos cours
+- 1-T82 : 9:41
+- 1-T84 : Bonjour Camille, prête pour votre séance ?
+- 1-T85 : CETTE SEMAINE
+- 1-T86 : Jeudi · 17h45 Réserver
+- 1-T87 : Vendredi · 13h00 Réserver
+- 1-T91 : Votre première séance vous attend.
+- 1-T92 : Ouverture le 1er février · 43 avenue Félix Louat, Senlis Y aller →
+- 1-T93 : Questions fréquentes
+- 1-T94 : Je n'ai jamais fait de Reformer, est-ce pour moi ?
+- 1-T95 : Oui ! Au Patio, le Pilates, c'est pour tout le monde. Les cours sont ouverts à tous les niveaux et limités à six personnes : la professeure vous guide pas à pas et adapte les exercices à votre corps.
+- 1-T96 : Que dois-je apporter pour mon premier cours ?
+- 1-T97 : Une tenue souple et près du corps et, surtout, des chaussettes antidérapantes, obligatoires sur le Reformer. Si vous les oubliez, elles sont vendues sur place. Des vestiaires et des douches sont à votre disposition.
+- 1-T98 : Jusqu'à quand puis-je annuler un cours ?
+- 1-T99 : Vous pouvez annuler votre cours jusqu'à 24 h avant le début de la séance. Passé ce délai, tout cours réservé est dû, même si vous ne vous présentez pas. L'annulation se fait en quelques secondes depuis notre site ou l'application Le Patio.
+- 1-T100 : Enceinte, blessée ou en convalescence : puis-je pratiquer ?
+- 1-T101 : Parlez-en à votre médecin, puis prévenez-nous avant de réserver un cours. Les exercices peuvent être adaptés dans la plupart des cas.
+- 1-T102 : Comment accéder au studio et où me garer ?
+- 1-T103 : L'accès au studio est sécurisé. Les codes du parking et du studio vous sont envoyés à la réservation. Vous trouverez sur place un parking privé avec six places dédiées aux élèves du studio, ainsi qu'un parking public en complément.
+- 1-T104 : COMING SOON
+- 1-T105 : Le studio ouvre ses portes le 1er février à Senlis.
+- 1-T106 : -- jours -- heures -- minutes -- secondes
+- 1-T107 : Un e-mail à l'ouverture et les offres de lancement, rien de plus.
+- 1-T108 : C'est noté ✓ On vous écrit dès l'ouverture.
+- 1-T109 : 43 avenue Félix Louat 60300 Senlis Y aller →
+- 1-T110 : Contact
+- 1-T111 : Téléphone : à venir E-mail : à venir
+- 1-T112 : Nous suivre
+- 1-T113 : Réserver
+- 1-T114 : Tous les cours se réservent sur notre site ou l'application.
+- 1-T115 : Informations
+- 1-T116 : Navigation
+- 1-T117 : © Le Patio Pilates Club · Senlis
+- 1-T118 : Offre de bienvenue 2 séances pour le prix de 1
+- 1-T119 : Formée chez Polestar Pilates · diplômée d'un CQP ALS AGEE
+- 1-T120 : À 15 minutes de Chantilly, Chamant et Aumont-en-Halatte.
 
-## 1 · Accueil  (`/`)
+## 2 · Première séance  (/premiere-seance/)
 
-| Code | Texte |
-|---|---|
-| 1-T01 | Ouverture le 1er février à Senlis · Première séance : une séance achetée, une séance offerte · Voir l'offre |
-| 1-T02 | Studio de Pilates Reformer à Senlis |
-| 1-T03 | Studio de Pilates Reformer à Senlis Prenez le temps de bien bouger. |
-| 1-T04 | Aucune expérience nécessaire Sans engagement Chaussettes en vente sur place |
-| 1-T05 | Offre exclusive première séance |
-| 1-T06 | Une séance achetée, une séance offerte. |
-| 1-T07 | Réserver → |
-| 1-T08 | Offre de bienvenue |
-| 1-T09 | Votre première séance : deux séances pour 35 €. |
-| 1-T10 | Une séance achetée, une séance offerte, valables 3 semaines. Tous niveaux, sans engagement. |
-| 1-T11 | Ouverture le 1er février · 43 avenue Félix Louat, Senlis |
-| 1-T12 | Deux cours Reformer d'une heure 6 élèves maximum, accompagnés de bout en bout 0 € de frais d'inscription |
-| 1-T13 | Réservation en ligne sur notre site ou l'application Le Patio, en quelques secondes. |
-| 1-T14 | Le studio |
-| 1-T15 | Un club à taille humaine, pensé comme un patio : calme, lumineux, ouvert. |
-| 1-T16 | Six Reformers seulement, pour que chaque élève soit vu, corrigé et accompagné tout au long du cours. |
-| 1-T17 | Débutant ou habitué, le Reformer s'adapte à votre corps : on progresse à son rythme, sans jamais forcer. |
-| 1-T18 | Les petites attentions qui changent tout. |
-| 1-T19 | Vestiaires et douches |
-| 1-T20 | Un vestiaire femmes, un vestiaire hommes, et des douches. |
-| 1-T21 | Parking et accès sécurisés |
-| 1-T22 | Six places dans l'enceinte, ouvertes à tous, et un parking public à côté. |
-| 1-T23 | Chaussettes sur place |
-| 1-T24 | Antidérapantes et obligatoires : oubliées ? Elles sont vendues sur place. |
-| 1-T25 | Espace lounge |
-| 1-T26 | Canapé et fauteuils pour se détendre, avec des boissons à disposition. |
-| 1-T27 | Les cours |
-| 1-T28 | Le Reformer, en petit groupe. |
-| 1-T29 | Reformer small group |
-| 1-T30 | Durée : 1 heure. Niveau : tous niveaux. Six personnes au plus, pour un suivi attentif de chacun. |
-| 1-T31 | Votre première séance |
-| 1-T32 | Aucune expérience n'est nécessaire. Votre professeure vous présente le Reformer, ses ressorts et les positions de base avant de commencer, puis adapte chaque exercice à votre niveau. |
-| 1-T33 | Première fois |
-| 1-T34 | Nouveau au Reformer ? Commencez ici. |
-| 1-T35 | Choisissez un créneau |
-| 1-T36 | Dans le planning, du lundi au vendredi, de 8h30 à 19h. |
-| 1-T37 | Réservez votre première séance en ligne |
-| 1-T38 | 35 € pour deux séances. Les codes d'accès vous sont envoyés. |
-| 1-T39 | Arrivez 5 minutes avant |
-| 1-T40 | Tenue souple et chaussettes antidérapantes. On s'occupe du reste. |
-| 1-T41 | Votre professeure |
-| 1-T42 | Olivia Alphonse |
-| 1-T43 | Diplômée Polestar Pilates · CQP ALS, activités gymniques d'entretien et d'expression. [Parcours à compléter] Une approche précise et bienveillante, à l'écoute de chaque corps. |
-| 1-T44 | Planning |
-| 1-T45 | 7 cours / jour, du lundi au vendredi |
-| 1-T46 | Premier cours à 8h30, dernier à 19h. Cours d'1 heure, tous niveaux. |
-| 1-T47 | Voir le planning → |
-| 1-T48 | Tarifs |
-| 1-T49 | Choisissez la formule qui vous va. |
-| 1-T50 | À la séance35 €valable 2 semaines |
-| 1-T51 | Forfaitsdès 27 €la séance, de 5 à 30 séances |
-| 1-T52 | Abonnementsdès 150 €par mois, engagement 6 mois |
-| 1-T53 | Voir les tarifs → |
-| 1-T54 | Infos pratiques |
-| 1-T55 | Venir au studio, en toute simplicité. |
-| 1-T56 | Le Patio Pilates Club |
-| 1-T57 | [Carte Google Maps à intégrer] |
-| 1-T58 | Adresse |
-| 1-T59 | 43 avenue Félix Louat 60300 Senlis |
-| 1-T60 | Horaires des cours |
-| 1-T61 | Du lundi au vendredi, de 8h30 à 20h00 Samedi : créneaux bientôt annoncés |
-| 1-T62 | Il est conseillé d'arriver 5 min avant le début de votre cours. |
-| 1-T63 | Parking |
-| 1-T64 | Six places sécurisées dans l'enceinte, ouvertes à tous, et un parking public juste à côté. |
-| 1-T65 | Accès |
-| 1-T66 | Une barrière à code ferme l'enceinte. Les codes du parking et du studio vous sont envoyés à la réservation. |
-| 1-T67 | Ils en parlent |
-| 1-T68 | Ce que disent nos élèves. |
-| 1-T70 | « [Avis client à venir : un extrait de deux ou trois lignes, choisi parmi les meilleurs commentaires.] » |
-| 1-T71 | [Prénom N.] · avis Google |
-| 1-T72 | « [Avis client à venir : un extrait de deux ou trois lignes, choisi parmi les meilleurs commentaires.] » |
-| 1-T73 | [Prénom N.] · avis Google |
-| 1-T74 | « [Avis client à venir : un extrait de deux ou trois lignes, choisi parmi les meilleurs commentaires.] » |
-| 1-T75 | [Prénom N.] · avis Google |
-| 1-T77 | L'application Le Patio |
-| 1-T78 | Votre studio, dans votre poche. |
-| 1-T79 | Téléchargez l'application Le Patio pour réserver vos cours où que vous soyez, en quelques secondes. |
-| 1-T80 | Réservez et annulez vos cours en quelques secondes Consultez le planning à jour en temps réel Suivez vos séances et le solde de votre forfait Recevez un rappel avant chacun de vos cours |
-| 1-T81 | Application en préparation, disponible prochainement sur iPhone et Android. |
-| 1-T82 | 9:41 |
-| 1-T83 | Le Patio |
-| 1-T84 | Bonjour Camille, prête pour votre séance ? |
-| 1-T85 | CETTE SEMAINE |
-| 1-T86 | Jeudi · 17h45Réserver |
-| 1-T87 | Vendredi · 13h00Réserver |
-| 1-T88 | Suivez-nous |
-| 1-T89 | Découvrez la vie au studio. |
-| 1-T90 | Faites défiler pour découvrir le studio en images. |
-| 1-T91 | Votre première séance vous attend. |
-| 1-T92 | Ouverture le 1er février · 43 avenue Félix Louat, Senlis |
-| 1-T93 | Questions fréquentes |
-| 1-T94 | Je n'ai jamais fait de Reformer, est-ce pour moi ? |
-| 1-T95 | Oui. Les cours sont ouverts à tous les niveaux et limités à six personnes : la professeure vous guide pas à pas et adapte les ressorts à votre corps. |
-| 1-T96 | Que dois-je apporter pour mon premier cours ? |
-| 1-T97 | Une tenue souple et des chaussettes antidérapantes, obligatoires sur le Reformer. Si vous les oubliez, elles sont vendues sur place. Vestiaires et douches sont à votre disposition. |
-| 1-T98 | Jusqu'à quand puis-je annuler un cours ? |
-| 1-T99 | [Délai d'annulation à préciser.] L'annulation se fait en quelques secondes depuis notre site ou l'application Le Patio. |
-| 1-T100 | Enceinte, blessée ou en convalescence : puis-je pratiquer ? |
-| 1-T101 | Parlez-en à votre médecin, puis prévenez-nous avant le cours. Les exercices peuvent être adaptés. |
-| 1-T102 | Comment accéder au studio et où me garer ? |
-| 1-T103 | Six places sécurisées dans l'enceinte et un parking public juste à côté. Les codes d'accès vous sont envoyés à la réservation. |
-| 1-T104 | COMING SOON |
-| 1-T105 | Le studio ouvre ses portes le 1er février à Senlis. |
-| 1-T106 | --jours --heures --minutes --secondes |
-| 1-T107 | Un e-mail à l'ouverture et les offres de lancement, rien de plus. |
-| 1-T108 | C'est noté ✓ On vous écrit dès l'ouverture. |
-| 1-T109 | 43 avenue Félix Louat 60300 Senlis |
-| 1-T110 | Contact |
-| 1-T111 | Téléphone : à venir E-mail : à venir |
-| 1-T112 | Nous suivre |
-| 1-T113 | Réserver |
-| 1-T114 | Tous les cours se réservent sur notre site ou l'application. |
-| 1-T115 | Informations |
-| 1-T116 | Navigation |
-| 1-T117 | © Le Patio Pilates Club · Senlis |
-| 1-T118 | Première séance 2 séances pour 35 € |
-| 1-T119 | À quelques minutes du centre de Senlis, à une quinzaine de minutes en voiture de Chantilly, et tout près de Chamant, Courteuil et Aumont-en-Halatte. |
-| 1-T120 | Je viens de Chantilly ou des environs, est-ce loin ? |
-| 1-T121 | Non. Le studio est au 43 avenue Félix Louat à Senlis, à une quinzaine de minutes en voiture de Chantilly, avec six places de parking dans l'enceinte et un parking public juste à côté. Il est aussi facile d'accès depuis Chamant, Courteuil ou Aumont-en-Halatte. |
+- 2-T109 : 43 avenue Félix Louat 60300 Senlis Y aller →
+- 2-T110 : Contact
+- 2-T111 : Téléphone : à venir E-mail : à venir
+- 2-T112 : Nous suivre
+- 2-T113 : Réserver
+- 2-T114 : Tous les cours se réservent sur notre site ou l'application.
+- 2-T115 : Informations
+- 2-T116 : Navigation
+- 2-T117 : © Le Patio Pilates Club · Senlis
+- 2-A01 : Première fois au Reformer
+- 2-A02 : Tout savoir avant votre premier cours.
+- 2-A03 : Ce qu'il faut réserver, apporter et savoir pour arriver serein·e, de l'achat de l'offre jusqu'à votre deuxième séance.
+- 2-A04 : Offre première séance
+- 2-A05 : Une séance achetée, une séance offerte.
+- 2-A06 : Deux cours Reformer d'une heure
+- 2-A07 : Valables 3 semaines
+- 2-A08 : Sans engagement, 0 € de frais d'inscription
+- 2-A09 : Réservée aux nouveaux membres
+- 2-A10 : Avant de venir
+- 2-A11 : Prenez l'offre, puis votre créneau
+- 2-A12 : Achetez l'offre première séance Deux séances pour 35 € : une achetée, une offerte.
+- 2-A13 : Réservez sur le planning Du lundi au vendredi, de 8h30 à 20h. Tous les cours sont ouverts aux débutants.
+- 2-A14 : Recevez vos codes d'accès Les codes du parking et du studio vous sont envoyés à la réservation.
+- 2-A15 : Un empêchement ? Annulez en quelques secondes depuis le site ou l'application Le Patio. Jusqu'à 24 h avant le début de la séance ; passé ce délai, le cours est dû.
+- 2-A16 : Dans votre sac
+- 2-A17 : Deux choses suffisent
+- 2-A18 : Chaussettes antidérapantes Obligatoires Indispensables sur le Reformer. Oubliées ? Elles sont vendues sur place.
+- 2-A19 : Une tenue souple Dans laquelle vous bougez librement.
+- 2-A20 : Le jour J
+- 2-A21 : Arrivez 5 minutes avant
+- 2-A22 : 5 minutes d'avance Le temps de vous installer sereinement avant le début du cours.
+- 2-A23 : 43 avenue Félix Louat, Senlis Y aller → À une quinzaine de minutes en voiture de Chantilly.
+- 2-A24 : Parking Six places sécurisées dans l'enceinte (barrière à code) et un parking public juste à côté.
+- 2-A25 : Vestiaires et douches À votre disposition avant et après le cours.
+- 2-A26 : Pendant le cours
+- 2-A27 : Une heure, six élèves maximum
+- 2-A28 : Guidé·e pas à pas Cours tous niveaux : la professeure vous accompagne et règle les ressorts selon votre corps.
+- 2-A29 : Enceinte, blessé·e ou en convalescence ? Parlez-en à votre médecin, puis prévenez-nous avant le cours : les exercices peuvent être adaptés.
+- 2-A30 : Après
+- 2-A31 : Votre deuxième séance vous attend
+- 2-A32 : La séance offerte Réservez-la quand vous voulez dans les 3 semaines.
 
-## 2 · Première séance  (`/premiere-seance/`)
+## 11 · Les cours  (/cours/)
 
-| Code | Texte |
-|---|---|
-| 2-T01 | Première fois |
-| 2-T02 | Nouveau au Reformer ? Commencez ici. |
-| 2-T03 | 1 |
-| 2-T04 | Choisissez un créneau |
-| 2-T05 | Dans le planning, du lundi au vendredi, de 8h30 à 19h. |
-| 2-T06 | 2 |
-| 2-T07 | Réservez votre première séance |
-| 2-T08 | 35 € pour deux séances. Les codes d'accès vous sont envoyés. |
-| 2-T09 | 3 |
-| 2-T10 | Arrivez 5 minutes avant |
-| 2-T11 | Tenue souple et chaussettes antidérapantes. On s'occupe du reste. |
-| 2-T12 | Tenue souple Chaussettes antidérapantes 5 minutes d'avance |
-| 2-T13 | Prête ou prêt pour votre première séance ? |
-| 2-T14 | Deux séances pour 35 € · 43 avenue Félix Louat, Senlis |
-| 2-T15 | © Le Patio Pilates Club · Senlis |
+- 11-T01 : Les cours
+- 11-T02 : Le Pilates Reformer, en petit groupe.
+- 11-T03 : Une heure sur le Reformer, à six au plus, guidé·e du début à la fin. Voici comment se passe un cours au Patio.
+- 11-T07 : Pendant l'heure
+- 11-T08 : Le déroulé d'un cours
+- 11-T09 : Chaque cours est différent, mais il suit toujours le même fil : on s'installe, on s'échauffe, on travaille, puis on relâche.
+- 11-T10 : À six au plus
+- 11-T11 : Un cours collectif, un suivi personnel
+- 11-T12 : Six Reformers seulement : la professeure voit chacun et chacune, corrige les placements et adapte les exercices à votre corps, tout au long du cours.
+- 11-T13 : À savoir
+- 11-T14 : Avant de venir
+- 11-T15 : Envie d'essayer ?
+- 11-T16 : Offre de bienvenue : 2 séances pour le prix de 1.
+- 11-T109 : 43 avenue Félix Louat 60300 Senlis Y aller →
+- 11-T110 : Contact
+- 11-T111 : Téléphone : à venir E-mail : à venir
+- 11-T112 : Nous suivre
+- 11-T113 : Réserver
+- 11-T114 : Tous les cours se réservent sur notre site ou l'application.
+- 11-T115 : Informations
+- 11-T116 : Navigation
+- 11-T117 : © Le Patio Pilates Club · Senlis
+- 11-A01 : La machine
+- 11-A02 : Le Reformer, comment ça marche ?
+- 11-A03 : Le Reformer est un lit de Pilates : un chariot qui coulisse sur des rails, retenu par des ressorts. Chaque mouvement se fait contre leur résistance, qui aide autant qu'elle fait travailler.
+- 11-A04 : 1 Le chariot Il glisse sous vous : chaque mouvement demande contrôle et précision, sans à-coups.
+- 11-A05 : 2 Les ressorts Ils règlent la résistance. La professeure les ajuste pour chacune et chacun, selon le niveau et l'exercice.
+- 11-A06 : 3 La barre On y pose les pieds ou les mains. Son inclinaison se règle selon l'exercice et la taille de chacun.
+- 11-A07 : 4 Les sangles Mains ou pieds dans les sangles, on tire en douceur et avec contrôle.
+- 11-A08 : On s'installe
+- 11-A09 : Arrivez 5 minutes avant. La professeure vous accueille, vous montre votre Reformer et le règle avec vous.
+- 11-A10 : L'échauffement
+- 11-A11 : Respiration, mobilisation de la colonne, mise en route du centre du corps : on prépare le corps en douceur.
+- 11-A12 : Le travail
+- 11-A13 : Des enchaînements pour les jambes, les bras, le centre et le dos. Les ressorts changent selon les exercices, et chaque mouvement peut être adapté.
+- 11-A14 : Le retour au calme
+- 11-A15 : Étirements et relâchement : vous repartez délié·e, détendu·e, et le corps bien éveillé.
+- 11-A16 : Débutant·e ?
+- 11-A17 : Tous les créneaux sont ouverts aux débutants. On vous guide pas à pas, sans jamais forcer : vous progressez à votre rythme.
+- 11-A18 : Habitué·e ?
+- 11-A19 : Les ressorts et les variantes font évoluer chaque exercice : le Reformer reste exigeant, quel que soit votre niveau.
+- 11-A20 : Enceinte, blessé·e ou en convalescence ?
+- 11-A21 : Parlez-en à votre médecin, puis prévenez-nous avant de réserver : les exercices peuvent être adaptés dans la plupart des cas.
+- 11-A22 : Chaussettes antidérapantes
+- 11-A23 : Obligatoires sur le Reformer, avec une tenue souple et près du corps. Oubliées ? Elles sont vendues sur place.
+- 11-A24 : Vestiaires et douches
+- 11-A25 : À votre disposition avant et après le cours.
+- 11-A26 : Réservation et annulation
+- 11-A27 : Réservez sur le planning ou dans l'application. Annulation jusqu'à 24 h avant le début de la séance ; passé ce délai, le cours est dû.
 
-## 3 · Planning  (`/planning/`)
+## 3 · Planning  (/planning/)
 
-| Code | Texte |
-|---|---|
-| 3-T01 | Planning des cours |
-| 3-T02 | Sept créneaux par jour, du lundi au vendredi. |
-| 3-T03 | Tous les créneaux : Reformer, 1 h, tous niveaux. Réservation en ligne sur notre site ou l'application Le Patio. |
-| 3-T04 | 8h30 – 20h |
-| 3-T05 | du lundi au vendredi |
-| 3-T06 | 1 h |
-| 3-T07 | par cours, tous niveaux |
-| 3-T08 | 6 places |
-| 3-T09 | par cours, pas une de plus |
-| 3-T10 | Samedi |
-| 3-T11 | créneaux bientôt annoncés |
-| 3-T12 | Cliquez sur un créneau pour réserver votre séance. |
-| 3-T13 | Aujourd'hui |
-| 3-T30 | Arrivez 5 minutes avant |
-| 3-T31 | Le temps de vous installer et de régler votre Reformer. |
-| 3-T32 | Réservez et annulez en ligne |
-| 3-T33 | Depuis le site ou l'application, en quelques secondes. |
-| 3-T34 | Première fois ? |
-| 3-T35 | Tous les créneaux sont ouverts aux débutants. Comment se passe la première séance → |
-| 3-T36 | L'application Le Patio |
-| 3-T37 | Votre studio, dans votre poche. |
-| 3-T38 | Téléchargez l'application Le Patio pour réserver vos cours où que vous soyez, en quelques secondes. |
-| 3-T39 | Réservez et annulez vos cours en quelques secondes Consultez le planning à jour en temps réel Suivez vos séances et le solde de votre forfait Recevez un rappel avant chacun de vos cours |
-| 3-T40 | Application en préparation, disponible prochainement sur iPhone et Android. |
-| 3-T41 | Un créneau vous tente ? |
-| 3-T42 | Première séance : deux séances pour 35 € · 43 avenue Félix Louat, Senlis |
-| 3-T43 | © Le Patio Pilates Club · Senlis |
-| 3-T44 | Réserver en ligne |
-| 3-T45 | Bientôt |
-| 3-T46 | Pas encore de cours le samedi. |
-| 3-T47 | Des cours le samedi, ça vous intéresserait ? Dites-le-nous : si vous êtes assez nombreux, nous ouvrirons des créneaux. |
-| 3-T48 | Me prévenir quand les cours du samedi ouvriront |
+- 3-T01 : Planning des cours
+- 3-T02 : Sept créneaux par jour, du lundi au vendredi.
+- 3-T04 : 8h30 – 20h
+- 3-T05 : du lundi au vendredi
+- 3-T06 : 1 h
+- 3-T07 : tous niveaux
+- 3-T08 : 6 places
+- 3-T09 : par cours, pas une de plus
+- 3-T10 : Samedi
+- 3-T11 : créneaux bientôt annoncés
+- 3-T12 : Cliquez sur un créneau pour réserver votre séance.
+- 3-T13 : Aujourd'hui
+- 3-T30 : Arrivez 5 minutes avant
+- 3-T31 : Le temps de vous installer et de régler votre Reformer.
+- 3-T32 : Réservez et annulez en ligne
+- 3-T33 : Depuis le site ou l'application, jusqu'à 24 h avant le début de la séance. Passé ce délai, tout cours réservé est dû.
+- 3-T34 : Première fois ?
+- 3-T35 : Tous les créneaux sont ouverts aux débutants. Comment se passe la première séance →
+- 3-T36 : L'application Le Patio
+- 3-T37 : Votre studio, dans votre poche.
+- 3-T38 : Téléchargez l'application Le Patio pour réserver vos cours où que vous soyez, en quelques secondes.
+- 3-T39 : Réservez et annulez vos cours en quelques secondes Consultez le planning à jour en temps réel Suivez vos séances et le solde de votre forfait Recevez un rappel avant chacun de vos cours
+- 3-T40 : Application en préparation, disponible prochainement sur iPhone et Android.
+- 3-T41 : Un créneau vous tente ?
+- 3-T44 : Réserver en ligne
+- 3-T45 : Bientôt
+- 3-T46 : Pas encore de cours le samedi.
+- 3-T47 : Des cours le samedi, ça vous intéresserait ? Dites-le-nous : si vous êtes assez nombreux, nous ouvrirons des créneaux.
+- 3-T48 : Me prévenir quand les cours du samedi ouvriront
+- 3-T49 : Ouverture le 1er février
+- 3-T50 : Où en sont les travaux ?
+- 3-T51 : Suivez-nous sur les réseaux pour découvrir les coulisses de l'ouverture du studio.
+- 3-T109 : 43 avenue Félix Louat 60300 Senlis Y aller →
+- 3-T110 : Contact
+- 3-T111 : Téléphone : à venir E-mail : à venir
+- 3-T112 : Nous suivre
+- 3-T113 : Réserver
+- 3-T114 : Tous les cours se réservent sur notre site ou l'application.
+- 3-T115 : Informations
+- 3-T116 : Navigation
+- 3-T117 : © Le Patio Pilates Club · Senlis
+- 3-A01 : Le planning met plus de temps que prévu à s'afficher. Vous pouvez aussi réserver directement sur bsport.
+- 3-A02 : Bonjour Camille, prête pour votre séance ?
 
-## 4 · Tarifs  (`/tarifs/`)
+## 4 · Tarifs  (/tarifs/)
 
-| Code | Texte |
-|---|---|
-| 4-T01 | Tarifs |
-| 4-T02 | Séance, forfait ou abonnement : à vous de choisir. |
-| 4-T03 | Tous les cours durent une heure, en petit groupe de six personnes au plus. Aucun frais d'inscription. |
-| 4-T43 | L'application Le Patio |
-| 4-T44 | Votre studio, dans votre poche. |
-| 4-T45 | Téléchargez l'application Le Patio pour réserver vos cours où que vous soyez, en quelques secondes. |
-| 4-T46 | Réservez et annulez vos cours en quelques secondes Consultez le planning à jour en temps réel Suivez vos séances et le solde de votre forfait Recevez un rappel avant chacun de vos cours |
-| 4-T47 | Application en préparation, disponible prochainement sur iPhone et Android. |
-| 4-T48 | Commencez par deux séances. |
-| 4-T49 | Première séance : 35 € · 43 avenue Félix Louat, Senlis |
-| 4-T50 | © Le Patio Pilates Club · Senlis |
-| 4-T76 | Bon à savoir |
-| 4-T77 | Les conditions, en clair. |
-| 4-T78 | Gel de l'abonnement |
-| 4-T79 | À demander au moins 1 semaine avant le mois concerné ; un mois en cours ne peut pas être gelé. |
-| 4-T80 | Résiliation de l'abonnement |
-| 4-T81 | Frais de 50 % d'une mensualité, soit 75 € (5 séances) ou 140 € (10 séances). |
-| 4-T82 | Parrainage |
-| 4-T83 | 15 € de crédit pour le parrain. Pour le filleul : 5 € de remise sur la première séance et 10 € sur le premier forfait. |
-| 4-T84 | Paiement |
-| 4-T85 | Toutes les formules s'achètent en ligne, sur notre site ou l'application Le Patio. |
-| 4-T110 | Nos formules |
-| 4-T111 | Trois façons de venir au studio. |
-| 4-T112 | Tous les cours durent une heure, en petit groupe de six personnes au plus. |
-| 4-T113 | Sans engagement |
-| 4-T114 | À la séance ou en forfait |
-| 4-T115 | De 35 € la séance à l'unité jusqu'à 27 € la séance avec le forfait de 30. |
-| 4-T116 | Engagement 6 mois |
-| 4-T117 | Abonnements |
-| 4-T118 | Accès prioritaire à la réservation Barrière du parking qui s'ouvre seule 1 mois de gel par an |
-| 4-T140 | Offre exclusive première séance |
-| 4-T141 | Une séance achetée, une séance offerte. |
-| 4-T142 | 35 € les deux séances, valables 3 semaines. Tous niveaux, sans engagement. |
+- 4-T01 : Tarifs
+- 4-T02 : Séance, forfait ou abonnement : à vous de choisir.
+- 4-T03 : Tous les cours durent une heure, en petit groupe de six personnes maximum. Aucun frais d'inscription.
+- 4-T43 : L'application Le Patio
+- 4-T44 : Votre studio, dans votre poche.
+- 4-T45 : Téléchargez l'application Le Patio pour réserver vos cours où que vous soyez, en quelques secondes.
+- 4-T46 : Réservez et annulez vos cours en quelques secondes Consultez le planning à jour en temps réel Suivez vos séances et le solde de votre forfait Recevez un rappel avant chacun de vos cours
+- 4-T47 : Application en préparation, disponible prochainement sur iPhone et Android.
+- 4-T48 : Commencez par deux séances.
+- 4-T49 : Offre de bienvenue : une séance achetée, une séance offerte
+- 4-T76 : Bon à savoir
+- 4-T77 : Les conditions, en clair.
+- 4-T78 : Gel de l'abonnement
+- 4-T79 : À demander au moins 1 semaine avant le mois concerné ; un mois en cours ne peut pas être gelé.
+- 4-T80 : Résiliation de l'abonnement
+- 4-T81 : Frais de 50 % d'une mensualité, soit 75 € (5 séances) ou 140 € (10 séances).
+- 4-T82 : Parrainage
+- 4-T83 : Pour le parrain : 15 € de crédit. Pour le filleul : 5 € de remise sur l'offre de bienvenue et 10 € sur le premier forfait ou abonnement.
+- 4-T84 : Paiement
+- 4-T85 : Toutes les formules s'achètent en ligne, sur notre site ou l'application Le Patio.
+- 4-T109 : 43 avenue Félix Louat 60300 Senlis Y aller →
+- 4-T110 : Contact
+- 4-T111 : Téléphone : à venir E-mail : à venir
+- 4-T112 : Nous suivre
+- 4-T113 : Réserver
+- 4-T114 : Tous les cours se réservent sur notre site ou l'application.
+- 4-T115 : Informations
+- 4-T116 : Navigation
+- 4-T117 : © Le Patio Pilates Club · Senlis
+- 4-T118 : Accès prioritaire à la réservation Ouverture de la barrière du parking privé par lecture de la plaque d'immatriculation 1 mois de gel par an
+- 4-T140 : Offre exclusive première séance
+- 4-T141 : Une séance achetée, une séance offerte.
+- 4-T142 : 35 € les deux séances, valables 3 semaines. Tous niveaux, sans engagement.
+- 4-T143 : Annulation d'un cours
+- 4-T144 : Possible jusqu'à 24 h avant le début de la séance. Passé ce délai, tout cours réservé est dû.
+- 4-T145 : Nos formules
+- 4-T146 : Trois façons de venir au studio.
+- 4-T147 : Tous les cours durent une heure, en petit groupe de six personnes au plus.
+- 4-T148 : Sans engagement
+- 4-T149 : À la séance ou en forfait
+- 4-T150 : De 35 € la séance à l'unité jusqu'à 27 € la séance avec le forfait de 30.
+- 4-T151 : Engagement 6 mois
+- 4-T152 : Abonnements
+- 4-A01 : L'offre met plus de temps que prévu à s'afficher. Acheter directement sur bsport.
+- 4-A02 : Les formules mettent plus de temps que prévu à s'afficher. Acheter directement sur bsport.
+- 4-A03 : Les abonnements mettent plus de temps que prévu à s'afficher. Acheter directement sur bsport.
+- 4-A04 : Bonjour Camille, prête pour votre séance ?
 
-## 5 · Contact  (`/contact/`)
+## 10 · L'histoire du Patio  (/histoire/)
 
-| Code | Texte |
-|---|---|
-| 5-T01 | Contact |
-| 5-T02 | Une autre question ? Parlons-en. |
-| 5-T03 | Appelez-nous ou écrivez-nous via le formulaire ci-contre. |
-| 5-T04 | Téléphone |
-| 5-T05 | [Numéro à venir] |
-| 5-T06 | Écrivez-nous |
-| 5-T07 |  |
-| 5-T08 | © Le Patio Pilates Club · Senlis |
+- 10-T01 : Le studio
+- 10-T02 : L'histoire du Patio
+- 10-T04 : Olivia Alphonse
+- 10-T05 : Bonjour à tous ! Je suis Olivia, fondatrice du Patio et votre professeure.
+- 10-T06 : Je me suis formée pendant un an au Pilates, notamment chez Polestar Pilates, école de Pilates agréée par la Fédération des Professionnels de la Méthode Pilates. Je suis également titulaire du CQP ALS AGEE (activités gymniques d'entretien et d'expression).
+- 10-T07 : J'ai grandi en dansant, sur scène comme sur la glace. Pendant plus de vingt ans, la danse et le patinage ont rythmé ma vie, entre représentations et compétitions. J'ai aussi transmis ma passion pendant une dizaine d'années, en initiant petits et grands au patinage artistique et en jugeant des épreuves de danse sur glace au niveau national.
+- 10-T08 : C'est d'ailleurs lors d'un stage de patinage que j'ai découvert le Pilates pour la toute première fois.
+- 10-T09 : Après des études en psychologie et en management du luxe et du design, j'ai travaillé quelques années dans la mode, mais le Pilates m'a ramenée au mouvement, mon premier amour, pour de bon.
+- 10-T10 : De ce parcours, j'ai gardé l'exigence du geste juste et le plaisir de transmettre.
+- 10-T11 : En cours ? Six personnes maximum, des corrections personnalisées et un travail en profondeur, adapté à votre corps. Que vous débutiez ou que vous pratiquiez depuis des années, chacun progresse à son rythme, en toute sérénité.
+- 10-T12 : J'ai fondé Le Patio pour vous offrir un lieu où prendre soin de vous, vous dépasser en douceur et retrouver le plaisir de bouger.
+- 10-T13 : Je trépigne d'impatience de vous accompagner dans votre pratique !
+- 10-T14 : Bienvenue au Patio !
+- 10-T15 : Envie de découvrir le studio ?
+- 10-T16 : Suivez-nous
+- 10-T17 : Découvrez la vie au studio.
+- 10-T18 : Faites défiler pour découvrir le studio en images.
+- 10-T109 : 43 avenue Félix Louat 60300 Senlis Y aller →
+- 10-T110 : Contact
+- 10-T111 : Téléphone : à venir E-mail : à venir
+- 10-T112 : Nous suivre
+- 10-T113 : Réserver
+- 10-T114 : Tous les cours se réservent sur notre site ou l'application.
+- 10-T115 : Informations
+- 10-T116 : Navigation
+- 10-T117 : © Le Patio Pilates Club · Senlis
 
-## 6 · Réserver ma première séance  (`/reserver-premiere-seance/`)
+## 12 · FAQ  (/faq/)
 
-| Code | Texte |
-|---|---|
-| 6-T01 | Offre exclusive première séance |
-| 6-T02 | Une séance achetée, une séance offerte. |
-| 6-T03 | La réservation en ligne de votre première séance arrive très bientôt. En attendant, découvrez les créneaux du studio et comment se passe votre première séance. |
-| 6-T04 | © Le Patio Pilates Club · Senlis |
-| 6-T05 | Offre première séance |
-| 6-T06 | Une séance achetée, une séance offerte. |
-| 6-T07 | Deux séances de Pilates Reformer pour 35 €, réservées aux nouveaux membres. Prenez l'offre, puis choisissez votre créneau : tous les cours sont ouverts aux débutants. Choisissez votre créneau, puis réglez-le avec l'offre : tous les cours sont ouverts aux débutants. |
-| 6-T08 | Ouverture le 1er février 6 Reformers 43 avenue Félix Louat, Senlis |
-| 6-T09 | 1 2 Prenez l'offre première séance Réglez avec l'offre première séance |
-| 6-T10 | Paiement en ligne, après connexion ou création de votre compte. |
-| 6-T11 | 2 1 Choisissez votre créneau |
-| 6-T12 | Les cours commencent le 1er février. Réservez votre première séance, la seconde quand vous voulez. |
-| 6-T13 | Première fois au studio ? Comment se passe la première séance → |
+- 12-T01 : FAQ
+- 12-T02 : Questions fréquentes
+- 12-T03 : Tout ce qu'on nous demande le plus souvent sur le Pilates Reformer et le studio, des questions les plus posées aux plus pratiques.
+- 12-T04 : Une autre question ?
+- 12-T05 : Écrivez-nous, on vous répond avec plaisir.
+- 12-T109 : 43 avenue Félix Louat 60300 Senlis Y aller →
+- 12-T110 : Contact
+- 12-T111 : Téléphone : à venir E-mail : à venir
+- 12-T112 : Nous suivre
+- 12-T113 : Réserver
+- 12-T114 : Tous les cours se réservent sur notre site ou l'application.
+- 12-T115 : Informations
+- 12-T116 : Navigation
+- 12-T117 : © Le Patio Pilates Club · Senlis
+- 12-A01 : Je n'ai jamais fait de Pilates. Est-ce pour moi ?
+- 12-A02 : Oui. Tous les créneaux sont ouverts aux débutants, et le Reformer s'y prête très bien : ses ressorts se règlent pour chaque personne, et ils aident autant qu'ils font travailler. À six au plus, la professeure vous guide pas à pas et adapte chaque exercice à votre corps.
+- 12-A03 : C'est quoi, le Pilates Reformer ? Quelle différence avec le Pilates au sol ?
+- 12-A04 : Le Reformer est une machine de Pilates : un chariot qui coulisse sur des rails, retenu par des ressorts, avec une barre pour les pieds et des sangles pour les bras. Au sol, on travaille avec le seul poids du corps ; sur le Reformer, les ressorts ajoutent une résistance réglable, qui renforce davantage et guide aussi le placement. Comment se passe un cours →
+- 12-A05 : Que dois-je porter et apporter ?
+- 12-A06 : Une tenue souple et près du corps, dans laquelle vous bougez librement, et surtout des chaussettes antidérapantes, obligatoires sur le Reformer. Oubliées ? Elles sont vendues sur place. Des vestiaires et des douches sont à votre disposition.
+- 12-A07 : Combien coûte un cours ?
+- 12-A08 : 35 € la séance à l'unité. Les forfaits font baisser le prix : 165 € les 5 séances, 320 € les 10, 600 € les 20 et 810 € les 30 (27 € la séance). Les abonnements sont à 150 € par mois pour 5 séances et 280 € par mois pour 10 séances. Tous les tarifs →
+- 12-A09 : Comment se passe la première séance ? Y a-t-il une offre d'essai ?
+- 12-A10 : Oui : l'offre de bienvenue, 2 séances pour le prix de 1, soit 35 € les deux, valables 3 semaines, sans engagement et réservée aux nouveaux membres. Arrivez 5 minutes avant : la professeure vous montre le Reformer et le règle avec vous. Tout savoir sur la première séance →
+- 12-A11 : Combien de fois par semaine faut-il venir ?
+- 12-A12 : Une séance par semaine fait déjà du bien. Pour progresser régulièrement, l'idéal est de venir 2 à 3 fois par semaine : c'est la régularité qui fait la différence, plus que l'intensité.
+- 12-A13 : Au bout de combien de temps voit-on des résultats ?
+- 12-A14 : La plupart des élèves sentent la différence après quelques semaines de pratique régulière : posture, gainage, souplesse, aisance dans les gestes du quotidien. Joseph Pilates le résumait ainsi : en 10 séances, vous sentez la différence ; en 20, vous la voyez ; en 30, vous avez un nouveau corps.
+- 12-A15 : Le Pilates Reformer fait-il maigrir ?
+- 12-A16 : Ce n'est pas un cardio intense : le Reformer renforce les muscles en profondeur, tonifie et affine la silhouette, et améliore la posture. Associé à une activité régulière et à une alimentation équilibrée, il accompagne bien une perte de poids.
+- 12-A17 : J'ai mal au dos ou une blessure. Puis-je pratiquer ?
+- 12-A18 : Dans la plupart des cas, oui : le Pilates est une pratique douce et contrôlée, et les exercices s'adaptent. Parlez-en d'abord à votre médecin ou à votre kiné, puis prévenez-nous avant de réserver pour que la professeure en tienne compte.
+- 12-A19 : Je suis enceinte ou je viens d'accoucher. Puis-je venir ?
+- 12-A20 : Parlez-en à votre médecin ou à votre sage-femme, puis prévenez-nous avant de réserver un cours : les exercices peuvent être adaptés dans la plupart des cas.
+- 12-A21 : Combien de personnes y a-t-il par cours ?
+- 12-A22 : Six au plus : le studio compte six Reformers. La professeure voit chacun et chacune, corrige les placements et adapte les exercices tout au long du cours.
+- 12-A23 : Combien de temps dure un cours ?
+- 12-A24 : Une heure : on s'installe, on s'échauffe, on travaille, puis on termine par des étirements.
+- 12-A25 : Comment réserver un cours ?
+- 12-A26 : En ligne, sur notre planning ou dans l'application Le Patio (en préparation). Achetez d'abord l'offre de bienvenue, une séance ou un forfait, puis choisissez votre créneau.
+- 12-A27 : Jusqu'à quand puis-je annuler un cours ?
+- 12-A28 : Jusqu'à 24 h avant le début de la séance, en quelques secondes depuis le site ou l'application. Passé ce délai, tout cours réservé est dû, même si vous ne venez pas.
+- 12-A29 : Est-ce difficile ? Vais-je avoir des courbatures ?
+- 12-A30 : C'est exigeant, mais jamais brutal : chaque exercice se fait à votre niveau, et la professeure règle la résistance pour vous. Des courbatures après les premières séances sont normales, elles s'estompent vite avec la régularité.
+- 12-A31 : Quelle différence avec le yoga ?
+- 12-A32 : Le yoga travaille beaucoup la souplesse, l'équilibre et la respiration à travers des postures tenues. Le Pilates se concentre sur le renforcement profond, le centre du corps et le contrôle du mouvement ; sur le Reformer, la résistance des ressorts le rend plus musculaire. Les deux se complètent très bien.
+- 12-A33 : Les hommes peuvent-ils faire du Pilates Reformer ?
+- 12-A34 : Bien sûr. Joseph Pilates était un homme, et sa méthode a longtemps été pratiquée par des sportifs et des danseurs. Le Reformer renforce le gainage, la mobilité et prévient les blessures : il profite à tout le monde.
+- 12-A35 : Qui donne les cours ?
+- 12-A36 : Olivia Alphonse, fondatrice du studio, formée chez Polestar Pilates. Après plus de vingt ans de danse et de patinage, c'est le Pilates qui l'a ramenée au mouvement. L'histoire du Patio →
+- 12-A37 : Quels sont les horaires ?
+- 12-A38 : Du lundi au vendredi, de 8h30 à 20h, sept créneaux par jour. Des créneaux le samedi seront bientôt annoncés. Voir le planning →
+- 12-A39 : À quelle heure dois-je arriver ?
+- 12-A40 : 5 minutes avant le début du cours, le temps de vous installer et de régler votre Reformer.
+- 12-A41 : Y a-t-il des vestiaires et des douches ?
+- 12-A42 : Oui, des vestiaires et des douches sont à votre disposition, avant et après le cours.
+- 12-A43 : Comment accéder au studio et où me garer ?
+- 12-A44 : Le studio est au 43 avenue Félix Louat à Senlis. L'accès est sécurisé : les codes du parking et du studio vous sont envoyés à la réservation. Six places privées sont réservées aux élèves, et un parking public se trouve juste à côté. Itinéraire →
+- 12-A45 : J'habite à Chantilly ou aux alentours. C'est loin ?
+- 12-A46 : Non : le studio est à une quinzaine de minutes en voiture de Chantilly, et facile d'accès depuis Chamant, Courteuil ou Aumont-en-Halatte, avec un parking sur place.
+- 12-A47 : Abonnement ou forfait : que choisir ?
+- 12-A48 : Le forfait est sans engagement : vous achetez un nombre de séances et vous les utilisez à votre rythme. L'abonnement (engagement 6 mois) est plus avantageux si vous venez chaque semaine, et il donne l'accès prioritaire à la réservation, l'ouverture de la barrière du parking par lecture de plaque et un mois de gel par an.
+- 12-A49 : Mes séances ont-elles une date de validité ?
+- 12-A50 : Oui : 14 jours pour la séance à l'unité, 3 mois pour le forfait de 5 séances, 6 mois pour celui de 10, et 1 an pour les forfaits de 20 et 30 séances. L'offre de bienvenue est valable 3 semaines.
+- 12-A51 : Puis-je geler ou résilier mon abonnement ?
+- 12-A52 : Un mois de gel est inclus chaque année : demandez-le au moins une semaine avant le mois concerné (un mois en cours ne peut pas être gelé). La résiliation avant la fin de l'engagement coûte 50 % d'une mensualité, soit 75 € (5 séances) ou 140 € (10 séances).
+- 12-A53 : Y a-t-il un parrainage ?
+- 12-A54 : Oui : le parrain reçoit 15 € de crédit ; le filleul a 5 € de remise sur l'offre de bienvenue et 10 € sur son premier forfait ou abonnement.
+- 12-A55 : Que se passe-t-il si j'arrive en retard ?
+- 12-A56 : Nous acceptons un retard de 10 minutes au plus : vous profitez ainsi au moins d'une partie de l'échauffement. Au-delà, nous ne pouvons pas vous accueillir, pour votre sécurité : l'échauffement prépare les muscles et les articulations au travail sur le Reformer, et un cours sans échauffement expose à des blessures. Pensez à arriver 5 minutes avant le début du cours.
+- 12-A57 : Y a-t-il un âge minimum ?
+- 12-A58 : Le studio accueille les élèves à partir de 16 ans. Pour les 16 et 17 ans, une autorisation signée par le représentant légal est demandée lors de la première séance, avec une copie de sa pièce d'identité : téléchargez-la, remplissez-la et apportez-la au studio.
+- 12-A59 : Télécharger l'autorisation parentale (PDF)
+- 12-A60 : Proposez-vous des cours particuliers ?
+- 12-A61 : [à compléter]
+- 12-A62 : Aucune question ne correspond. Posez-nous la vôtre →
+
+## 5 · Contact  (/contact/)
+
+- 5-T01 : Contact
+- 5-T02 : Une question ? Parlons-en.
+- 5-T03 : Appelez-nous ou écrivez-nous via le formulaire ci-contre.
+- 5-T04 : Téléphone
+- 5-T05 : [Numéro à venir]
+- 5-T06 : Écrivez-nous
+- 5-T08 : Réseaux
+- 5-T09 : Si vous préférez nous contacter par les réseaux
+- 5-T109 : 43 avenue Félix Louat 60300 Senlis Y aller →
+- 5-T110 : Contact
+- 5-T111 : Téléphone : à venir E-mail : à venir
+- 5-T112 : Nous suivre
+- 5-T113 : Réserver
+- 5-T114 : Tous les cours se réservent sur notre site ou l'application.
+- 5-T115 : Informations
+- 5-T116 : Navigation
+- 5-T117 : © Le Patio Pilates Club · Senlis
+- 5-A01 : Nom et prénom
+- 5-A02 : E-mail
+- 5-A03 : Objet
+- 5-A04 : Message
+- 5-A05 : J'accepte que mes données soient utilisées pour répondre à ma demande.
+
+## 7 · Mentions légales  (/mentions-legales/)
+
+- 7-T01 : Informations légales
+- 7-T02 : Mentions légales
+- 7-T03 : Dernière mise à jour : 14 novembre 2026
+- 7-T04 : Éditeur du site
+- 7-T05 : Le site est édité par Le Patio Pilates Club, [forme juridique et capital social]. Siège : 43 avenue Félix Louat, 60300 Senlis. SIRET : [à compléter] · RCS : [à compléter] · N° de TVA intracommunautaire : [à compléter]. Téléphone : [à compléter] · E-mail : [à compléter].
+- 7-T06 : Directrice de la publication
+- 7-T07 : Olivia Alphonse, en qualité de [fonction : gérante, présidente…].
+- 7-T08 : Hébergement
+- 7-T09 : Le site est hébergé par GitHub (GitHub Pages) et OVH.
+- 7-T10 : Réservation et paiement en ligne
+- 7-T11 : La réservation des cours, l'achat des formules et l'espace client sont fournis par la plateforme bsport, éditée par [raison sociale et adresse de bsport]. Les conditions d'utilisation de bsport s'appliquent à ces services.
+- 7-T12 : Propriété intellectuelle
+- 7-T13 : L'ensemble des contenus du site (textes, photos, logos, illustrations, mise en page) est la propriété de Le Patio Pilates Club ou est utilisé avec l'autorisation de son auteur. Toute reproduction, représentation ou diffusion, totale ou partielle, sans autorisation écrite préalable est interdite.
+- 7-T14 : Crédits photos : [à compléter].
+- 7-T15 : Données personnelles
+- 7-T16 : Pour savoir comment vos données sont utilisées et comment exercer vos droits, consultez notre politique de confidentialité.
+- 7-T17 : Responsabilité
+- 7-T18 : Le Patio Pilates Club s'efforce de tenir les informations du site exactes et à jour (horaires, tarifs, planning), sans pouvoir garantir l'absence d'erreur. Les liens vers d'autres sites (Instagram, Facebook, bsport…) sont fournis pour votre confort : leur contenu n'engage pas Le Patio Pilates Club.
+- 7-T40 : Conception et réalisation du site
+- 7-T41 : Site réalisé par Fabian Le Maux - LEMAUX&SCHODER. Contact : f.lemaux@lemaux-schoder.com
+- 7-T109 : 43 avenue Félix Louat 60300 Senlis Y aller →
+- 7-T110 : Contact
+- 7-T111 : Téléphone : à venir E-mail : à venir
+- 7-T112 : Nous suivre
+- 7-T113 : Réserver
+- 7-T114 : Tous les cours se réservent sur notre site ou l'application.
+- 7-T115 : Informations
+- 7-T116 : Navigation
+- 7-T117 : © Le Patio Pilates Club · Senlis
+
+## 8 · Conditions générales de vente  (/conditions-generales-de-vente/)
+
+- 8-T01 : Informations légales
+- 8-T02 : Conditions générales de vente
+- 8-T03 : Dernière mise à jour : 14 novembre 2026
+- 8-T04 : Les présentes conditions s'appliquent à tout achat de cours, de forfait ou d'abonnement auprès de Le Patio Pilates Club, 43 avenue Félix Louat, 60300 Senlis. En achetant une formule, vous les acceptez.
+- 8-T05 : 1. Les cours
+- 8-T06 : Le studio propose des cours collectifs de Pilates Reformer d'une heure, ouverts à tous les niveaux et limités à six personnes. Le planning est consultable sur la page Planning.
+- 8-T07 : 2. Tarifs
+- 8-T08 : Les prix sont indiqués en euros, toutes taxes comprises, sur la page Tarifs. Le prix applicable est celui affiché au moment de l'achat. Aucun frais d'inscription n'est demandé.
+- 8-T09 : 3. Offre de bienvenue
+- 8-T10 : Une séance achetée, une séance offerte : deux séances pour 35 €, valables 3 semaines à compter de l'achat. L'offre est réservée aux nouveaux membres et ne peut être utilisée qu'une seule fois par personne.
+- 8-T11 : 4. Commande et paiement
+- 8-T12 : Toutes les formules s'achètent en ligne, sur le site ou l'application Le Patio, via la plateforme bsport. Le paiement se fait par carte bancaire au moment de l'achat. Les abonnements sont réglés chaque mois [mode de prélèvement à confirmer].
+- 8-T13 : 5. Séances à l'unité et forfaits
+- 8-T14 : Les séances à l'unité et les forfaits sont sans engagement. Leur durée de validité est indiquée sur chaque formule au moment de l'achat ; les séances non utilisées à la fin de cette période sont perdues et ne sont pas remboursées. Les forfaits sont personnels et ne peuvent pas être cédés.
+- 8-T15 : 6. Abonnements
+- 8-T16 : Durée : les abonnements sont souscrits avec un engagement de 6 mois. Gel : un abonnement peut être gelé un mois par an, sur demande faite au moins une semaine avant le mois concerné. Un mois en cours ne peut pas être gelé. Résiliation anticipée : elle entraîne des frais de 50 % d'une mensualité, soit 75 € pour l'abonnement 5 séances et 140 € pour l'abonnement 10 séances. [à préciser : report ou non des séances non utilisées d’un mois sur l’autre, reconduction après les 6 mois]
+- 8-T17 : 7. Réservation et annulation
+- 8-T18 : Les cours se réservent en ligne, dans la limite des places disponibles. Vous pouvez annuler un cours jusqu'à 24 h avant le début de la séance : la séance est alors recréditée. Passé ce délai, tout cours réservé est dû, même si vous ne vous présentez pas.
+- 8-T19 : Le studio peut exceptionnellement annuler ou déplacer un cours (absence de la professeure, cas de force majeure) : la séance vous est alors recréditée.
+- 8-T20 : 8. Parrainage
+- 8-T21 : Le parrain reçoit 15 € de crédit. Le filleul bénéficie de 5 € de remise sur l'offre de bienvenue et de 10 € sur son premier forfait ou abonnement. [à préciser : conditions d’attribution du crédit au parrain]
+- 8-T22 : 9. Droit de rétractation
+- 8-T23 : [à faire valider] Conformément au Code de la consommation, vous disposez de 14 jours après l'achat d'un forfait ou d'un abonnement en ligne pour vous rétracter. Si vous avez demandé à commencer les cours avant la fin de ce délai, les séances déjà effectuées restent dues. Ce droit ne s'applique pas à la réservation d'un cours à une date déterminée.
+- 8-T24 : 10. Santé et règles du studio
+- 8-T25 : Les chaussettes antidérapantes sont obligatoires sur le Reformer ; elles sont vendues sur place. Il est conseillé d'arriver 5 minutes avant le début du cours. Vous devez informer la professeure avant le cours de toute grossesse, blessure, pathologie ou convalescence, et demander l'avis de votre médecin. Les exercices peuvent être adaptés dans la plupart des cas. [à préciser : certificat médical demandé ou non, conditions en cas de retard]
+- 8-T26 : 11. Responsabilité
+- 8-T27 : Le studio est assuré pour sa responsabilité civile professionnelle [assureur à compléter]. Il ne peut être tenu responsable des objets personnels perdus ou volés dans ses locaux.
+- 8-T28 : 12. Réclamations et médiation
+- 8-T29 : Pour toute réclamation, contactez-nous : [e-mail à compléter]. En cas de litige non résolu, vous pouvez recourir gratuitement au médiateur de la consommation suivant : [nom et coordonnées du médiateur].
+- 8-T30 : 13. Droit applicable
+- 8-T31 : Les présentes conditions sont soumises au droit français.
+- 8-T109 : 43 avenue Félix Louat 60300 Senlis Y aller →
+- 8-T110 : Contact
+- 8-T111 : Téléphone : à venir E-mail : à venir
+- 8-T112 : Nous suivre
+- 8-T113 : Réserver
+- 8-T114 : Tous les cours se réservent sur notre site ou l'application.
+- 8-T115 : Informations
+- 8-T116 : Navigation
+- 8-T117 : © Le Patio Pilates Club · Senlis
+
+## 9 · Politique de confidentialité  (/politique-de-confidentialite/)
+
+- 9-T01 : Informations légales
+- 9-T02 : Politique de confidentialité
+- 9-T03 : Dernière mise à jour : 14 novembre 2026
+- 9-T04 : Le Patio Pilates Club attache de l'importance à la protection de vos données. Cette page explique quelles données sont collectées sur ce site, pourquoi, et comment exercer vos droits.
+- 9-T05 : Responsable du traitement
+- 9-T06 : Le Patio Pilates Club, 43 avenue Félix Louat, 60300 Senlis. Contact : [e-mail à compléter].
+- 9-T07 : Les données que nous utilisons
+- 9-T08 : Compte client, réservations et achats : nom, prénom, e-mail, téléphone, historique de réservations et d'achats. Ces données sont gérées par notre prestataire bsport ; le paiement par carte est traité par son prestataire de paiement et nous n'avons jamais accès à vos coordonnées bancaires. Base : l'exécution de votre contrat. Inscription « Me prévenir à l'ouverture » : votre adresse e-mail, enregistrée dans bsport, pour vous envoyer l'annonce de l'ouverture et nos actualités. Base : votre consentement, que vous pouvez retirer à tout moment par le lien de désinscription présent dans chaque e-mail. Messages : si vous nous écrivez ou nous appelez, nous utilisons vos coordonnées uniquement pour vous répondre. Bouton « Ça m'intéresse » : pour ne compter chaque personne qu'une fois, nous gardons une empreinte chiffrée (et non réversible) de votre adresse IP. Votre adresse IP elle-même n'est jamais enregistrée.
+- 9-T09 : Cookies et stockage dans votre navigateur
+- 9-T10 : Le site lui-même ne dépose pas de cookie publicitaire ni de mesure d'audience. Il garde seulement quelques informations dans votre navigateur pour son fonctionnement : par exemple, l'heure à laquelle la fenêtre « Coming soon » vous a été montrée, pour ne pas vous la remontrer à chaque page.
+- 9-T11 : Les modules de réservation bsport intégrés au site peuvent déposer des cookies nécessaires à la connexion, à la réservation et au panier. La police de caractères du site est chargée depuis les serveurs de Google Fonts, ce qui transmet votre adresse IP à Google. La carte de la page d'accueil est fournie par Google Maps, qui peut également déposer des cookies. La carte Google Maps de la page d'accueil ne se charge que si vous cliquez sur « Afficher la carte » ; Google peut alors déposer ses propres cookies, régis par sa politique de confidentialité.
+- 9-T12 : Destinataires
+- 9-T13 : Vos données sont destinées à Le Patio Pilates Club et à ses prestataires techniques, chacun pour ce qui le concerne : bsport (réservation, paiement, e-mails), GitHub (hébergement des pages), OVH (hébergement des compteurs), Google (police de caractères et carte). Elles ne sont jamais vendues.
+- 9-T14 : Certains de ces prestataires peuvent traiter des données hors de l'Union européenne, notamment aux États-Unis ; ces transferts sont encadrés par les garanties prévues par le RGPD.
+- 9-T15 : Durée de conservation
+- 9-T16 : Compte client : pendant la relation avec le studio, puis 3 ans après votre dernière activité. [à valider] Pièces comptables (factures) : 10 ans, comme l'exige la loi. Inscription aux actualités : jusqu'à votre désinscription. Empreintes du bouton « Ça m'intéresse » : [durée à préciser].
+- 9-T17 : Vos droits
+- 9-T18 : Vous pouvez demander à accéder à vos données, à les corriger, à les effacer, à en limiter l'utilisation, à vous y opposer ou à les récupérer, en écrivant à [e-mail à compléter]. Nous vous répondrons dans un délai d'un mois.
+- 9-T19 : Si vous estimez que vos droits ne sont pas respectés, vous pouvez adresser une réclamation à la CNIL (www.cnil.fr).
+- 9-T20 : Modifications
+- 9-T21 : Cette politique peut évoluer, notamment à l'ouverture du studio. La date de dernière mise à jour figure en haut de la page.
+- 9-T109 : 43 avenue Félix Louat 60300 Senlis Y aller →
+- 9-T110 : Contact
+- 9-T111 : Téléphone : à venir E-mail : à venir
+- 9-T112 : Nous suivre
+- 9-T113 : Réserver
+- 9-T114 : Tous les cours se réservent sur notre site ou l'application.
+- 9-T115 : Informations
+- 9-T116 : Navigation
+- 9-T117 : © Le Patio Pilates Club · Senlis
