@@ -94,7 +94,7 @@
 - 1-T108 : C'est noté ✓ On vous écrit dès l'ouverture.
 - 1-T109 : 43 avenue Félix Louat 60300 Senlis Y aller →
 - 1-T110 : Contact
-- 1-T111 : Téléphone : à venir E-mail : à venir
+- 1-T111 : Téléphone : 03 65 65 84 29E-mail : à venir
 - 1-T112 : Nous suivre
 - 1-T113 : Réserver
 - 1-T114 : Tous les cours se réservent sur notre site ou l'application.
@@ -109,7 +109,7 @@
 
 - 2-T109 : 43 avenue Félix Louat 60300 Senlis Y aller →
 - 2-T110 : Contact
-- 2-T111 : Téléphone : à venir E-mail : à venir
+- 2-T111 : Téléphone : 03 65 65 84 29E-mail : à venir
 - 2-T112 : Nous suivre
 - 2-T113 : Réserver
 - 2-T114 : Tous les cours se réservent sur notre site ou l'application.
@@ -131,20 +131,20 @@
 - 2-A13 : Réservez sur le planning Du lundi au vendredi, de 8h30 à 20h. Tous les cours sont ouverts aux débutants.
 - 2-A14 : Recevez vos codes d'accès Les codes du parking et du studio vous sont envoyés à la réservation.
 - 2-A15 : Un empêchement ? Annulez en quelques secondes depuis le site ou l'application Le Patio. Jusqu'à 24 h avant le début de la séance ; passé ce délai, le cours est dû.
-- 2-A16 : Dans votre sac
-- 2-A17 : Deux choses suffisent
-- 2-A18 : Chaussettes antidérapantes Obligatoires Indispensables sur le Reformer. Oubliées ? Elles sont vendues sur place.
-- 2-A19 : Une tenue souple Dans laquelle vous bougez librement.
-- 2-A20 : Le jour J
-- 2-A21 : Arrivez 5 minutes avant
-- 2-A22 : 5 minutes d'avance Le temps de vous installer sereinement avant le début du cours.
-- 2-A23 : 43 avenue Félix Louat, Senlis Y aller → À une quinzaine de minutes en voiture de Chantilly.
-- 2-A24 : Parking Six places sécurisées dans l'enceinte (barrière à code) et un parking public juste à côté.
-- 2-A25 : Vestiaires et douches À votre disposition avant et après le cours.
-- 2-A26 : Pendant le cours
-- 2-A27 : Une heure, six élèves maximum
-- 2-A28 : Guidé·e pas à pas Cours tous niveaux : la professeure vous accompagne et règle les ressorts selon votre corps.
-- 2-A29 : Enceinte, blessé·e ou en convalescence ? Parlez-en à votre médecin, puis prévenez-nous avant le cours : les exercices peuvent être adaptés.
+- 2-A16 : Enceinte, en postpartum, blessé·e ou en convalescence ? Parlez-en à votre médecin, puis prévenez-nous avant le cours : les exercices peuvent être adaptés.
+- 2-A17 : Dans votre sac
+- 2-A18 : Deux choses suffisent
+- 2-A19 : Chaussettes antidérapantes Obligatoires Indispensables sur le Reformer. Oubliées ? Elles sont vendues sur place.
+- 2-A20 : Une tenue souple Dans laquelle vous bougez librement.
+- 2-A21 : Le jour J
+- 2-A22 : Arrivez 5 minutes avant
+- 2-A23 : 5 minutes d'avance Le temps de vous installer sereinement avant le début du cours.
+- 2-A24 : 43 avenue Félix Louat, Senlis Y aller → À une quinzaine de minutes en voiture de Chantilly.
+- 2-A25 : Parking Six places sécurisées dans l'enceinte (barrière à code) et un parking public juste à côté.
+- 2-A26 : Vestiaires et douches À votre disposition avant et après le cours.
+- 2-A27 : Pendant le cours
+- 2-A28 : Une heure, six élèves maximum
+- 2-A29 : Guidé·e pas à pas Cours tous niveaux : la professeure vous accompagne et règle les ressorts selon votre corps.
 - 2-A30 : Après
 - 2-A31 : Votre deuxième séance vous attend
 - 2-A32 : La séance offerte Réservez-la quand vous voulez dans les 3 semaines.
@@ -166,7 +166,7 @@
 - 11-T16 : Offre de bienvenue : 2 séances pour le prix de 1.
 - 11-T109 : 43 avenue Félix Louat 60300 Senlis Y aller →
 - 11-T110 : Contact
-- 11-T111 : Téléphone : à venir E-mail : à venir
+- 11-T111 : Téléphone : 03 65 65 84 29E-mail : à venir
 - 11-T112 : Nous suivre
 - 11-T113 : Réserver
 - 11-T114 : Tous les cours se réservent sur notre site ou l'application.
@@ -237,7 +237,7 @@
 - 3-T51 : Suivez-nous sur les réseaux pour découvrir les coulisses de l'ouverture du studio.
 - 3-T109 : 43 avenue Félix Louat 60300 Senlis Y aller →
 - 3-T110 : Contact
-- 3-T111 : Téléphone : à venir E-mail : à venir
+- 3-T111 : Téléphone : 03 65 65 84 29E-mail : à venir
 - 3-T112 : Nous suivre
 - 3-T113 : Réserver
 - 3-T114 : Tous les cours se réservent sur notre site ou l'application.
@@ -271,7 +271,7 @@
 - 4-T85 : Toutes les formules s'achètent en ligne, sur notre site ou l'application Le Patio.
 - 4-T109 : 43 avenue Félix Louat 60300 Senlis Y aller →
 - 4-T110 : Contact
-- 4-T111 : Téléphone : à venir E-mail : à venir
+- 4-T111 : Téléphone : 03 65 65 84 29E-mail : à venir
 - 4-T112 : Nous suivre
 - 4-T113 : Réserver
 - 4-T114 : Tous les cours se réservent sur notre site ou l'application.
@@ -318,7 +318,7 @@
 - 10-T18 : Faites défiler pour découvrir le studio en images.
 - 10-T109 : 43 avenue Félix Louat 60300 Senlis Y aller →
 - 10-T110 : Contact
-- 10-T111 : Téléphone : à venir E-mail : à venir
+- 10-T111 : Téléphone : 03 65 65 84 29E-mail : à venir
 - 10-T112 : Nous suivre
 - 10-T113 : Réserver
 - 10-T114 : Tous les cours se réservent sur notre site ou l'application.
@@ -335,7 +335,7 @@
 - 12-T05 : Écrivez-nous, on vous répond avec plaisir.
 - 12-T109 : 43 avenue Félix Louat 60300 Senlis Y aller →
 - 12-T110 : Contact
-- 12-T111 : Téléphone : à venir E-mail : à venir
+- 12-T111 : Téléphone : 03 65 65 84 29E-mail : à venir
 - 12-T112 : Nous suivre
 - 12-T113 : Réserver
 - 12-T114 : Tous les cours se réservent sur notre site ou l'application.
@@ -411,13 +411,13 @@
 - 5-T02 : Une question ? Parlons-en.
 - 5-T03 : Appelez-nous ou écrivez-nous via le formulaire ci-contre.
 - 5-T04 : Téléphone
-- 5-T05 : [Numéro à venir]
+- 5-T05 : 03 65 65 84 29
 - 5-T06 : Écrivez-nous
 - 5-T08 : Réseaux
 - 5-T09 : Si vous préférez nous contacter par les réseaux
 - 5-T109 : 43 avenue Félix Louat 60300 Senlis Y aller →
 - 5-T110 : Contact
-- 5-T111 : Téléphone : à venir E-mail : à venir
+- 5-T111 : Téléphone : 03 65 65 84 29E-mail : à venir
 - 5-T112 : Nous suivre
 - 5-T113 : Réserver
 - 5-T114 : Tous les cours se réservent sur notre site ou l'application.
@@ -436,7 +436,7 @@
 - 7-T02 : Mentions légales
 - 7-T03 : Dernière mise à jour : 14 novembre 2026
 - 7-T04 : Éditeur du site
-- 7-T05 : Le site est édité par Le Patio Pilates Club, [forme juridique et capital social]. Siège : 43 avenue Félix Louat, 60300 Senlis. SIRET : [à compléter] · RCS : [à compléter] · N° de TVA intracommunautaire : [à compléter]. Téléphone : [à compléter] · E-mail : [à compléter].
+- 7-T05 : Le site est édité par Le Patio Pilates Club, [forme juridique et capital social]. Siège : 43 avenue Félix Louat, 60300 Senlis. SIRET : [à compléter] · RCS : [à compléter] · N° de TVA intracommunautaire : [à compléter]. Téléphone : 03 65 65 84 29 · E-mail : [à compléter].
 - 7-T06 : Directrice de la publication
 - 7-T07 : Olivia Alphonse, en qualité de [fonction : gérante, présidente…].
 - 7-T08 : Hébergement
@@ -454,7 +454,7 @@
 - 7-T41 : Site réalisé par Fabian Le Maux - LEMAUX&SCHODER. Contact : f.lemaux@lemaux-schoder.com
 - 7-T109 : 43 avenue Félix Louat 60300 Senlis Y aller →
 - 7-T110 : Contact
-- 7-T111 : Téléphone : à venir E-mail : à venir
+- 7-T111 : Téléphone : 03 65 65 84 29E-mail : à venir
 - 7-T112 : Nous suivre
 - 7-T113 : Réserver
 - 7-T114 : Tous les cours se réservent sur notre site ou l'application.
@@ -497,7 +497,7 @@
 - 8-T31 : Les présentes conditions sont soumises au droit français.
 - 8-T109 : 43 avenue Félix Louat 60300 Senlis Y aller →
 - 8-T110 : Contact
-- 8-T111 : Téléphone : à venir E-mail : à venir
+- 8-T111 : Téléphone : 03 65 65 84 29E-mail : à venir
 - 8-T112 : Nous suivre
 - 8-T113 : Réserver
 - 8-T114 : Tous les cours se réservent sur notre site ou l'application.
@@ -530,7 +530,7 @@
 - 9-T21 : Cette politique peut évoluer, notamment à l'ouverture du studio. La date de dernière mise à jour figure en haut de la page.
 - 9-T109 : 43 avenue Félix Louat 60300 Senlis Y aller →
 - 9-T110 : Contact
-- 9-T111 : Téléphone : à venir E-mail : à venir
+- 9-T111 : Téléphone : 03 65 65 84 29E-mail : à venir
 - 9-T112 : Nous suivre
 - 9-T113 : Réserver
 - 9-T114 : Tous les cours se réservent sur notre site ou l'application.
