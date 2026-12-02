@@ -180,6 +180,12 @@ Visiteur ─► site statique (GitHub Pages)
 - Fichier téléchargé : `documents/autorisation-parentale-le-patio.pdf` (une page A4). Source : `outils/autorisation-parentale.html` (logo, adresse, champs à remplir, signatures).
 - Pour le modifier : éditer la source, puis la régénérer en PDF A4 avec Chromium (Playwright : `page.pdf({format:'A4', printBackground:true, preferCSSPageSize:true})` sur `http://localhost:8790/outils/autorisation-parentale.html`), en vérifiant qu'il tient sur une page.
 - Pas d'e-mail ni de téléphone du studio dans le document (pas encore connus) : à ajouter dans l'en-tête quand on les aura.
+- **Dans bsport (02/12/2026)** :
+  - Formulaire **« Âge et autorisation parentale »** (Clientèle › Formulaires, n° 24838), affiché **obligatoirement** à chaque nouveau membre juste après l'inscription (règle « Pour les nouveaux membres », sans « remettre à plus tard ») : « Avez-vous 18 ans ou plus ? » (obligatoire) ; texte d'explication avec le lien vers le PDF ; dépôt de fichier « autorisation signée et pièce d'identité du parent » (facultatif, rangé dans « Mes documents » de la fiche).
+  - La réponse « Non, j'ai 16 ou 17 ans » ajoute le tag **Mineurs › Autorisation à vérifier** ; segment **« Mineurs : autorisation à vérifier »** (Marketing › Segments, n° 108168).
+  - **Contrôle manuel** : bsport ne bloque ni les réservations ni les achats selon l'âge. Avant la première séance d'un élève du segment, vérifier le document dans sa fiche (Mes documents), puis retirer le tag. Question ouverte pour bsport : restreindre des produits ou cours aux clients sans ce tag.
+  - Les 4 comptes déjà inscrits (équipe) ne voient pas le formulaire (règle limitée aux nouveaux membres).
+- FAQ (question 29) et CGV (article 1, T118) mis à jour : dépôt en ligne à l'inscription ou remise au studio ; sort de la séance réservée sans autorisation encore « à préciser » dans les CGV.
 
 ## Pages
 

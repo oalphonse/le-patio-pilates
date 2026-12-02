@@ -399,7 +399,7 @@
 - 12-A55 : Que se passe-t-il si j'arrive en retard ?
 - 12-A56 : Nous acceptons un retard de 10 minutes au plus : vous profitez ainsi au moins d'une partie de l'échauffement. Au-delà, nous ne pouvons pas vous accueillir, pour votre sécurité : l'échauffement prépare les muscles et les articulations au travail sur le Reformer, et un cours sans échauffement expose à des blessures. Pensez à arriver 5 minutes avant le début du cours.
 - 12-A57 : Y a-t-il un âge minimum ?
-- 12-A58 : Le studio accueille les élèves à partir de 16 ans. Pour les 16 et 17 ans, une autorisation signée par le représentant légal est demandée lors de la première séance, avec une copie de sa pièce d'identité : téléchargez-la, remplissez-la et apportez-la au studio.
+- 12-A58 : Le studio accueille les élèves à partir de 16 ans. Pour les 16 et 17 ans, une autorisation remplie et signée par le représentant légal est obligatoire, avec une copie de sa pièce d'identité. Lors de votre inscription en ligne, déposez-la directement (photo ou PDF) ; vous pouvez aussi l'apporter au studio avant votre première séance. Sans elle, nous ne pourrons pas vous accueillir en cours.
 - 12-A59 : Télécharger l'autorisation parentale (PDF)
 - 12-A60 : Proposez-vous des cours particuliers ?
 - 12-A61 : [à compléter]
@@ -470,6 +470,7 @@
 - 8-T04 : Les présentes conditions s'appliquent à tout achat de cours, de forfait ou d'abonnement auprès de Le Patio Pilates Club, 43 avenue Félix Louat, 60300 Senlis. En achetant une formule, vous les acceptez.
 - 8-T05 : 1. Les cours
 - 8-T06 : Le studio propose des cours collectifs de Pilates Reformer d'une heure, ouverts à tous les niveaux et limités à six personnes. Le planning est consultable sur la page Planning.
+- 8-T118 : Les cours sont ouverts à partir de 16 ans. Pour les élèves de 16 et 17 ans, une autorisation parentale remplie et signée par le représentant légal, accompagnée d'une copie de sa pièce d'identité, est obligatoire. Elle se dépose en ligne lors de l'inscription ou se remet au studio avant la première séance. Sans ce document, le studio ne peut pas accueillir l'élève en cours. [à préciser : sort de la séance réservée (report ou remboursement) si l'autorisation manque]
 - 8-T07 : 2. Tarifs
 - 8-T08 : Les prix sont indiqués en euros, toutes taxes comprises, sur la page Tarifs. Le prix applicable est celui affiché au moment de l'achat. Aucun frais d'inscription n'est demandé.
 - 8-T09 : 3. Offre de bienvenue
