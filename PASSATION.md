@@ -185,7 +185,7 @@ Visiteur ─► site statique (GitHub Pages)
   - La réponse « Non, j'ai 16 ou 17 ans » ajoute le tag **Mineurs › Autorisation à vérifier** ; segment **« Mineurs : autorisation à vérifier »** (Marketing › Segments, n° 108168).
   - **Contrôle manuel** : bsport ne bloque ni les réservations ni les achats selon l'âge. Avant la première séance d'un élève du segment, vérifier le document dans sa fiche (Mes documents), puis retirer le tag. Question ouverte pour bsport : restreindre des produits ou cours aux clients sans ce tag.
   - Les 4 comptes déjà inscrits (équipe) ne voient pas le formulaire (règle limitée aux nouveaux membres).
-- FAQ (question 29) et CGV (article 1, T118) mis à jour : dépôt en ligne à l'inscription ou remise au studio ; sort de la séance réservée sans autorisation encore « à préciser » dans les CGV.
+- FAQ (question 29) et CGV (article 1, T118) mis à jour : dépôt en ligne à l'inscription ou remise au studio ; règle décidée le 02/12/2026 : sans autorisation, l'élève est accueilli **une seule fois, à titre exceptionnel**, puis l'autorisation est indispensable (CGV). La FAQ et le formulaire bsport restent fermes (« nous ne pourrons pas vous accueillir ») : l'exception n'est pas mise en avant.
 
 ## Pages
 

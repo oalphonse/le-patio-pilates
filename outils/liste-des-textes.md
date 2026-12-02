@@ -470,7 +470,7 @@
 - 8-T04 : Les présentes conditions s'appliquent à tout achat de cours, de forfait ou d'abonnement auprès de Le Patio Pilates Club, 43 avenue Félix Louat, 60300 Senlis. En achetant une formule, vous les acceptez.
 - 8-T05 : 1. Les cours
 - 8-T06 : Le studio propose des cours collectifs de Pilates Reformer d'une heure, ouverts à tous les niveaux et limités à six personnes. Le planning est consultable sur la page Planning.
-- 8-T118 : Les cours sont ouverts à partir de 16 ans. Pour les élèves de 16 et 17 ans, une autorisation parentale remplie et signée par le représentant légal, accompagnée d'une copie de sa pièce d'identité, est obligatoire. Elle se dépose en ligne lors de l'inscription ou se remet au studio avant la première séance. Sans ce document, le studio ne peut pas accueillir l'élève en cours. [à préciser : sort de la séance réservée (report ou remboursement) si l'autorisation manque]
+- 8-T118 : Les cours sont ouverts à partir de 16 ans. Pour les élèves de 16 et 17 ans, une autorisation parentale remplie et signée par le représentant légal, accompagnée d'une copie de sa pièce d'identité, est obligatoire. Elle se dépose en ligne lors de l'inscription ou se remet au studio avant la première séance. Si elle manque lors de la première séance, le studio peut, à titre exceptionnel, accueillir l'élève pour cette séance ; l'autorisation est ensuite indispensable pour toute nouvelle séance.
 - 8-T07 : 2. Tarifs
 - 8-T08 : Les prix sont indiqués en euros, toutes taxes comprises, sur la page Tarifs. Le prix applicable est celui affiché au moment de l'achat. Aucun frais d'inscription n'est demandé.
 - 8-T09 : 3. Offre de bienvenue
