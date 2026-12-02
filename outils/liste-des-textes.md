@@ -231,7 +231,7 @@
 - 3-T45 : Bientôt
 - 3-T46 : Pas encore de cours le samedi.
 - 3-T47 : Des cours le samedi, ça vous intéresserait ? Dites-le-nous : si vous êtes assez nombreux, nous ouvrirons des créneaux.
-- 3-T48 : Me prévenir quand les cours du samedi ouvriront
+- 3-T48 : Me prévenir quand les cours du samedi ouvriront. Plutôt… (boutons : Le matin · L'après-midi · Peu importe ; puis formulaire bsport : « Laissez-nous votre nom et votre e-mail : on vous écrit dès que les cours du samedi matin ouvrent. » / après envoi : « Merci ! » « On vous écrit dès que les cours du samedi ouvrent. »)
 - 3-T49 : Ouverture le 8 février
 - 3-T50 : Où en sont les travaux ?
 - 3-T51 : Suivez-nous sur les réseaux pour découvrir les coulisses de l'ouverture du studio.

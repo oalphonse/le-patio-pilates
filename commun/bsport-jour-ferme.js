@@ -1,9 +1,9 @@
 /* Calendrier bsport : bloc « Pas encore de cours le samedi / dimanche ».
    Affiché SEULEMENT quand le jour choisi dans le widget est un samedi ou un dimanche ET qu'aucun cours n'y est prévu.
    - « Ça m'intéresse » : compte la personne (1 par adresse IP et par jour, API /api/interet-<jour> de serveur.py),
-     puis déplie un formulaire « Me prévenir quand les cours du <jour> ouvriront » (e-mail).
-   - Le formulaire est en DÉMO : il vérifie l'adresse et affiche un message, sans rien envoyer ni enregistrer
-     (à brancher sur l'inscription bsport, ou sur le VPS : voir PASSATION.md).
+     puis déplie « Me prévenir quand les cours du <jour> ouvriront. Plutôt… » : Le matin / L'après-midi / Peu importe.
+   - Le choix monte le widget bsport « Acquisition de leads » (nom + e-mail). bsport crée la fiche client
+     avec le tag correspondant (Clientèle › Tags : catégories « Cours samedi » et « Cours dimanche »).
    Le bloc est écrit dans la page ([data-jour-ferme], caché) ; ce script le place dans le calendrier bsport,
    à la suite des jours (bsport y laisse une zone vide de 800 px de haut), sous le bouton « Prochaine séance »
    de bsport, et l'y remet si bsport redessine.
@@ -12,6 +12,54 @@
   var API = '../api/interet-';               // en ligne : https://api.<domaine>/api/interet-
   var EN = (document.documentElement.lang || 'fr').indexOf('en') === 0;
   var NOMS = EN ? {samedi:'Saturday', dimanche:'Sunday'} : {samedi:'samedi', dimanche:'dimanche'};
+  /* Identifiants des tags bsport (Clientèle › Tags), lus dans le générateur de widget le 02/12/2026.
+     Si un tag est supprimé puis recréé dans bsport, son numéro change : le mettre à jour ici. */
+  var TAGS = {
+    samedi:   {'matin':143648, 'apres-midi':143649, 'peu-importe':146578},
+    dimanche: {'matin':146579, 'apres-midi':146580, 'peu-importe':146581}
+  };
+  var MOMENTS = EN
+    ? {'matin':'morning', 'apres-midi':'afternoon', 'peu-importe':''}
+    : {'matin':'matin', 'apres-midi':'après-midi', 'peu-importe':''};
+  var COMPANY = 7023;
+  var numeroLeads = 0;
+
+  /* Monte le widget « Acquisition de leads » de bsport dans `boite`, avec le tag du jour et du moment. */
+  function monterLeads(boite, j, m){
+    var id = 'bsport-leads-' + (++numeroLeads);
+    boite.innerHTML = '<div id="' + id + '"></div>';
+    boite.hidden = false;
+    var quand = NOMS[j] + (MOMENTS[m] ? ' ' + MOMENTS[m] : '');
+    var config = {
+      parentElement: id,
+      companyId: COMPANY,
+      franchiseId: null,
+      dialogMode: 1,
+      widgetType: 'newsletterV2',
+      showFab: false,
+      fullScreenPopup: false,
+      config: {newsletterV2: {
+        fieldsType: 'fullNameAndEmail',
+        tag_id: TAGS[j][m],
+        showTitle: false,
+        showSubtitle: true,
+        subtitle: EN
+          ? 'Leave your name and email: we\'ll write to you as soon as ' + quand + ' classes open.'
+          : 'Laissez-nous votre nom et votre e-mail : on vous écrit dès que les cours du ' + quand + ' ouvrent.',
+        showSuccessTitle: true,
+        successTitle: EN ? 'Thank you!' : 'Merci !',
+        showSuccessText: true,
+        successText: EN
+          ? 'We\'ll email you as soon as ' + NOMS[j] + ' classes open.'
+          : 'On vous écrit dès que les cours du ' + NOMS[j] + ' ouvrent.'
+      }}
+    };
+    (function monter(essai){
+      if(!document.getElementById(id)) return;          // jour changé entre-temps
+      if(!window.BsportWidget){ if(essai < 50) setTimeout(function(){ monter(essai + 1); }, 100 * essai); return; }
+      window.BsportWidget.mount(config);
+    })(1);
+  }
   /* Un bouton propre à chaque jour : on peut se dire intéressé par le samedi ET par le dimanche. */
   function texteBouton(j, fait){
     if(EN) return fait ? 'Noted for ' + NOMS[j] + ' ✓' : 'I\'m interested in ' + NOMS[j] + 's';
@@ -32,8 +80,8 @@
     if(!widget) return;
     var bouton = bloc.querySelector('[data-interet-jour]');
     var form = bloc.querySelector('[data-prevenir]');
-    var champ = form && form.querySelector('input[type="email"]');
-    var msg = bloc.querySelector('[data-prevenir-msg]');
+    var moments = form.querySelectorAll('[data-moment]');
+    var leads = form.querySelector('[data-leads]');
     var msgInteret = bloc.querySelector('[data-interet-msg]');
     var jour = null;
 
@@ -47,7 +95,7 @@
       bouton.dataset.jour = j;
       if(msgInteret) msgInteret.textContent = '';
       form.hidden = !deja;
-      if(msg){ msg.textContent = ''; msg.removeAttribute('data-etat'); }
+      choisirMoment(null);
     }
 
     function verifier(){
@@ -78,7 +126,7 @@
         .then(function(){
           try{ localStorage.setItem('interet-' + j, '1'); }catch(e){}
           if(jour === j) bouton.textContent = texteBouton(j, true);
-          if(jour === j){ form.hidden = false; if(champ) champ.focus(); }
+          if(jour === j){ form.hidden = false; if(moments[0]) moments[0].focus(); }
         })
         .catch(function(){
           if(jour === j) bouton.disabled = false;
@@ -86,21 +134,17 @@
         });
     });
 
-    form.addEventListener('submit', function(e){
-      e.preventDefault();
-      var v = (champ.value || '').trim();
-      if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)){
-        msg.dataset.etat = 'erreur';
-        msg.textContent = EN ? 'Please enter a valid email address.' : 'Vérifiez votre adresse e-mail.';
-        champ.focus();
-        return;
-      }
-      /* DÉMO : rien n'est envoyé ni enregistré. */
-      msg.dataset.etat = 'ok';
-      msg.textContent = EN
-        ? 'Thank you! We\'ll email you as soon as ' + NOMS[jour] + ' classes open.'
-        : 'Merci ! On vous écrit dès que les cours du ' + NOMS[jour] + ' ouvrent.';
-      champ.value = '';
+    /* Choix du moment : met le bouton en avant et monte le formulaire bsport avec le bon tag. */
+    function choisirMoment(m){
+      moments.forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.moment === m ? 'true' : 'false'); });
+      if(!m || !jour){ leads.innerHTML = ''; leads.hidden = true; return; }
+      monterLeads(leads, jour, m);
+    }
+    moments.forEach(function(b){
+      b.addEventListener('click', function(){
+        if(b.getAttribute('aria-pressed') === 'true') return;
+        choisirMoment(b.dataset.moment);
+      });
     });
 
     var prevu = false;

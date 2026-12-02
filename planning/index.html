@@ -266,14 +266,17 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--olive);outline-offs
         <p class="jour-ferme__texte" data-num="T47">Des cours le <span data-jour-nom>samedi</span>, ça vous intéresserait ? Dites-le-nous : si vous êtes assez nombreux, nous ouvrirons des créneaux.</p>
         <button type="button" class="jour-ferme__btn" data-interet-jour data-num="B15">Ça m'intéresse le samedi</button>
         <span class="jour-ferme__msg" data-interet-msg aria-live="polite"></span>
-        <form class="jour-ferme__form" data-prevenir hidden novalidate data-num="F01">
-          <label for="prevenir-email" data-num="T48">Me prévenir quand les cours du <span data-jour-nom>samedi</span> ouvriront</label>
-          <div class="jour-ferme__ligne">
-            <input id="prevenir-email" type="email" name="email" required autocomplete="email" inputmode="email" placeholder="votre@email.fr">
-            <button type="submit" data-num="B16">Me prévenir</button>
+        <!-- « Me prévenir » : choix du moment, puis formulaire bsport « Acquisition de leads » (nom + e-mail)
+             qui crée la fiche client avec le tag Cours <jour> › Matin / Après-midi / Peu importe (voir commun/bsport-jour-ferme.js) -->
+        <div class="jour-ferme__form" data-prevenir hidden data-num="F01">
+          <p class="jour-ferme__question" id="prevenir-question" data-num="T48">Me prévenir quand les cours du <span data-jour-nom>samedi</span> ouvriront. Plutôt…</p>
+          <div class="jour-ferme__ligne jour-ferme__moments" role="group" aria-labelledby="prevenir-question">
+            <button type="button" class="jour-ferme__moment" data-moment="matin" aria-pressed="false" data-num="B16">Le matin</button>
+            <button type="button" class="jour-ferme__moment" data-moment="apres-midi" aria-pressed="false" data-num="B19">L'après-midi</button>
+            <button type="button" class="jour-ferme__moment" data-moment="peu-importe" aria-pressed="false" data-num="B20">Peu importe</button>
           </div>
-          <p class="jour-ferme__msg" data-prevenir-msg aria-live="polite"></p>
-        </form>
+          <div class="jour-ferme__leads" data-leads hidden></div>
+        </div>
       </div>
       <!-- Avant l'ouverture (dates avant le 8 février) : placé dans le calendrier par commun/bsport-avant-ouverture.js -->
       <div class="jour-ferme avant-ouverture" data-avant-ouverture hidden data-num="C56">
