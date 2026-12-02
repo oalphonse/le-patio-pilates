@@ -11,7 +11,7 @@ Site statique (HTML/CSS/JS, sans framework ni build). Chaque sous-page est un do
 **⚠️ Référencement coupé (`noindex`) sur tout le site pendant la relecture : à retirer au lancement, voir « Référencement ».**
 
 Fait les 13 et 14/11 (détails dans « Widgets bsport sur le site ») :
-- **Planning** : calendrier bsport à la place de notre grille, couleur olive foncé, séances en colonnes Matin | Midi | Soir, bloc samedi / dimanche « Ça m'intéresse ».
+- **Planning** : calendrier bsport à la place de notre grille, couleur olive foncé, séances en colonnes Matin | Midi | Soir, bloc samedi / dimanche « Ça m'intéresse plutôt… » (inscription bsport avec tags).
 - **Tarifs** : offre première séance (Bandeau), Formules (Carte des prix), Conditions (Cartes) choisies ; achat en ligne par les widgets bsport.
 - **En-tête** : bouton espace client bsport (bonhomme) à côté de « Réserver », menu Réservations / Panier / Profil… (clics du menu réparés le 14/11 au soir : problème de `z-index`) ; plus de chevauchement du logo sur mobile.
 - **Langue de bsport = langue de la page**, même avec un navigateur en anglais.
@@ -143,8 +143,8 @@ Visiteur ─► site statique (GitHub Pages)
 - Bouton « Réserver » (contour) : il grandit un peu quand la souris arrive sur la carte et reprend sa taille quand elle part (une fois, pas en boucle). Il ne se remplit que quand on survole le bouton lui-même.
 - Recherche, filtres, lieu et points sous les jours sont masqués (une activité, une professeure, un studio).
 - **Samedi et dimanche sans cours** : quand le jour choisi est un samedi ou un dimanche et qu'il n'y a aucune séance, `commun/bsport-jour-ferme.js` place dans le calendrier le bloc « Pas encore de cours le samedi / dimanche » (C55, écrit dans `planning/index.html`).
-  - « Ça m'intéresse » (B15) compte le vote (`POST /api/interet-samedi` ou `/api/interet-dimanche`, voir « Compteurs »), puis déplie « Me prévenir quand les cours du … ouvriront. Plutôt… » (F01) : boutons Le matin (B16) · L'après-midi (B19) · Peu importe (B20).
-  - **Branché sur bsport (02/12/2026)** : le choix monte le widget bsport « Acquisition de leads » (`newsletterV2`, prénom, nom, e-mail). bsport crée la fiche client avec le tag correspondant. Tags (Clientèle › Tags) : catégorie **Cours samedi** → Matin 143648, Après-midi 143649, Peu importe 146578 ; catégorie **Cours dimanche** → Matin 146579, Après-midi 146580, Peu importe 146581. Les numéros sont dans `TAGS` en tête de `commun/bsport-jour-ferme.js` : si un tag est supprimé puis recréé dans bsport, son numéro change, le mettre à jour.
+  - « Ça m'intéresse plutôt… » (F01) : boutons Le matin (B16) · L'après-midi (B19) · L'un ou l'autre, les deux me conviennent (B20). L'ancien bouton « Ça m'intéresse » qui comptait les clics sur notre serveur (B15) a été **retiré le 02/12/2026** : tout se retrouve dans bsport.
+  - **Branché sur bsport (02/12/2026)** : le choix monte le widget bsport « Acquisition de leads » (`newsletterV2`, prénom, nom, e-mail). bsport crée la fiche client avec le tag correspondant. Tags (Clientèle › Tags) : catégorie **Cours samedi** → Matin 143648, Après-midi 143649, L'un ou l'autre 146578 ; catégorie **Cours dimanche** → Matin 146579, Après-midi 146580, L'un ou l'autre 146581. Les numéros sont dans `TAGS` en tête de `commun/bsport-jour-ferme.js` : si un tag est supprimé puis recréé dans bsport, son numéro change, le mettre à jour.
   - Rien à « publier » côté bsport : le widget leads n'est pas enregistré dans le back-office, toute sa configuration (tag, sous-titre, message après envoi) est dans le script.
   - Pour exploiter : Clientèle › Profils, filtrer par tag (ex. « Cours dimanche › Matin »), puis écrire aux personnes via Marketing.
 - L'ancienne grille (S02) est **encore dans le HTML mais masquée** (`hidden`) : à supprimer avec son CSS (`.week`, `.pgrid`…) et son JS (dont l'ancien bouton samedi) une fois le calendrier validé en ligne.
@@ -187,7 +187,7 @@ Visiteur ─► site statique (GitHub Pages)
 |---|---|
 | `/` | Accueil : hero, offre première séance, studio, attentions, cours, étapes première séance, professeure, raccourcis planning/tarifs, infos pratiques, avis, application, galerie, bandeau CTA, FAQ, pied de page |
 | `/premiere-seance/` | Déroulé d'une première séance en 3 étapes |
-| `/planning/` | Widget Calendrier bsport (réservation en direct), habillé olive foncé, séances en colonnes Matin / Midi / Soir ; bloc « Pas encore de cours le samedi / dimanche » avec « Ça m'intéresse ». L'ancienne grille est masquée |
+| `/planning/` | Widget Calendrier bsport (réservation en direct), habillé olive foncé, séances en colonnes Matin / Midi / Soir ; bloc « Pas encore de cours le samedi / dimanche » avec « Ça m'intéresse plutôt… » (inscription bsport avec tags). L'ancienne grille est masquée |
 | `/tarifs/` | Offre première séance, séances à l'unité et forfaits, abonnements, conditions ; offre première séance et formules achetables en direct (widgets bsport Cartes et Abonnement) |
 | `/contact/` | Téléphone + formulaire de contact (retiré de l'accueil) |
 | `/mentions-legales/`, `/conditions-generales-de-vente/`, `/politique-de-confidentialite/` | Pages légales (créées le 14/11, liens L16-L18 du pied de page, FR et EN). Modèles rédigés à partir des infos du site : les passages surlignés `[à compléter]` (SIRET, forme juridique, médiateur, assureur, e-mail…) sont à remplir, et la CGV (droit de rétractation) est à faire valider. Pas de version anglaise : le pied anglais pointe vers les pages françaises |
@@ -212,7 +212,7 @@ Le mode dev est désactivé (`const MODE_DEV=false;` dans `index.html`) : le pop
 - Un fichier par jour : `donnees/interet-samedi.json`, `donnees/interet-dimanche.json` (créé au premier vote).
 - Le bouton est propre à chaque jour : « Ça m'intéresse le samedi » / « … le dimanche », puis « C'est noté pour le samedi ✓ » (mémo par jour dans le navigateur, `localStorage` `interet-samedi` / `interet-dimanche`).
 - **Serveur de dev par le tunnel SSH : tout le monde arrive avec l'adresse 127.0.0.1**, donc un seul vote par jour pour tous les testeurs, tests automatiques compris. Les votes du 13/11 à 22:22 UTC (samedi et dimanche) sont de vrais clics de test du propriétaire : ne pas les effacer en croyant nettoyer un test.
-- Appelés par le bloc « Pas encore de cours le … » du Planning (`commun/bsport-jour-ferme.js`, adresse `../api/interet-<jour>`, à remplacer par `https://api.<domaine>/api/interet-` en ligne). Le navigateur retient aussi le vote (`localStorage`, clé `interet-<jour>`) pour afficher « C'est noté ✓ ».
+- **Plus appelés par le site depuis le 02/12/2026** (le Planning inscrit directement dans bsport avec des tags). L'API reste dans `serveur.py`, inutilisée. Avant : appelés par le bloc « Pas encore de cours le … » du Planning (`commun/bsport-jour-ferme.js`, adresse `../api/interet-<jour>`, à remplacer par `https://api.<domaine>/api/interet-` en ligne). Le navigateur retient aussi le vote (`localStorage`, clé `interet-<jour>`) pour afficher « C'est noté ✓ ».
 - Les IP ne sont jamais stockées en clair : empreinte SHA-256 salée dans `donnees/` (ignoré par git, ne pas versionner).
 - Le serveur bloque l'accès à `/donnees`, `/serveur.py`, `/.git`, `/.claude`.
 - En ligne, ce script tournera sur le **VPS OVH** en mode API seule (voir Architecture et hébergement) ; le site statique l'appellera sur `https://api.<domaine>`. Rien n'est encore adapté : aujourd'hui il sert aussi les pages et n'a ni CORS ni limite de requêtes.
