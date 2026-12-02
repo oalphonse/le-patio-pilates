@@ -3,13 +3,16 @@
    - « Ça m'intéresse plutôt… » : Le matin / L'après-midi / L'un ou l'autre, les deux me conviennent.
    - Le choix monte le widget bsport « Acquisition de leads » (nom + e-mail) : la personne est inscrite pour être
      prévenue, et bsport crée sa fiche client avec le tag correspondant (Clientèle › Tags : catégories
-     « Cours samedi » et « Cours dimanche », tags Matin / Après-midi / L'un ou l'autre). Tout se retrouve dans bsport :
-     plus de compteur de clics sur notre serveur.
+     « Cours samedi » et « Cours dimanche », tags Matin / Après-midi / L'un ou l'autre).
+   - Chaque clic sur un des trois boutons est aussi compté sur notre serveur (API /api/interet-<jour> de serveur.py,
+     une personne par adresse IP et par jour, dernier choix retenu), même si la personne ne remplit pas le formulaire.
+     Totaux lisibles sur /api/interet.
    Le bloc est écrit dans la page ([data-jour-ferme], caché) ; ce script le place dans le calendrier bsport,
    à la suite des jours (bsport y laisse une zone vide de 800 px de haut), sous le bouton « Prochaine séance »
    de bsport, et l'y remet si bsport redessine.
    Le jour courant est posé sur la section (data-jour-ferme="samedi|dimanche") pour le CSS. */
 (function(){
+  var API = '../api/interet-';               // en ligne : https://api.<domaine>/api/interet-
   var EN = (document.documentElement.lang || 'fr').indexOf('en') === 0;
   var NOMS = EN ? {samedi:'Saturday', dimanche:'Sunday'} : {samedi:'samedi', dimanche:'dimanche'};
   /* Identifiants des tags bsport (Clientèle › Tags), lus dans le générateur de widget le 02/12/2026.
@@ -60,6 +63,14 @@
       window.BsportWidget.mount(config);
     })(1);
   }
+  /* Compte le clic (jour + moment). Silencieux : si le serveur ne répond pas, le formulaire s'affiche quand même. */
+  function compterClic(j, m){
+    try{
+      fetch(API + j, {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({moment:m}), keepalive:true})
+        .catch(function(){});
+    }catch(e){}
+  }
+
   function jourChoisi(widget){
     var el = widget.querySelector('.bs-week__header__date__weekDay--is-selected');
     var t = el ? (el.textContent || '').trim().toLowerCase() : '';
@@ -109,7 +120,8 @@
     }
     moments.forEach(function(b){
       b.addEventListener('click', function(){
-        if(b.getAttribute('aria-pressed') === 'true') return;
+        if(b.getAttribute('aria-pressed') === 'true' || !jour) return;
+        compterClic(jour, b.dataset.moment);
         choisirMoment(b.dataset.moment);
       });
     });

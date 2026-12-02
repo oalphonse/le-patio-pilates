@@ -3,9 +3,12 @@
 
 - Sert les pages du site (comme un hébergement classique).
 - /api/interet-samedi et /api/interet-dimanche : comptent les personnes intéressées
-  par des cours ce jour-là (un fichier par jour dans donnees/).
-    POST -> enregistre un clic (1 seul par adresse IP et par jour), renvoie {"ok", "deja", "total"}
-    GET  -> renvoie {"total"}
+  par des cours ce jour-là, et à quel moment (un fichier par jour dans donnees/).
+    POST {"moment": "matin" | "apres-midi" | "les-deux"}
+         -> enregistre le clic (1 personne par adresse IP et par jour : si elle reclique,
+            son choix est remplacé, pas ajouté), renvoie {"ok", "deja", "total", "moments"}
+    GET  -> renvoie {"total", "moments": {"matin": n, "apres-midi": n, "les-deux": n}}
+- /api/interet : petite page lisible avec les totaux du samedi et du dimanche.
 Les adresses IP ne sont jamais stockées en clair : seule une empreinte salée
 (SHA-256) est gardée, suffisante pour ne compter chaque personne qu'une fois.
 
@@ -29,6 +32,9 @@ from functools import partial
 RACINE = os.path.dirname(os.path.abspath(__file__))
 DONNEES = os.path.join(RACINE, "donnees")
 JOURS_INTERET = ("samedi", "dimanche")
+MOMENTS = ("matin", "apres-midi", "les-deux")
+LIBELLES = {"matin": "Le matin", "apres-midi": "L'après-midi", "les-deux": "L'un ou l'autre",
+            "inconnu": "Sans précision (clics d'avant le 02/12/2026)"}
 FICHIER_SEL = os.path.join(DONNEES, "sel.txt")
 PORT = int(os.environ.get("PORT", "8765"))
 HOTE = os.environ.get("HOTE", "127.0.0.1")
@@ -64,6 +70,36 @@ def lire_votes(jour):
         return {"votes": {}}
 
 
+def moment_du_vote(vote):
+    # Avant le 02/12/2026, un vote n'était qu'une date (sans moment).
+    return vote.get("moment", "inconnu") if isinstance(vote, dict) else "inconnu"
+
+
+def compter(jour):
+    votes = lire_votes(jour)["votes"]
+    moments = {m: 0 for m in MOMENTS}
+    for v in votes.values():
+        m = moment_du_vote(v)
+        moments[m] = moments.get(m, 0) + 1
+    return {"total": len(votes), "moments": moments}
+
+
+def page_totaux():
+    lignes = []
+    for jour in JOURS_INTERET:
+        c = compter(jour)
+        detail = "".join(f"<tr><td>{LIBELLES.get(m, m)}</td><td>{n}</td></tr>" for m, n in c["moments"].items())
+        lignes.append(f"<h2>{jour.capitalize()} : {c['total']} personne(s)</h2><table>{detail}</table>")
+    return ("<!doctype html><meta charset='utf-8'><meta name='robots' content='noindex'>"
+            "<title>Intérêt week-end · Le Patio</title>"
+            "<style>body{font:16px system-ui,sans-serif;max-width:560px;margin:40px auto;padding:0 20px;color:#222}"
+            "h1{font-weight:500}td{padding:6px 16px 6px 0}small{color:#777}</style>"
+            "<h1>Cours du week-end : personnes intéressées</h1>" + "".join(lignes) +
+            "<p><small>Clics sur « Le matin », « L'après-midi », « L'un ou l'autre » de la page Planning, "
+            "une personne par jour (adresse IP). Les noms et e-mails de ceux qui ont rempli le formulaire "
+            "sont dans bsport (Clientèle › Tags).</small></p>")
+
+
 def ecrire_votes(jour, data):
     tmp = fichier_votes(jour) + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
@@ -96,8 +132,17 @@ class Gestionnaire(SimpleHTTPRequestHandler):
         jour = jour_api(p)
         if jour:
             with VERROU:
-                total = len(lire_votes(jour)["votes"])
-            return self.repondre_json(200, {"total": total})
+                return self.repondre_json(200, compter(jour))
+        if p.rstrip("/") == "/api/interet":
+            with VERROU:
+                corps = page_totaux().encode("utf-8")
+            self.send_response(200)
+            self.send_header("Content-Type", "text/html; charset=utf-8")
+            self.send_header("Cache-Control", "no-store")
+            self.send_header("Content-Length", str(len(corps)))
+            self.end_headers()
+            self.wfile.write(corps)
+            return
         if p.startswith(self.PRIVE):
             return self.send_error(404)
         return super().do_GET()
@@ -111,15 +156,24 @@ class Gestionnaire(SimpleHTTPRequestHandler):
         jour = jour_api(self.chemin())
         if not jour:
             return self.send_error(404)
+        try:
+            longueur = min(int(self.headers.get("Content-Length") or 0), 1000)
+            corps = json.loads(self.rfile.read(longueur) or b"{}")
+        except (ValueError, json.JSONDecodeError):
+            corps = {}
+        moment = corps.get("moment") if isinstance(corps, dict) else None
+        if moment not in MOMENTS:
+            return self.repondre_json(400, {"ok": False, "erreur": "moment inconnu"})
         empreinte = hashlib.sha256((SEL + self.ip_client()).encode("utf-8")).hexdigest()
         with VERROU:
             data = lire_votes(jour)
             deja = empreinte in data["votes"]
-            if not deja:
-                data["votes"][empreinte] = datetime.now(timezone.utc).isoformat(timespec="seconds")
-                ecrire_votes(jour, data)
-            total = len(data["votes"])
-        self.repondre_json(200, {"ok": True, "deja": deja, "total": total})
+            # Une personne = un vote par jour ; si elle change d'avis, on garde son dernier choix.
+            data["votes"][empreinte] = {"moment": moment,
+                                        "date": datetime.now(timezone.utc).isoformat(timespec="seconds")}
+            ecrire_votes(jour, data)
+            totaux = compter(jour)
+        self.repondre_json(200, dict(totaux, ok=True, deja=deja))
 
     def end_headers(self):
         # En local, toujours revalider les fichiers : une modification se voit dès le rechargement.
