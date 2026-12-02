@@ -72,11 +72,20 @@
     if(principal){ principal.setAttribute('aria-label','Mon espace'); principal.title='Mon espace'; }
     if(b!==bloc){ bloc=b; suivre(); }
   }
+  /* Le bloc habillé n'est « bon » que s'il est encore dans la page ET affichable (rond principal présent,
+     taille non nulle, pas masqué) : sinon le lien bonhomme de secours reprend sa place, pour que l'en-tête
+     ne se retrouve jamais sans bouton de connexion (signalé le 02/12/2026, cas non reproduit). */
+  function utilisable(b){
+    if(!b||!b.isConnected) return false;
+    const rond=b.querySelector(':scope > button:last-child'); if(!rond) return false;
+    const r=rond.getBoundingClientRect(), s=getComputedStyle(b);
+    return r.width>0 && r.height>0 && s.visibility!=='hidden' && s.display!=='none';
+  }
   function verifier(){
     const b=blocFlottant();
     if(b) habiller(b);
     else if(bloc&&!bloc.isConnected) bloc=null;
-    place.classList.toggle('fab-ok', !!(bloc&&bloc.isConnected));
+    place.classList.toggle('fab-ok', utilisable(bloc));
   }
   function installer(){
     if(!window.BsportWidget&&!document.getElementById('bsport-widget-cdn')){
@@ -87,6 +96,7 @@
     document.body.appendChild(boite);
     /* MutationObserver : le bloc est habillé avant son premier affichage (jamais visible en bas à gauche). */
     new MutationObserver(verifier).observe(document.body,{childList:true,subtree:true});
+    setInterval(verifier,2000); // filet : un changement de style seul ne déclenche pas l'observateur
     window.addEventListener('scroll',suivre,{passive:true});
     window.addEventListener('resize',demander);
     if(window.ResizeObserver) new ResizeObserver(demander).observe(document.querySelector('.site-header')||document.body);
