@@ -1,6 +1,6 @@
 # Passation — site Le Patio Pilates Club
 
-Studio de Pilates Reformer à Senlis (43 avenue Félix Louat, 60300). Ouverture le **1er février**, 6 Reformers, réservations sur **bsport**.
+Studio de Pilates Reformer à Senlis (43 avenue Félix Louat, 60300). Ouverture le **8 février**, 6 Reformers, réservations sur **bsport**.
 
 Site statique (HTML/CSS/JS, sans framework ni build). Chaque sous-page est un dossier avec un `index.html` pour avoir des URL propres.
 
@@ -200,7 +200,7 @@ Règles du projet :
 
 ## Popup « Coming soon » (accueil)
 
-Il s'ouvre 2 s après l'arrivée et affiche un compte à rebours jusqu'au 1er février à 9h00, un bouton « Découvrir » et un lien « Me prévenir à l'ouverture » qui déplie l'inscription e-mail (l'ancienne section newsletter).
+Il s'ouvre 2 s après l'arrivée et affiche un compte à rebours jusqu'au 8 février à 9h00, un bouton « Découvrir » et un lien « Me prévenir à l'ouverture » qui déplie l'inscription e-mail (l'ancienne section newsletter).
 
 Le mode dev est désactivé (`const MODE_DEV=false;` dans `index.html`) : le popup ne s'affiche qu'une fois par heure et par visiteur (localStorage). Le repasser à `true` pour le revoir à chaque chargement pendant les tests.
 

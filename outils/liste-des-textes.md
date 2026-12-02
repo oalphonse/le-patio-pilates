@@ -2,7 +2,7 @@
 
 ## 1 · Accueil  (/)
 
-- 1-T01 : Ouverture le 1er février à Senlis · Première séance : une séance achetée, une séance offerte · Voir l'offre
+- 1-T01 : Ouverture le 8 février à Senlis · Première séance : une séance achetée, une séance offerte · Voir l'offre
 - 1-T02 : Votre nouveau studio de Pilates à Senlis
 - 1-T03 : Votre nouveau studio de Pilates à Senlis Prenez le temps de bien bouger.
 - 1-T04 : Cours tous niveaux Sans frais d'inscription Sans engagement
@@ -75,7 +75,7 @@
 - 1-T86 : Jeudi · 17h45 Réserver
 - 1-T87 : Vendredi · 13h00 Réserver
 - 1-T91 : Votre première séance vous attend.
-- 1-T92 : Ouverture le 1er février · 43 avenue Félix Louat, Senlis Y aller →
+- 1-T92 : Ouverture le 8 février · 43 avenue Félix Louat, Senlis Y aller →
 - 1-T93 : Questions fréquentes
 - 1-T94 : Je n'ai jamais fait de Reformer, est-ce pour moi ?
 - 1-T95 : Oui ! Au Patio, le Pilates, c'est pour tout le monde. Les cours sont ouverts à tous les niveaux et limités à six personnes : la professeure vous guide pas à pas et adapte les exercices à votre corps.
@@ -88,7 +88,7 @@
 - 1-T102 : Comment accéder au studio et où me garer ?
 - 1-T103 : L'accès au studio est sécurisé. Les codes du parking et du studio vous sont envoyés à la réservation. Vous trouverez sur place un parking privé avec six places dédiées aux élèves du studio, ainsi qu'un parking public en complément.
 - 1-T104 : COMING SOON
-- 1-T105 : Le studio ouvre ses portes le 1er février à Senlis.
+- 1-T105 : Le studio ouvre ses portes le 8 février à Senlis.
 - 1-T106 : -- jours -- heures -- minutes -- secondes
 - 1-T107 : Un e-mail à l'ouverture et les offres de lancement, rien de plus.
 - 1-T108 : C'est noté ✓ On vous écrit dès l'ouverture.
@@ -232,7 +232,7 @@
 - 3-T46 : Pas encore de cours le samedi.
 - 3-T47 : Des cours le samedi, ça vous intéresserait ? Dites-le-nous : si vous êtes assez nombreux, nous ouvrirons des créneaux.
 - 3-T48 : Me prévenir quand les cours du samedi ouvriront
-- 3-T49 : Ouverture le 1er février
+- 3-T49 : Ouverture le 8 février
 - 3-T50 : Où en sont les travaux ?
 - 3-T51 : Suivez-nous sur les réseaux pour découvrir les coulisses de l'ouverture du studio.
 - 3-T109 : 43 avenue Félix Louat 60300 Senlis Y aller →

@@ -1,10 +1,10 @@
 /* Calendrier bsport : bloc « Où en sont les travaux ? » (liens Instagram / Facebook).
-   Affiché quand le jour choisi dans le widget est AVANT l'ouverture du studio (1er février 2027) et qu'aucun cours n'y est prévu.
+   Affiché quand le jour choisi dans le widget est AVANT l'ouverture du studio (8 février 2027) et qu'aucun cours n'y est prévu.
    Il prend alors la place du bloc « Pas encore de cours le samedi / dimanche » (voir commun/bsport-jour-ferme.js).
    Le jour choisi est lu dans le widget : semaine affichée (« Lun. 09/11 - Dim. 15/11 », l'année n'apparaît que si
    ce n'est pas l'année en cours) + numéro du jour sélectionné. */
 (function(){
-  var OUVERTURE = new Date(2027, 1, 1);   // 1er février 2027 (les mois commencent à 0)
+  var OUVERTURE = new Date(2027, 1, 8);   // 8 février 2027 (les mois commencent à 0)
 
   function dateChoisie(widget){
     var lib = widget.querySelector('.bs-marketplace-date-picker__placeholder');
