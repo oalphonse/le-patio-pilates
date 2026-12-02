@@ -1,8 +1,9 @@
 /* Squelette de chargement des widgets bsport (voir commun/bsport-squelette.css).
    <div class="squelette" data-squelette-pour="<id du widget>" data-squelette-pret="<sélecteur>"> … </div>
    - au départ, le widget est rendu en coulisse (attribut data-squelette-attente : hauteur 0) et le squelette est montré ;
-   - dès qu'un élément « prêt » apparaît dans le widget (pour le calendrier : un créneau, ou le bouton
-     « Prochaine séance » quand la journée est vide), le squelette disparaît et le widget prend sa place ;
+   - dès qu'un élément « prêt » apparaît dans le widget (pour le calendrier : un créneau, le bouton
+     « Prochaine séance » quand la journée est vide, ou la date du jour affiché : avant l'ouverture, bsport
+     n'affiche ni créneau ni « Prochaine séance »), le squelette disparaît et le widget prend sa place ;
    - au bout de 15 s sans réponse, le message [data-squelette-lent] du squelette s'affiche (lien direct vers bsport) ;
      le squelette reste remplacé dès que bsport finit par répondre. */
 (function(){
