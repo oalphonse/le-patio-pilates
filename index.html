@@ -121,11 +121,13 @@ section{scroll-margin-top:96px}
 .count small{font-size:9.5px;font-weight:600;letter-spacing:.06em;color:var(--tan-2);text-transform:uppercase}
 .btn-prevenir{background:none;border:0;color:var(--tan-2);font:500 14px/1 var(--font);text-decoration:underline;text-underline-offset:4px;cursor:pointer;padding:4px 8px;margin-top:-4px}
 .btn-prevenir:hover{color:var(--paper)}
-.popup-news{display:flex;gap:8px;width:100%;max-width:400px;flex-wrap:wrap;justify-content:center}
-.popup-news input{flex:1 1 200px;min-width:0;font:15px var(--font);border:0;border-radius:999px;padding:0 20px;height:48px;background:var(--paper);color:var(--ink)}
-.popup-news .btn{flex:0 0 auto}
-.popup-news small{flex-basis:100%;font-size:12px;color:var(--tan-2)}
-.popup-news-ok{font-size:15px;color:var(--paper)!important}
+.popup-news{display:grid;gap:8px;width:100%;max-width:420px;justify-items:center}
+.popup-leads{width:100%;min-height:150px;text-align:left}
+.popup-news small{font-size:12px;color:var(--tan-2)}
+/* Widget bsport dans le popup olive : carte crème, champs et bouton arrondis comme le site */
+.popup-leads input{border-radius:999px!important;font-family:var(--font)!important}
+.popup-leads button{border-radius:999px!important;background:var(--olive)!important;color:var(--paper)!important;font-family:var(--font)!important}
+.popup-leads a[href*="bsport"]{opacity:.7}
 .popup [hidden]{display:none!important}
 @media (max-width:420px){.popup-in{padding:36px 20px 28px}.count{gap:6px}.count div{width:60px;height:60px}.count b{font-size:22px}}
 
@@ -423,7 +425,7 @@ html.lb-bloque{overflow:hidden}
 
 /* Mobile et tablette : zones tactiles ≥ 44 px, champs en 16 px (pas de zoom iPhone). Sans effet au-dessus de 1180 px. */
 @media (max-width:1180px){
-  .popup-news input{font-size:16px}
+  .popup-leads input{font-size:16px!important}
 }
 @media (max-width:980px){
   .announce a{padding-block:14px;margin-block:-14px}
@@ -881,13 +883,12 @@ html.lb-bloque{overflow:hidden}
     <button type="button" class="btn btn-light" data-num="B12" id="popup-decouvrir">Découvrir</button>
     <!-- Newsletter (déplacée depuis l'accueil) -->
     <button type="button" class="btn-prevenir" data-num="B13" id="popup-prevenir" aria-expanded="false" aria-controls="popup-news">Me prévenir à l'ouverture</button>
-    <form class="popup-news" data-num="F01" id="popup-news" novalidate hidden data-tag="newsletter" data-st="ajout">
-      <label for="n-mail" style="position:absolute;left:-9999px">E-mail</label>
-      <input id="n-mail" data-num="F02" type="email" placeholder="vous@exemple.fr" autocomplete="email" autocapitalize="off" spellcheck="false" required>
-      <button class="btn btn-light" type="submit" data-num="B14">Je m'inscris</button>
+    <!-- Inscription : widget bsport « Acquisition de leads » (prénom + e-mail), tag Ouverture du studio › Me prévenir (146582).
+         Les inscrits sont dans bsport (Clientèle › Profils, segment « Prévenir à l'ouverture ») ; les e-mails partent de bsport. -->
+    <div class="popup-news" data-num="F01" id="popup-news" hidden data-tag="newsletter" data-st="ajout">
+      <div class="popup-leads" id="bsport-widget-popup-leads"></div>
       <small data-num="T107">Un e-mail à l'ouverture et les offres de lancement, rien de plus.</small>
-    </form>
-    <p class="popup-news-ok" data-num="T108" id="popup-news-ok" hidden>C'est noté ✓ On vous écrit dès l'ouverture.</p>
+    </div>
   </div>
 </dialog>
 
@@ -942,12 +943,18 @@ html.lb-bloque{overflow:hidden}
   document.getElementById('popup-decouvrir').addEventListener('click',()=>d.close());
   d.addEventListener('click',e=>{ if(e.target===d) d.close(); }); // clic à côté
   const bp=document.getElementById('popup-prevenir'), fn=document.getElementById('popup-news');
-  bp.addEventListener('click',()=>{ bp.hidden=true; fn.hidden=false; bp.setAttribute('aria-expanded','true'); fn.querySelector('input').focus(); });
-  fn.addEventListener('submit',e=>{
-    e.preventDefault(); const i=fn.querySelector('input');
-    if(!i.value||!i.validity.valid){ i.focus(); i.setCustomValidity(''); fn.querySelector('small').textContent="Entrez une adresse e-mail valide."; return; }
-    fn.hidden=true; document.getElementById('popup-news-ok').hidden=false; // démo : l'envoi sera branché à la mise en ligne
-  });
+  /* « Me prévenir à l'ouverture » : charge le widget bsport « Acquisition de leads » à la demande (pas sur chaque visite).
+     bsport crée la fiche client avec le tag Ouverture du studio › Me prévenir (146582 : si le tag est recréé, mettre à jour). */
+  let leadsMonte=false;
+  function monterLeads(){
+    if(leadsMonte) return; leadsMonte=true;
+    if(!document.getElementById('bsport-widget-cdn')){ const s=document.createElement('script'); s.id='bsport-widget-cdn'; s.src='https://cdn.bsport.io/scripts/widget.js'; document.head.appendChild(s); }
+    const config={parentElement:'bsport-widget-popup-leads',companyId:7023,franchiseId:null,dialogMode:1,widgetType:'newsletterV2',showFab:false,fullScreenPopup:false,
+      config:{newsletterV2:{fieldsType:'firstNameAndEmail',tag_id:146582,showTitle:false,showSubtitle:false,
+        showSuccessTitle:true,successTitle:"C'est noté !",showSuccessText:true,successText:"On vous écrit dès l'ouverture du studio, le 8 février."}}};
+    (function monter(n){ if(window.BsportWidget) return window.BsportWidget.mount(config); if(n<60) setTimeout(()=>monter(n+1),150); })(1);
+  }
+  bp.addEventListener('click',()=>{ bp.hidden=true; fn.hidden=false; bp.setAttribute('aria-expanded','true'); monterLeads(); });
 })();
 
 

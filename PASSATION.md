@@ -75,7 +75,7 @@ Visiteur ─► site statique (GitHub Pages)
 | Planning et réservation | **bsport** | Widget « Calendrier » (Paramètres → Widgets) |
 | Achat des packs, forfaits, abonnements, offre première séance | **bsport** | Widget « Pass » ou lien direct vers la page de paiement de chaque pack |
 | Compte client (« Mon compte ») | **bsport** | Lien fourni par bsport |
-| Inscription « Me prévenir à l'ouverture » / newsletter | **bsport** | Widget « acquisition de leads » (e-mail seul) ; les inscrits deviennent des contacts bsport avec le tag « Newsletter » |
+| Inscription « Me prévenir à l'ouverture » / newsletter | **bsport** | Widget « acquisition de leads » (prénom + e-mail), **branché le 02/12/2026** ; les inscrits deviennent des fiches clients bsport avec le tag « Ouverture du studio › Me prévenir » |
 | Envoi des newsletters | **bsport** | Marketing → smartlists. Uniquement vers les contacts présents dans bsport |
 | Suivi des visites (GA4, pixel Meta) | **bsport** + Google Tag Manager | Événements bsport récupérés dans GTM |
 | Compteurs « Ça m'intéresse » du samedi et du dimanche (et futurs petits boutons du même type) | **VPS OVH** | `serveur.py` en mode API |
@@ -202,7 +202,11 @@ Règles du projet :
 
 ## Popup « Coming soon » (accueil)
 
-Il s'ouvre 2 s après l'arrivée et affiche un compte à rebours jusqu'au 8 février à 9h00, un bouton « Découvrir » et un lien « Me prévenir à l'ouverture » qui déplie l'inscription e-mail (l'ancienne section newsletter).
+Il s'ouvre 2 s après l'arrivée et affiche un compte à rebours jusqu'au 8 février à 9h00, un bouton « Découvrir » et un lien « Me prévenir à l'ouverture » qui déplie l'inscription.
+- **Inscription branchée sur bsport (02/12/2026)** : le lien charge à la demande le widget bsport « Acquisition de leads » (prénom + e-mail, conteneur `#bsport-widget-popup-leads` : l'id doit contenir « bsport-widget » pour que bsport applique ses styles). bsport crée la fiche client avec le tag **Ouverture du studio › Me prévenir (146582)** ; si le tag est recréé, mettre à jour `tag_id` dans `index.html`.
+- **Segment bsport « Prévenir à l'ouverture »** (Marketing › Segments › Personnalisés, n° 108162) : clients actifs avec ce tag.
+- **E-mails (Marketing › Modèles)** : « Ouverture · 1 · Confirmation d'inscription » et « Ouverture · 2 · Annonce de l'ouverture (8 février) », aux couleurs du site (olive, crème, sable). Les maquettes d'origine sont dans `outils/emails/` (la version de référence est celle de bsport, modifiable dans son éditeur).
+- **À activer par le studio** (pas fait, envoi réel aux clients) : dans le segment, onglet **Automatisations** → e-mail 1 à l'entrée dans le segment (bsport vérifie toutes les 24 h) ; onglet **Campagnes** → e-mail 2 programmé pour le 8 février au matin. bsport n'envoie les campagnes qu'aux clients ayant accepté les communications marketing : vérifier avec une vraie inscription test.
 
 Le mode dev est désactivé (`const MODE_DEV=false;` dans `index.html`) : le popup ne s'affiche qu'une fois par heure et par visiteur (localStorage). Le repasser à `true` pour le revoir à chaque chargement pendant les tests.
 
@@ -219,7 +223,6 @@ Le mode dev est désactivé (`const MODE_DEV=false;` dans `index.html`) : le pop
 
 ## Ce qui est en démo (rien n'est envoyé)
 
-- Inscription e-mail du popup : valide la saisie puis affiche un message, sans envoi. À remplacer par le **widget leads bsport**.
 - Formulaire de contact (`/contact/`) : idem, sans envoi. À remplacer par des **liens directs** (e-mail, téléphone).
 - Achat en ligne : **branché** sur Tarifs (offre première séance et formules, widgets bsport) ; sur Réserver ma première séance, dans les propositions A / B / C, pas dans « Site actuel ».
 - Tous les boutons « Réserver » mènent au **planning** et les créneaux à l'offre première séance, en attendant de brancher les **liens bsport** par produit (voir « bsport : ce qu'on sait »).
