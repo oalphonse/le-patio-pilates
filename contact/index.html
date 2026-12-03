@@ -298,7 +298,12 @@ document.getElementById('cform').addEventListener('submit',e=>{
   e.preventDefault();const ok=document.getElementById('form-ok');
   const f=e.currentTarget;
   if(!f.querySelector('#c-nom').value||!f.querySelector('#c-mail').validity.valid||!f.querySelector('#c-ok').checked){ok.hidden=false;ok.textContent="Renseignez votre nom, un e-mail valide et cochez la case de consentement.";return;}
-  ok.hidden=false;ok.textContent="Merci, votre message est prêt. L'envoi sera branché à la mise en ligne.";
+  /* Pas de serveur d'envoi : on ouvre la messagerie du visiteur avec un e-mail prérempli pour contact@lepatio-pilates.fr */
+  const v=s=>f.querySelector(s).value.trim();
+  const objet='[Site] '+(v('#c-objet')||'Demande')+' · '+v('#c-nom');
+  const corps=(v('#c-msg')||'')+'\n\n—\n'+v('#c-nom')+'\n'+v('#c-mail');
+  window.location.href='mailto:contact@lepatio-pilates.fr?subject='+encodeURIComponent(objet)+'&body='+encodeURIComponent(corps);
+  ok.hidden=false;ok.innerHTML='Votre messagerie s\'ouvre avec votre message : il ne reste qu\'à l\'envoyer. Rien ne s\'ouvre ? Écrivez-nous directement à <a href="mailto:contact@lepatio-pilates.fr">contact@lepatio-pilates.fr</a>.';
 });
 </script>
 <script src="../commun/entete.js"></script>
