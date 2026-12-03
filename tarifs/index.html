@@ -9,7 +9,7 @@
 <link rel="icon" type="image/png" href="../logo/icone-le-patio.png">
 <link rel="apple-touch-icon" href="../logo/icone-le-patio.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Mrs+Saint+Delafield&display=swap">
 <style>
 :root{
   --cream:#F9F7F1; --paper:#FDFCF9; --sand:#EBE6DC; --tan:#C2B88F; --tan-2:#DBD1A8; --khaki:#9E9466;
@@ -107,6 +107,24 @@ a:focus-visible{outline:2px solid var(--olive);outline-offset:3px}
 @media (max-width:640px){.logo img{height:52px}}
 
 /* Mobile et tablette : zones tactiles ≥ 44 px. Sans effet au-dessus de 980 px. */
+
+/* ===== Cartes cadeaux (« Offrir Le Patio », S26) : texte + visuel à gauche, widget bsport « giftcard » à droite ===== */
+.cadeau{background:var(--cream);scroll-margin-top:110px}
+.cadeau .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:56px;align-items:start;padding-block:56px 64px}
+.cadeau-txt{display:grid;gap:16px;position:sticky;top:150px}
+.cadeau-txt h2{font-size:clamp(30px,3.4vw,44px);line-height:1.15}
+.cadeau-txt h2 em{font-style:normal;font-family:"Mrs Saint Delafield",cursive;font-size:1.9em;font-weight:400;color:var(--olive);line-height:.9;display:inline-block;margin-top:4px}
+.cadeau-txt > p{color:var(--brown);font-size:17px;line-height:1.6}
+.cadeau-visuel{margin-top:8px;border-radius:18px;overflow:hidden;box-shadow:0 18px 40px rgba(69,61,10,.14)}
+.cadeau-visuel img{display:block;width:100%;height:auto}
+.cadeau-points{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:15.5px;color:var(--ink)}
+.cadeau-points li{display:flex;gap:12px;align-items:flex-start}
+.cadeau-points li::before{content:"✓";flex:none;width:22px;height:22px;border-radius:50%;background:var(--olive);color:var(--paper);font-size:10px;display:grid;place-items:center;margin-top:1px}
+.cadeau-widget{min-height:260px}
+.cadeau-attente{background:var(--paper);border:1px dashed var(--tan);border-radius:18px;padding:28px;color:var(--brown);font-size:15px;text-align:center}
+.cadeau-attente[hidden]{display:none}
+@media (max-width:1000px){.cadeau .wrap{grid-template-columns:1fr;gap:32px}.cadeau-txt{position:static}}
+@media (max-width:640px){.cadeau .wrap{padding-block:40px 48px}}
 
 /* ===== Conditions (« Bon à savoir », 4 cartes) ===== */
 .ca h2{font-size:clamp(28px,3vw,38px);line-height:1.15}
@@ -306,6 +324,42 @@ function MountBsportWidget(config, repeat = 1) {
   </script>
 
 
+  <!-- Cartes cadeaux : widget bsport « giftcard » (9 cartes : séance, offre découverte, forfaits 5/10/20/30, 1 mois d'abonnement 5 ou 10 séances, montant libre).
+       Tant que les cartes ne sont pas publiées dans bsport, le widget est vide : le message .cadeau-attente s'affiche à la place. -->
+  <section class="cadeau" id="cartes-cadeaux" aria-label="Cartes cadeaux" data-num="S26">
+    <div class="wrap">
+      <div class="cadeau-txt">
+        <div class="eyebrow" data-num="T160">Offrir Le Patio</div>
+        <h2 data-num="T161">Une carte cadeau,<br><em>écrite à la main.</em></h2>
+        <p data-num="T162">Une séance, un forfait, un mois d'abonnement ou le montant de votre choix : offrez du Pilates Reformer à Senlis.</p>
+        <ul class="cadeau-points" data-num="T163">
+          <li>Envoyée par e-mail, à imprimer ou à transférer</li>
+          <li>Valable 1 an, sur toutes nos formules</li>
+          <li>Cours d'1 h, tous niveaux, 6 places au plus</li>
+        </ul>
+        <div class="cadeau-visuel" data-num="I20"><img src="../photos-le-patio/carte-cadeau-le-patio.jpg" alt="Carte cadeau Le Patio, écrite à la main : « Pour toi, une séance de Pilates Reformer »" width="1280" height="720" loading="lazy"></div>
+      </div>
+      <div class="cadeau-widget">
+        <div id="bsport-widget-cartes-cadeaux" class="bsport-widget" data-num="C60"></div>
+        <p class="cadeau-attente" data-cadeau-attente hidden data-num="T164">Les cartes cadeaux arrivent très bientôt. En attendant, écrivez-nous à <a href="mailto:contact@lepatio-pilates.fr">contact@lepatio-pilates.fr</a> ou appelez le <a href="tel:+33365658429">03 65 65 84 29</a>.</p>
+      </div>
+    </div>
+  </section>
+  <script>
+  MountBsportWidget({
+    "parentElement": "bsport-widget-cartes-cadeaux",
+    "companyId": 7023, "franchiseId": null, "dialogMode": 1,
+    "widgetType": "giftcard", "showFab": false, "fullScreenPopup": false, "styles": undefined,
+    "config": { "giftcard": {} }
+  })
+  /* Widget vide (cartes non publiées) au bout de 8 s : message d'attente à la place */
+  setTimeout(function(){
+    var w=document.getElementById('bsport-widget-cartes-cadeaux');
+    var vide=!w.querySelector('button, [class*="card"]') || !/€/.test(w.textContent);
+    document.querySelector('[data-cadeau-attente]').hidden=!vide;
+  },8000);
+  </script>
+
   <!-- Conditions (« Bon à savoir ») : 4 cartes avec icône -->
   <section class="ca" aria-label="Bon à savoir" data-num="S11">
     <div class="wrap">
@@ -399,7 +453,7 @@ function MountBsportWidget(config, repeat = 1) {
     <div data-tag="reseaux" data-st="svg"><h4 data-num="T112">Nous suivre</h4><a href="https://www.instagram.com/lepatio.pilatesclub" target="_blank" rel="noopener noreferrer" data-num="L12"><svg class="ico-reseau" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="plein" cx="17.3" cy="6.7" r="1.1"/></svg>@lepatio.pilatesclub</a><a href="https://www.facebook.com/profile.php?id=61596106065468" target="_blank" rel="noopener noreferrer" data-num="L13"><svg class="ico-reseau" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M15.5 8H14a2 2 0 0 0-2 2v11M9.5 13h5.5"/></svg>Le Patio - Pilates Club</a></div>
     <div><h4 data-num="T113">Réserver</h4><p data-num="T114">Tous les cours se réservent<br>sur notre site ou l'application.</p></div>
     <div><h4 data-num="T115">Informations</h4><a href="../faq/" data-num="L15">FAQ</a><a href="../mentions-legales/" data-num="L16">Mentions légales</a><a href="../conditions-generales-de-vente/" data-num="L17">Conditions générales de vente</a><a href="../politique-de-confidentialite/" data-num="L18">Politique de confidentialité</a></div>
-    <div><h4 data-num="T116">Navigation</h4><a href="../premiere-seance/" data-num="L19">Première séance</a><a href="../#le-studio" data-num="L20">Le studio</a><a href="../cours/" data-num="L21">Les cours</a><a href="../planning/" data-num="L22">Planning</a><a href="../tarifs/" data-num="L23">Tarifs</a><a href="../contact/" data-num="L24">Contact</a></div>
+    <div><h4 data-num="T116">Navigation</h4><a href="../premiere-seance/" data-num="L19">Première séance</a><a href="../#le-studio" data-num="L20">Le studio</a><a href="../cours/" data-num="L21">Les cours</a><a href="../planning/" data-num="L22">Planning</a><a href="../tarifs/" data-num="L23">Tarifs</a><a href="../tarifs/#cartes-cadeaux" data-num="L25">Cartes cadeaux</a><a href="../contact/" data-num="L24">Contact</a></div>
   </div>
   <div class="wrap copy"><span data-num="T117">© Le Patio Pilates Club · Senlis</span><span class="signature">Site réalisé par Fabian Le Maux - LEMAUX&amp;SCHODER</span></div>
 </footer>

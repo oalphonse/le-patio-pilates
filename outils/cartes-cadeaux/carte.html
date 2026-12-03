@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Carte cadeau · Le Patio</title>
+<!-- Visuels des cartes cadeaux bsport (1280 × 720).
+     Paramètres : ?style=lettre|postale|enveloppe&titre=Une%20séance&detail=1%20cours%20de%20Pilates%20Reformer
+     Rendu : Chrome headless --screenshot --window-size=1280,720 (voir PASSATION.md). -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Mrs+Saint+Delafield&family=Caveat:wght@400;500;600&family=La+Belle+Aurore&family=Dancing+Script:wght@500;600&display=block">
+<style>
+:root{--olive:#5E530E;--olive-d:#453D0A;--olive-l:#7A6B2A;--cream:#F9F7F1;--paper:#FDFCF9;--sand:#EBE6DC;--sand-2:#E6DEC7;--tan:#C2B88F;--tan-2:#DBD1A8;--khaki:#9E9466;--brown:#574325;--muted:#8B7B60;--terra:#B5653E}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1280px;height:720px;overflow:hidden}
+body{font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased}
+.scene{position:relative;width:1280px;height:720px;overflow:hidden}
+/* logo transparent crème, reteinté à volonté par masque */
+.logo{display:block;background:currentColor;-webkit-mask:var(--m-logo) center/contain no-repeat;mask:var(--m-logo) center/contain no-repeat}
+.logo.lp{-webkit-mask-image:var(--m-lp);mask-image:var(--m-lp)}
+/* grain de papier */
+.grain::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.22;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .38 0 0 0 0 .22 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
+.caps{font-size:13px;font-weight:600;letter-spacing:.22em;text-transform:uppercase}
+
+/* ===== A · LA LETTRE ===== */
+.lettre{background:radial-gradient(120% 90% at 30% 20%,#F1ECE1 0%,#E6DECB 60%,#DCD2BB 100%)}
+.lettre .feuille{position:absolute;left:150px;top:70px;width:820px;height:580px;background:var(--paper);border-radius:6px;transform:rotate(-2.2deg);
+  box-shadow:0 2px 2px rgba(69,61,10,.08),0 18px 40px rgba(69,61,10,.18),0 40px 90px rgba(69,61,10,.12)}
+.lettre .feuille.grain::after{border-radius:6px}
+.lettre .pli{position:absolute;left:0;right:0;top:50%;height:1px;background:linear-gradient(90deg,transparent,rgba(87,67,37,.12) 15%,rgba(87,67,37,.12) 85%,transparent)}
+.lettre .contenu{position:absolute;inset:56px 70px 50px 74px;color:var(--olive-d)}
+.lettre .en-tete{display:flex;align-items:center;gap:16px;color:var(--olive)}
+.lettre .en-tete .logo{width:74px;height:74px}
+.lettre .en-tete .caps{font-size:12px;color:var(--khaki)}
+.lettre .main{font-family:"Mrs Saint Delafield",cursive;color:var(--olive);line-height:1}
+.lettre .pour{font-size:64px;margin-top:30px;transform:rotate(-1deg)}
+.lettre .titre{font-size:150px;margin:6px 0 0 30px;color:var(--olive-d)}
+.lettre .detail{font-family:"La Belle Aurore",cursive;font-size:30px;color:var(--brown);margin:26px 0 0 40px;max-width:600px;line-height:1.3}
+.lettre .signe{position:absolute;right:0;bottom:6px;text-align:right}
+.lettre .signe .main{font-size:62px}
+.lettre .signe .caps{font-size:11px;color:var(--khaki);margin-top:4px}
+.lettre .sceau{position:absolute;right:120px;top:96px;width:150px;height:150px;border-radius:50%;
+  background:radial-gradient(circle at 38% 32%,#7d7020 0%,var(--olive) 45%,var(--olive-d) 100%);
+  box-shadow:inset 0 0 0 7px rgba(255,255,255,.06),inset 0 -6px 14px rgba(0,0,0,.35),0 10px 22px rgba(69,61,10,.35);
+  display:grid;place-items:center;transform:rotate(8deg)}
+.lettre .sceau::before{content:"";position:absolute;inset:-9px;border-radius:47% 53% 49% 51%/52% 46% 54% 48%;background:var(--olive-d);z-index:-1;filter:blur(.3px)}
+.lettre .sceau .logo{width:112px;height:112px;color:rgba(240,234,214,.85)}
+.lettre .brin{position:absolute;left:880px;top:430px;width:360px;height:260px;color:var(--olive-l);opacity:.85;transform:rotate(-24deg)}
+
+/* ===== B · LA CARTE POSTALE ===== */
+.postale{background:linear-gradient(160deg,#B9673F 0%,#A8573A 100%)}
+.postale .carte{position:absolute;left:90px;top:56px;width:1100px;height:608px;background:var(--paper);border-radius:10px;transform:rotate(1.2deg);
+  box-shadow:0 20px 50px rgba(60,25,10,.35),0 3px 6px rgba(60,25,10,.2);display:grid;grid-template-columns:1fr 1px 1fr;padding:56px 56px 50px}
+.postale .carte.grain::after{border-radius:10px}
+.postale .sep{background:linear-gradient(transparent,rgba(87,67,37,.35) 12%,rgba(87,67,37,.35) 88%,transparent)}
+.postale .gauche{padding-right:46px;display:flex;flex-direction:column;color:var(--olive-d)}
+.postale .gauche .caps{color:var(--terra);font-size:12px}
+.postale .gauche .titre{font-family:"Caveat",cursive;font-weight:600;font-size:118px;line-height:.95;color:var(--olive);margin-top:18px}
+.postale .gauche .detail{font-family:"Caveat",cursive;font-size:36px;line-height:1.2;color:var(--brown);margin-top:22px;max-width:470px}
+.postale .gauche .bas{margin-top:auto;display:flex;align-items:center;gap:14px;color:var(--olive)}
+.postale .gauche .bas .logo{width:66px;height:66px}
+.postale .gauche .bas .caps{color:var(--khaki);font-size:11px;line-height:1.6}
+.postale .droite{padding-left:46px;position:relative}
+.postale .timbre{position:absolute;right:0;top:0;width:150px;height:186px;padding:9px;background:#F4EFE3;
+  -webkit-mask:radial-gradient(circle 5px,#0000 96%,#000) -7px -7px/14px 14px round,linear-gradient(#000 0 0) content-box;
+  -webkit-mask-composite:source-over;filter:drop-shadow(0 2px 3px rgba(0,0,0,.18));transform:rotate(3deg)}
+.postale .timbre-in{width:100%;height:100%;background:var(--olive);display:grid;place-items:center;color:var(--tan-2);position:relative}
+.postale .timbre-in .logo{width:110px;height:110px}
+.postale .timbre-in .prix{position:absolute;left:10px;bottom:8px;font-size:12px;font-weight:600;letter-spacing:.08em}
+.postale .tampon{position:absolute;right:110px;top:110px;width:150px;height:150px;border:2.5px solid rgba(94,83,14,.55);border-radius:50%;transform:rotate(-14deg);display:grid;place-items:center;text-align:center;color:rgba(94,83,14,.6)}
+.postale .tampon::before{content:"";position:absolute;inset:10px;border:1.5px solid rgba(94,83,14,.45);border-radius:50%}
+.postale .tampon span{font-size:12px;font-weight:600;letter-spacing:.16em;line-height:1.5}
+.postale .ondes{display:none;position:absolute;right:-30px;top:150px;width:190px;height:70px;transform:rotate(-14deg);opacity:.5;
+  background:repeating-linear-gradient(180deg,transparent 0 12px,rgba(94,83,14,.55) 12px 14.5px);-webkit-mask:radial-gradient(120px 30px at 50% 50%,#000,transparent);mask:none;border-radius:40%}
+.postale .lignes{position:absolute;left:46px;right:0;bottom:30px}
+.postale .ligne{display:flex;align-items:flex-end;gap:12px;height:62px;border-bottom:1.5px solid rgba(87,67,37,.28)}
+.postale .ligne b{font-family:Inter,sans-serif;font-size:13px;font-weight:600;letter-spacing:.14em;color:var(--khaki);text-transform:uppercase;padding-bottom:8px}
+.postale .ligne i{font-family:"Caveat",cursive;font-style:normal;font-size:40px;color:var(--olive);line-height:1;padding-bottom:4px}
+
+/* ===== C · L'ENVELOPPE ===== */
+.enveloppe{background:radial-gradient(110% 100% at 50% 0%,#6E6317 0%,var(--olive) 45%,var(--olive-d) 100%)}
+.enveloppe .carton{position:absolute;left:270px;top:46px;width:740px;height:520px;background:var(--paper);border-radius:6px;transform:rotate(-2deg);
+  box-shadow:0 14px 30px rgba(0,0,0,.28);padding:52px 64px;color:var(--olive-d)}
+.enveloppe .carton.grain::after{border-radius:6px}
+.enveloppe .carton .caps{color:var(--khaki);font-size:12px}
+.enveloppe .carton .titre{font-family:"Dancing Script",cursive;font-weight:600;font-size:118px;line-height:1;color:var(--olive);margin-top:34px}
+.enveloppe .carton .detail{font-family:"Dancing Script",cursive;font-weight:500;font-size:36px;color:var(--brown);margin-top:16px;max-width:520px}
+.enveloppe .carton .logo{position:absolute;right:52px;top:40px;width:96px;height:96px;color:var(--olive)}
+.enveloppe .poche{position:absolute;left:230px;top:440px;width:820px;height:330px;transform:rotate(-2deg);background:#E9E0CB;border-radius:0 0 10px 10px;
+  box-shadow:0 -6px 18px rgba(0,0,0,.18),0 30px 60px rgba(0,0,0,.35);clip-path:polygon(0 0,50% 34%,100% 0,100% 100%,0 100%)}
+.enveloppe .poche::before{content:"";position:absolute;inset:0;background:
+  linear-gradient(160deg,transparent 49.4%,rgba(120,100,60,.22) 50%,transparent 50.6%),
+  linear-gradient(-160deg,transparent 49.4%,rgba(120,100,60,.22) 50%,transparent 50.6%)}
+.enveloppe .poche.grain::after{opacity:.3}
+.enveloppe .ficelle{position:absolute;left:180px;top:610px;width:920px;height:3px;transform:rotate(-2deg);background:repeating-linear-gradient(90deg,#C4AE86 0 7px,#9C855C 7px 9px);box-shadow:0 2px 2px rgba(0,0,0,.25)}
+.enveloppe .noeud{position:absolute;left:612px;top:584px;width:70px;height:60px;transform:rotate(-2deg)}
+.enveloppe .noeud i{position:absolute;width:38px;height:22px;border:3px solid #B49C70;border-radius:50%;top:14px}
+.enveloppe .noeud i:nth-child(1){left:-6px;transform:rotate(-22deg)}
+.enveloppe .noeud i:nth-child(2){right:-6px;transform:rotate(22deg)}
+.enveloppe .noeud b{position:absolute;left:30px;top:24px;width:10px;height:10px;border-radius:50%;background:#A68E64}
+.enveloppe .noeud u{position:absolute;top:30px;width:3px;height:44px;background:#B49C70;text-decoration:none}
+.enveloppe .noeud u:nth-of-type(1){left:26px;transform:rotate(18deg)}
+.enveloppe .noeud u:nth-of-type(2){left:40px;transform:rotate(-14deg)}
+.enveloppe .brin{position:absolute;right:-40px;top:-60px;width:420px;height:300px;color:rgba(219,209,168,.32);transform:rotate(18deg)}
+.enveloppe .brin2{position:absolute;left:-60px;bottom:-30px;width:360px;height:260px;color:rgba(219,209,168,.22);transform:rotate(200deg)}
+</style>
+</head>
+<body>
+<div class="scene" id="scene"></div>
+<script>
+const q=new URLSearchParams(location.search);
+const style=q.get('style')||'lettre', titre=q.get('titre')||'Une séance', detail=q.get('detail')||'de Pilates Reformer, rien que pour toi';
+const s=document.getElementById('scene');
+const brin='<svg class="BRIN" viewBox="0 0 360 260" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M20 230 C110 170 200 120 340 40"/><path d="M90 186 C70 150 72 120 96 96 C108 132 104 160 90 186Z"/><path d="M130 160 C150 126 180 110 214 110 C196 140 168 156 130 160Z"/><path d="M170 136 C150 100 156 70 182 50 C192 86 188 112 170 136Z"/><path d="M220 104 C244 74 274 62 306 66 C286 94 258 106 220 104Z"/><path d="M256 82 C246 52 256 28 280 14 C286 44 278 66 256 82Z"/><ellipse cx="150" cy="186" rx="14" ry="19" transform="rotate(-30 150 186)"/><ellipse cx="246" cy="130" rx="12" ry="16" transform="rotate(-40 246 130)"/></svg>';
+if(style==='lettre'){
+  s.className='scene lettre';
+  s.innerHTML=brin.replace('BRIN','brin')+`<div class="feuille grain"><div class="pli"></div><div class="contenu">
+    <div class="en-tete"><span class="logo"></span><span class="caps">Carte cadeau · Le Patio Pilates Club · Senlis</span></div>
+    <div class="main pour">Pour toi,</div>
+    <div class="main titre">${titre}</div>
+    <div class="detail">${detail}</div>
+    <div class="signe"><div class="main">Le Patio</div><div class="caps">Valable 1 an</div></div>
+  </div></div><div class="sceau"><span class="logo lp"></span></div>`;
+}else if(style==='postale'){
+  s.className='scene postale';
+  s.innerHTML=`<div class="carte grain"><div class="gauche">
+      <span class="caps">Carte cadeau</span>
+      <div class="titre">${titre}</div>
+      <div class="detail">${detail}</div>
+      <div class="bas"><span class="logo"></span><span class="caps">Le Patio Pilates Club<br>43 av. Félix Louat · Senlis</span></div>
+    </div><div class="sep"></div><div class="droite">
+      <div class="timbre"><div class="timbre-in"><span class="logo"></span><span class="prix">LE PATIO</span></div></div>
+      <div class="ondes"></div>
+      <div class="tampon"><span>SENLIS<br>· LE PATIO ·<br>PILATES</span></div>
+      <div class="lignes"><div class="ligne"><b>Pour</b><i></i></div><div class="ligne"><b>De la part de</b><i></i></div><div class="ligne"><b>Valable</b><i>1 an à partir de l'achat</i></div></div>
+    </div></div>`;
+}else{
+  s.className='scene enveloppe';
+  s.innerHTML=brin.replace('BRIN','brin')+brin.replace('BRIN','brin2')+`<div class="carton grain"><span class="logo lp"></span>
+      <span class="caps">Carte cadeau · Le Patio Pilates Club</span>
+      <div class="titre">${titre}</div>
+      <div class="detail">${detail}</div>
+    </div><div class="poche grain"></div><div class="ficelle"></div><div class="noeud"><i></i><i></i><u></u><u></u><b></b></div>`;
+}
+/* Logos : les PNG ont un fond olive plein ; on fabrique un masque (dessin crème = opaque, fond = transparent). */
+function masque(url){ return new Promise(res=>{ const im=new Image(); im.onload=()=>{ const c=document.createElement('canvas'); c.width=im.width; c.height=im.height;
+  const x=c.getContext('2d'); x.drawImage(im,0,0); const d=x.getImageData(0,0,c.width,c.height), p=d.data; const bg=[p[0],p[1],p[2]];
+  for(let i=0;i<p.length;i+=4){ const dist=Math.hypot(p[i]-bg[0],p[i+1]-bg[1],p[i+2]-bg[2]); const a=Math.max(0,Math.min(1,(dist-25)/140)); p[i]=p[i+1]=p[i+2]=255; p[i+3]=Math.round(a*255); }
+  x.putImageData(d,0,0); res('url('+c.toDataURL()+')'); }; im.src=url; }); }
+const pretLogos=Promise.all([masque('../../logo/logo-le-patio-pilates-club.png'),masque('../../logo/icone-le-patio.png')]).then(([a,b])=>{ document.documentElement.style.setProperty('--m-logo',a); document.documentElement.style.setProperty('--m-lp',b); });
+Promise.all([document.fonts.ready,pretLogos]).then(()=>document.body.setAttribute('data-pret','1'));
+</script>
+</body>
+</html>

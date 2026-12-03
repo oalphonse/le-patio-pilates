@@ -354,3 +354,14 @@ Le poste et le VPS ont chacun leur copie : avant de travailler sur l'un, récup�
 - **contact@lepatio-pilates.fr partout** : pied de page des 12 pages, page Contact, mentions légales, CGV, politique de confidentialité, PDF d'autorisation parentale, e-mails bsport (modèles). Seule autre adresse sur le site : celle du concepteur dans les mentions légales (Fabian Le Maux), volontairement.
 - **Formulaire de la page Contact** : plus de démo. À l'envoi, il ouvre la messagerie du visiteur avec un e-mail prérempli pour contact@lepatio-pilates.fr (objet « [Site] <sujet> · <nom> », message, nom et e-mail du visiteur) ; message de secours avec l'adresse si rien ne s'ouvre. Pas de serveur d'envoi (mailto).
 - À vérifier dans bsport (Paramètres › Général) : l'e-mail du studio affiché aux clients et utilisé pour les réponses aux e-mails bsport.
+
+## Cartes cadeaux (03/12/2026)
+
+- **bsport (Produits › Cartes cadeaux)** : 9 cartes, **non publiées** en attendant le feu vert du studio. Une carte cadeau bsport = un montant en euros, dépensé ensuite librement (séance, forfait, abonnement). Validité 365 jours après l'achat.
+  - Une séance 35 € · Offre découverte (2 séances) 35 € · 5 séances 165 € · 10 séances 320 € · 20 séances 600 € · 30 séances 810 € · 1 mois d'abonnement (5 séances) 150 € · 1 mois d'abonnement (10 séances) 280 € · Montant libre (20 à 1 500 €).
+  - Abonnements : les « cartes » d'abonnement sont masquées dans bsport car vendues sous forme de contrats (publiés).
+  - À la publication : vérifier les moyens de paiement (en ligne + en présentiel), bsport ne les garde pas sur une carte non publiée.
+- **Visuels** : `outils/cartes-cadeaux/carte.html` (3 styles : `?style=lettre|postale|enveloppe&titre=…&detail=…`), rendus en 1280 × 720 avec Chrome headless :
+  `"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --hide-scrollbars --window-size=1280,720 --virtual-time-budget=8000 --screenshot=… "http://localhost:8765/outils/cartes-cadeaux/carte.html?style=lettre&titre=Une%20séance"`.
+  Les logos PNG ont un fond olive plein : la page les détoure elle-même (canvas) pour les teinter. Propositions dans `outils/cartes-cadeaux/propositions/` ; style à choisir par le studio, puis une image par carte à téléverser dans bsport.
+- **Site** : section « Offrir Le Patio » (S26, `#cartes-cadeaux`) sur la page Tarifs, après les formules : texte, visuel (`photos-le-patio/carte-cadeau-le-patio.jpg`, provisoire = style « lettre ») et widget bsport `giftcard`. Tant que le widget est vide (cartes non publiées), un message d'attente s'affiche au bout de 8 s. Lien « Cartes cadeaux » ajouté dans la colonne Navigation du pied de page de toutes les pages.
