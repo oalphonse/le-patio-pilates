@@ -883,7 +883,7 @@ html.lb-bloque{overflow:hidden}
     <button type="button" class="btn btn-light" data-num="B12" id="popup-decouvrir">Découvrir</button>
     <!-- Newsletter (déplacée depuis l'accueil) -->
     <button type="button" class="btn-prevenir" data-num="B13" id="popup-prevenir" aria-expanded="false" aria-controls="popup-news">Me prévenir à l'ouverture</button>
-    <!-- Inscription : widget bsport « Acquisition de leads » (prénom + e-mail), tag Ouverture du studio › Me prévenir (146582).
+    <!-- Inscription : widget bsport « Acquisition de leads » (prénom, nom + e-mail), tag Ouverture du studio › Me prévenir (146582).
          Les inscrits sont dans bsport (Clientèle › Profils, segment « Prévenir à l'ouverture ») ; les e-mails partent de bsport. -->
     <div class="popup-news" data-num="F01" id="popup-news" hidden data-tag="newsletter" data-st="ajout">
       <div class="popup-leads" id="bsport-widget-popup-leads"></div>
@@ -950,7 +950,7 @@ html.lb-bloque{overflow:hidden}
     if(leadsMonte) return; leadsMonte=true;
     if(!document.getElementById('bsport-widget-cdn')){ const s=document.createElement('script'); s.id='bsport-widget-cdn'; s.src='https://cdn.bsport.io/scripts/widget.js'; document.head.appendChild(s); }
     const config={parentElement:'bsport-widget-popup-leads',companyId:7023,franchiseId:null,dialogMode:1,widgetType:'newsletterV2',showFab:false,fullScreenPopup:false,
-      config:{newsletterV2:{fieldsType:'firstNameAndEmail',tag_id:146582,showTitle:false,showSubtitle:false,
+      config:{newsletterV2:{fieldsType:'fullNameAndEmail',tag_id:146582,showTitle:false,showSubtitle:false,
         showSuccessTitle:true,successTitle:"C'est noté !",showSuccessText:true,successText:"On vous écrit dès l'ouverture du studio, le 8 février."}}};
     (function monter(n){ if(window.BsportWidget) return window.BsportWidget.mount(config); if(n<60) setTimeout(()=>monter(n+1),150); })(1);
   }
