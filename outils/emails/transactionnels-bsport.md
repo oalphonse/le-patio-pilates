@@ -1,0 +1,82 @@
+# E-mails transactionnels bsport aux couleurs du Patio
+
+Où : bsport › Paramètres › Messages transactionnels (`/studio/settings/notification-rule/<catégorie>`).
+Chaque e-mail peut utiliser un « Modèle d'email » (Marketing › Modèles › Personnalisé). Nos modèles s'appellent
+« Le Patio · <catégorie> · <e-mail> » et reprennent la charte des e-mails d'ouverture (en-tête olive + logo,
+texte centré, encadré sable « Bon à savoir », signature « L'équipe du Patio », pied olive foncé avec adresse,
+téléphone, e-mail, site). Les variables bsport s'écrivent entre accolades : {firstname}, {activity}, {date}…
+Règle du site : ne jamais citer bsport (les textes d'origine renvoient à « l'app bsport »).
+
+Méthode (04/12/2026) : l'éditeur des modèles est Unlayer ; on charge la mise en page par script
+(`editor.loadDesign`) à partir du modèle « Ouverture · 1 » (n° 236393), puis objet + nom + « Enregistrer les
+modifications », puis on choisit le modèle dans la notification (le choix s'enregistre aussitôt).
+
+## Fait
+
+| Notification (id) | Modèle | Objet |
+|---|---|---|
+| Nouvelle réservation, clientèle (21) | Le Patio · Réservation · Nouvelle réservation | Votre séance est réservée 🌿 |
+
+## Inventaire des e-mails clients et de leurs variables (textes bsport d'origine)
+
+Inscription client (`member`)
+- 19 Profil client créé par le personnel : {firstname} ; procédure mot de passe (liens reset_password, login)
+- 6 Profil créé par le client : {firstname} ; bouton « Je réserve »
+- 303 Fusion de deux comptes : {firstname}, {new_email}
+- 305 E-mail modifié via le Back-Office : {firstname}, {new_email}
+- 301 Réinitialiser le mot de passe : {firstname}, bouton {reset_password_url}
+- 302 Validation de l'e-mail : {firstname}, bouton {email_confirmation_url}
+
+Réservations (`booking`)
+- 21 Nouvelle réservation : {firstname}, {activity}, {date}, {establishment}, {address}, {establishment_practical_info}, lien calendrier {ics_calendar_link}
+- 802 Réservation groupée : {firstname}, {group_name}, {sessions_list_html}
+- 3 Cours annulé (clientèle) : {firstname}, {activity}, {coach}, {date}, {establishment} ; bouton « Je réserve »
+- 18 Annulation, crédits remboursés : {firstname}, {activity}, {coach}, {date}
+- 17 Annulation hors délai, crédit débité : {firstname}, {activity}, {coach}, {date}, {ics_calendar_link}
+- 705 Cours manqué (absent) : {firstname}, {activity}, {date}
+- 31 Invité (pour l'invité) : {firstname_guest}, {firstname_host}, {lastname_host}, {activity}, {coach}, {date}, {establishment}, {address}, {establishment_practical_info}
+- 30 Invité (pour l'hôte) : {firstname_host}, {firstname_guest}, {lastname_guest}, {activity}, {coach}, {date}, {establishment}, {address}
+- (29, 101 : rappels de cours en direct, inutiles ; 102 : professeurs)
+
+Cours (`offer`)
+- 16 Cours modifié (clientèle) : {firstname}, {activity_old}, {date_old}, {modified_params}
+- 602 Cours annulé faute d'inscrits (clientèle) : {firstname}, {activity}, {date}
+- (103, 601 : professeurs)
+
+Cartes cadeaux (`giftcard`)
+- 304 Carte cadeau numérique : {message_is_for}, {message_is_from}, {giftcard_value}, {giftcard_name}, {giftcard_message}, bouton {activate_giftcard_url}
+- 308 Carte cadeau physique : {giftcard_value}, {activation_datetime}, {printable_code}, bouton {pdf_link}
+
+Listes d'attente (`waiting-list`)
+- 12 Inscription : {firstname}, {activity}, {coach}, {date}
+- 13 Désinscription : {firstname}, {activity}, {coach}, {date}
+- 14 Retiré par le studio : {firstname}, {activity}, {coach}, {date}
+- 9 Une place est disponible : {firstname}, {activity}, {coach}, {date}, {establishment}, {option_expiration_date}, bouton {option_payment_url}
+- 10 Place expirée : {firstname}, {activity}, {date}
+- 300 Pas de réponse à temps : {firstname}, {activity}, {coach}, {date}, {establishment}
+
+Abonnements (`subscription`)
+- 24 Abonnement acheté : {firstname}, {subscription_name}, {subscription_recurrent_price}, {subscription_date_start}, {subscription_nb_months}, lien {subscription_contract_terms_link}
+- 27 Abonnement résilié : {firstname}, {subscription_name}
+- 25 Moyen de paiement modifié : {firstname}, {subscription_payment_method}, {subscription_name}
+- 200 / 201 Carte bancaire bientôt expirée (1er / 2e avis) : {firstname}, {subscription_name}, {days_until_payment_method_expiration}
+- 28 Paiement reçu : {firstname}, {subscription_recurrent_price}, {subscription_name}
+- 23 Payé avec le solde du compte : {firstname}, {subscription_name}, {subscription_recurrent_price}
+- 26 Abonnement suspendu (gel) : {firstname}, {subscription_name}, {subscription_nb_days_pause}
+- 510 Paiement échoué : {firstname}, {subscription_name}, {subscription_recurrent_price}, {error_failed_payment_reason}
+- 520 Relance après échec : idem + {next_payment_retry_date}
+- 530 Contestation (litige bancaire) : idem 510
+- 515 Carte d'abonnement désactivée : idem 510
+- 33 Confirmation de retrait d'abonnement : (aperçu vide)
+
+Facturation (`invoice`)
+- 20 Téléchargement de facture : {firstname}, {invoice_date}, {invoice_price}, bouton {invoice_download_link}
+- 22 Confirmation d'achat : {firstname}, {lastname}, {invoice_price}, {invoice_download_link}, {invoice_sum_up}
+- 987 Paiement en plusieurs fois : {firstname}, {instalment_recurrency}, {instalment_payment_number}, {instalment_payment_schedule_table}
+- 1200 / 1201 Carte bientôt expirée (paiement échelonné) : {firstname}, {id}, {days_until_payment_method_expiration_planned_payment_event}
+
+Parrainage (`referral`)
+- 1101 Filleul : {firstname}, {referring_firstname}, {referring_lastname}, {reduction_purchase_referred}, {deadline_use_referral}, {minimum_purchase_referral}, {referral_link}, {referring_reward}
+- 1102 Parrain : {firstname}, {referred_firstname}, {referred_lastname}, {referring_reward}, {referral_link}
+
+Non concernés pour l'instant : rendez-vous (8 + 2), pénalités (4, aucune carte n'en applique).
