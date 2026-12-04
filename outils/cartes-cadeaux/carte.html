@@ -166,6 +166,11 @@ if(style==='lettre'){
     c:`<div class="zone"><div class="haut"><span class="caps">Carte cadeau · Senlis</span><span class="logo menu"></span></div><div class="titre">${titre}</div><div class="detail">${detail}</div><div class="lignes"><span>Pour</span><span>De la part de</span></div></div>`
   };
   s.innerHTML=brin.replace('BRIN','brin')+brin.replace('BRIN','brin2')+`<div class="carton grain v${v}">${zones[v]}</div><div class="poche grain"></div><div class="ficelle"></div><div class="noeud"><i></i><i></i><u></u><u></u><b></b></div>`;
+  /* Calques pour Canva : ?calque=fond (décor + carte sans titre ni sous-titre, sans enveloppe) ou ?calque=dessus (enveloppe, ficelle, nœud sur fond transparent) */
+  const calque=q.get('calque'), st=document.createElement('style');
+  if(calque==='fond') st.textContent='.enveloppe .titre,.enveloppe .detail{visibility:hidden}.enveloppe .poche,.enveloppe .ficelle,.enveloppe .noeud{display:none}';
+  if(calque==='dessus') st.textContent='html,body,.scene.enveloppe{background:transparent!important}.enveloppe .brin,.enveloppe .brin2,.enveloppe .carton{display:none}';
+  document.head.appendChild(st);
 }
 /* Logos : les PNG ont un fond olive plein ; on fabrique un masque (dessin crème = opaque, fond = transparent). */
 function masque(url){ return new Promise(res=>{ const im=new Image(); im.onload=()=>{ const c=document.createElement('canvas'); c.width=im.width; c.height=im.height;
