@@ -29,7 +29,7 @@
 6. **Cartes cadeaux** (§ Cartes cadeaux) :
    - 7 cartes dans bsport, **publiées le 04/12/2026**, paiement en ligne + en présentiel, valables 365 jours : Une séance 35 € (24891), Offre découverte 35 € (24892), 5 séances 165 € (24894), 10 séances 320 € (24895), 20 séances 600 € (24896), 30 séances 810 € (24897), Montant libre 20–1 500 € (24900). Pas utilisables sur les abonnements (2 cartes abonnement archivées).
    - Visuels finaux faits **dans Canva par le studio** : « Cartes cadeaux Le Patio – éléments détachés » (DAHcwwoKQ9o, 7 pages). Exportés en JPG 2560 × 1440 dans `outils/cartes-cadeaux/images/` et téléversés sur les 7 cartes bsport. Textes dans `outils/cartes-cadeaux/cartes.json`.
-   - Page Tarifs : section « Offrir Le Patio » (`#cartes-cadeaux`) avec visuel et widget bsport (vérifié en ligne : les 7 cartes s'affichent). Lien « Cartes cadeaux » dans le pied de page.
+   - Page Tarifs : section « Cartes cadeaux » (`#cartes-cadeaux`), après « Bon à savoir », widget bsport habillé en « Vitrine » (6 cartes : l'offre découverte a été retirée de bsport par le studio le 04/12). Lien « Cartes cadeaux » dans le pied de page.
    - Version à imprimer : `outils/cartes-cadeaux/cartes-cadeaux-a-imprimer.pdf` (A5, « Pour / De la part de », « N° … · Valable 1 an »).
    - Pour modifier un visuel : retoucher le fichier Canva → exporter en JPG → remplacer les fichiers de `images/` (même nom) → téléverser dans chaque fiche bsport (bouton « Téléverser un fichier » puis « Enregistrer les modifications »).
 

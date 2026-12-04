@@ -108,7 +108,7 @@ a:focus-visible{outline:2px solid var(--olive);outline-offset:3px}
 
 /* Mobile et tablette : zones tactiles ≥ 44 px. Sans effet au-dessus de 980 px. */
 
-/* ===== Cartes cadeaux (« Offrir Le Patio », S26) : texte centré, puis widget bsport « giftcard » en vitrine (commun/bsport-cartes-cadeaux.css) ===== */
+/* ===== Cartes cadeaux (« Cartes cadeaux », S26) : texte centré, puis widget bsport « giftcard » en vitrine (commun/bsport-cartes-cadeaux.css) ===== */
 .cadeau{background:var(--cream);scroll-margin-top:110px}
 .cadeau .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:56px;align-items:start;padding-block:56px 64px}
 .cadeau-txt{display:grid;gap:16px;position:sticky;top:150px}
@@ -321,42 +321,6 @@ function MountBsportWidget(config, repeat = 1) {
   </script>
 
 
-  <!-- Cartes cadeaux : widget bsport « giftcard » (7 cartes : séance, offre découverte, forfaits 5/10/20/30, montant libre).
-       Tant que les cartes ne sont pas publiées dans bsport, le widget est vide : le message .cadeau-attente s'affiche à la place. -->
-  <link rel="stylesheet" href="../commun/bsport-cartes-cadeaux.css">
-  <section class="cadeau" id="cartes-cadeaux" aria-label="Cartes cadeaux" data-num="S26">
-    <div class="wrap">
-      <div class="cadeau-txt">
-        <div class="eyebrow" data-num="T160">Offrir Le Patio</div>
-        <h2 data-num="T161">Une carte cadeau,<br>pour offrir un moment au studio.</h2>
-        <p data-num="T162">Une séance, un forfait ou le montant de votre choix : offrez du Pilates Reformer à Senlis.</p>
-        <ul class="cadeau-points" data-num="T163">
-          <li>Envoyée par e-mail, à imprimer ou à transférer</li>
-          <li>Valable 1 an, sur nos séances et forfaits</li>
-          <li>Cours d'1 h, tous niveaux, 6 places au plus</li>
-        </ul>
-      </div>
-      <div class="cadeau-widget">
-        <div id="bsport-widget-cartes-cadeaux" class="bsport-widget" data-num="C60"></div>
-        <p class="cadeau-attente" data-cadeau-attente hidden data-num="T164">Les cartes cadeaux arrivent très bientôt. En attendant, écrivez-nous à <a href="mailto:contact@lepatio-pilates.fr">contact@lepatio-pilates.fr</a> ou appelez le <a href="tel:+33365658429">03 65 65 84 29</a>.</p>
-      </div>
-    </div>
-  </section>
-  <script>
-  MountBsportWidget({
-    "parentElement": "bsport-widget-cartes-cadeaux",
-    "companyId": 7023, "franchiseId": null, "dialogMode": 1,
-    "widgetType": "giftcard", "showFab": false, "fullScreenPopup": false, "styles": undefined,
-    "config": { "giftcard": {} }
-  })
-  /* Widget vide (cartes non publiées) au bout de 8 s : message d'attente à la place */
-  setTimeout(function(){
-    var w=document.getElementById('bsport-widget-cartes-cadeaux');
-    var vide=!w.querySelector('button, [class*="card"]') || !/€/.test(w.textContent);
-    document.querySelector('[data-cadeau-attente]').hidden=!vide;
-  },8000);
-  </script>
-
   <!-- Conditions (« Bon à savoir ») : 4 cartes avec icône -->
   <section class="ca" aria-label="Bon à savoir" data-num="S11">
     <div class="wrap">
@@ -393,6 +357,42 @@ function MountBsportWidget(config, repeat = 1) {
       </div>
     </div>
   </section>
+
+  <!-- Cartes cadeaux : widget bsport « giftcard » (7 cartes : séance, offre découverte, forfaits 5/10/20/30, montant libre).
+       Tant que les cartes ne sont pas publiées dans bsport, le widget est vide : le message .cadeau-attente s'affiche à la place. -->
+  <link rel="stylesheet" href="../commun/bsport-cartes-cadeaux.css">
+  <section class="cadeau" id="cartes-cadeaux" aria-label="Cartes cadeaux" data-num="S26">
+    <div class="wrap">
+      <div class="cadeau-txt">
+        <div class="eyebrow" data-num="T160">Cartes cadeaux</div>
+        <h2 data-num="T161">Offrez une parenthèse au Patio.</h2>
+        <p data-num="T162">Une séance, un forfait ou le montant de votre choix :<br>offrez un cadeau qui fait du bien.</p>
+        <ul class="cadeau-points" data-num="T163">
+          <li>Envoyée par e-mail, à imprimer ou à transférer</li>
+          <li>Valable 1 an, sur nos séances et forfaits</li>
+          <li>Cours d'1 h, tous niveaux, 6 places au plus</li>
+        </ul>
+      </div>
+      <div class="cadeau-widget">
+        <div id="bsport-widget-cartes-cadeaux" class="bsport-widget" data-num="C60"></div>
+        <p class="cadeau-attente" data-cadeau-attente hidden data-num="T164">Les cartes cadeaux arrivent très bientôt. En attendant, écrivez-nous à <a href="mailto:contact@lepatio-pilates.fr">contact@lepatio-pilates.fr</a> ou appelez le <a href="tel:+33365658429">03 65 65 84 29</a>.</p>
+      </div>
+    </div>
+  </section>
+  <script>
+  MountBsportWidget({
+    "parentElement": "bsport-widget-cartes-cadeaux",
+    "companyId": 7023, "franchiseId": null, "dialogMode": 1,
+    "widgetType": "giftcard", "showFab": false, "fullScreenPopup": false, "styles": undefined,
+    "config": { "giftcard": {} }
+  })
+  /* Widget vide (cartes non publiées) au bout de 8 s : message d'attente à la place */
+  setTimeout(function(){
+    var w=document.getElementById('bsport-widget-cartes-cadeaux');
+    var vide=!w.querySelector('button, [class*="card"]') || !/€/.test(w.textContent);
+    document.querySelector('[data-cadeau-attente]').hidden=!vide;
+  },8000);
+  </script>
 
   <!-- APPLICATION (copie de l'accueil) -->
   <section class="app" aria-label="Application" data-num="S07">

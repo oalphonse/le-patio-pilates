@@ -292,9 +292,9 @@
 - 4-T150 : De 35 € la séance à l'unité jusqu'à 27 € la séance avec le forfait de 30.
 - 4-T151 : Engagement 6 mois
 - 4-T152 : Abonnements
-- 4-T160 : Offrir Le Patio
-- 4-T161 : Une carte cadeau, pour offrir un moment au studio.
-- 4-T162 : Une séance, un forfait ou le montant de votre choix : offrez du Pilates Reformer à Senlis.
+- 4-T160 : Cartes cadeaux
+- 4-T161 : Offrez une parenthèse au Patio.
+- 4-T162 : Une séance, un forfait ou le montant de votre choix : (à la ligne) offrez un cadeau qui fait du bien.
 - 4-T163 : Envoyée par e-mail, à imprimer ou à transférer · Valable 1 an, sur nos séances et forfaits · Cours d'1 h, tous niveaux, 6 places au plus
 - 4-T164 : (tant que les cartes ne sont pas publiées) Les cartes cadeaux arrivent très bientôt. En attendant, écrivez-nous à contact@lepatio-pilates.fr ou appelez le 03 65 65 84 29.
 - 4-A01 : L'offre met plus de temps que prévu à s'afficher. Acheter directement sur bsport.
