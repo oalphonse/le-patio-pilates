@@ -410,14 +410,14 @@
 .abo-annuel{display:grid;align-content:start}
 .abo-ligne{display:grid;gap:6px;padding:16px 4px;border-bottom:1px solid rgba(253,252,249,.18)}
 .abo-ligne:first-child{border-top:1px solid rgba(253,252,249,.18)}
-.abo-nom{font-size:17px;color:var(--paper)}
-.abo-prix{color:var(--tan-2);font-size:14px}
-.abo-prix span{font-size:26px;font-weight:300;color:var(--paper);margin-right:4px}
-.abo-detail{color:var(--sand);font-size:13.5px}
+.abo-nom{font-size:17px;line-height:1.334;color:var(--paper)}
+.abo-prix{color:var(--tan-2);font-size:14px;line-height:1.5;display:flex;align-items:baseline;gap:12px}
+.abo-prix span{font-size:26px;line-height:30px;font-weight:300;color:var(--paper)}
+.abo-detail{color:var(--sand);font-size:13.5px;line-height:1.55;margin-top:-2px}
 .abo-bouton{margin-top:6px;display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:999px;background:var(--paper);color:var(--olive-d);font:500 14.5px/1 var(--font);text-decoration:none;transition:background .15s}
 .abo-bouton:hover{background:var(--tan-2)}
 .abo-bouton:focus-visible{outline:2px solid var(--tan-2);outline-offset:3px}
 @media (max-width:380px){.abo-nom{font-size:15px}.abo-choix button{padding:10px 12px}}
-/* Abonnements au mois : prix d'une séance sous le prix mensuel (commun/bsport-prix-seance.js), même style que les lignes annuelles */
+/* Abonnements au mois : prix d'une séance sous le prix mensuel (mêmes mesures que .abo-detail des lignes annuelles) (commun/bsport-prix-seance.js), même style que les lignes annuelles */
 .fo .fo-abos .bsport-widget.bsport-widget[id] .bs-contract-card__price-container[data-prix-seance]::after{
   content:attr(data-prix-seance);display:block;margin-top:4px;color:var(--sand);font-size:13.5px;font-weight:400}

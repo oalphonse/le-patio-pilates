@@ -292,7 +292,7 @@
 - 4-T150 : De 35 € la séance à l'unité jusqu'à 27 € la séance avec le forfait de 30.
 - 4-T151 : Engagement 6 mois (au mois) / Engagement 1 an · payé en une fois (à l'année)
 - 4-C61 : (choix, visible quand les abonnements annuels sont en vente dans bsport) Au mois · À l'année [1 mois offert]
-- 4-C62 : (à l'année) Abonnement 5 séances / mois · 1 650 € par an · soit 137,50 € par mois · 27,50 € la séance · M'abonner — Abonnement 10 séances / mois · 3 080 € par an · soit 256,67 € par mois · 25,67 € la séance · M'abonner
+- 4-C62 : (à l'année) Abonnement 5 séances / mois · 1 650 €/an · 27,50 € la séance · soit 137,50 € par mois · M'abonner — Abonnement 10 séances / mois · 3 080 €/an · 25,67 € la séance · soit 256,67 € par mois · M'abonner
 - 4-T152 : Abonnements
 - 4-T160 : Cartes cadeaux
 - 4-T161 : Offrez une parenthèse au Patio.
