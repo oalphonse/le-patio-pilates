@@ -17,7 +17,8 @@ body{font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased}
 /* logo transparent crème, reteinté à volonté par masque */
 .logo{display:block;background:currentColor;-webkit-mask:var(--m-logo) center/contain no-repeat;mask:var(--m-logo) center/contain no-repeat}
 .logo.lp{-webkit-mask-image:var(--m-lp);mask-image:var(--m-lp)}
-.logo.menu{-webkit-mask-image:var(--m-menu);mask-image:var(--m-menu)}
+/* logo principal en haute définition (export Canva 2400 px, fond transparent) : masque direct sur la transparence */
+.logo.menu{-webkit-mask-image:url(../../logo/logo-le-patio-hd.png);mask-image:url(../../logo/logo-le-patio-hd.png)}
 /* grain de papier */
 .grain::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.22;mix-blend-mode:multiply;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .38 0 0 0 0 .22 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
