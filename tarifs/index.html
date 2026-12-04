@@ -304,13 +304,13 @@ function MountBsportWidget(config, repeat = 1) {
               <div class="abo-nom">Abonnement 5 séances / mois</div>
               <div class="abo-prix"><span class="num">1 650 €</span> par an</div>
               <div class="abo-detail">soit 137,50 € par mois · 27,50 € la séance</div>
-              <a class="abo-bouton" href="https://backoffice.bsport.io/checkout/7023/subscription/62365" rel="noopener">M'abonner</a>
+              <a class="abo-bouton" href="https://backoffice.bsport.io/checkout/7023/subscription/62365" rel="noopener" data-contrat="62365">M'abonner</a>
             </div>
             <div class="abo-ligne">
               <div class="abo-nom">Abonnement 10 séances / mois</div>
               <div class="abo-prix"><span class="num">3 080 €</span> par an</div>
               <div class="abo-detail">soit 256,67 € par mois · 25,67 € la séance</div>
-              <a class="abo-bouton" href="https://backoffice.bsport.io/checkout/7023/subscription/62366" rel="noopener">M'abonner</a>
+              <a class="abo-bouton" href="https://backoffice.bsport.io/checkout/7023/subscription/62366" rel="noopener" data-contrat="62366">M'abonner</a>
             </div>
           </div>
           <div class="sq-boite" data-abo-pour="mois">
@@ -352,6 +352,15 @@ function MountBsportWidget(config, repeat = 1) {
       choix.querySelectorAll('button').forEach(function(b){ b.setAttribute('aria-pressed',String(b.dataset.abo===v)); });
     }
     choix.addEventListener('click',function(e){ var b=e.target.closest('button[data-abo]'); if(b) montrer(b.dataset.abo); });
+    /* « M'abonner » à l'année : ouvre la fenêtre d'achat du widget bsport (comme les abonnements au mois) en cliquant
+       la carte bsport masquée du contrat ; à défaut (widget pas chargé), le lien mène à la page de paiement bsport. */
+    bloc.querySelectorAll('.abo-bouton[data-contrat]').forEach(function(a){
+      a.addEventListener('click',function(e){
+        var carte=w.querySelector('#contract-button-container-'+a.dataset.contrat);
+        var bouton=carte && (carte.querySelector('.bs-contract-card__right-button') || carte);
+        if(bouton){ e.preventDefault(); bouton.click(); }
+      });
+    });
     function annuelEnVente(){ return /[?&]annuel=1/.test(location.search) || !!w.querySelector('[id$="-62365"],[id$="-62366"]'); }
     function verifier(){ if(choix.hidden && annuelEnVente()){ choix.hidden=false; if(obs) obs.disconnect(); } }
     var obs=new MutationObserver(verifier); obs.observe(w,{childList:true,subtree:true});
