@@ -33,8 +33,19 @@
    - Version à imprimer : `outils/cartes-cadeaux/cartes-cadeaux-a-imprimer.pdf` (A5, « Pour / De la part de », « N° … · Valable 1 an »).
    - Pour modifier un visuel : retoucher le fichier Canva → exporter en JPG → remplacer les fichiers de `images/` (même nom) → téléverser dans chaque fiche bsport (bouton « Téléverser un fichier » puis « Enregistrer les modifications »).
 
+## Fait le 04/12/2026 (après-midi)
+
+- Tarifs : cartes cadeaux en « Vitrine » (2 lignes de 3, image seule sur mobile), « Bon à savoir » avant les cartes cadeaux, nouveaux textes ; prix bsport au format « 150 € » ; prix à la séance sous les abonnements.
+- **Abonnements à l'année** (1 mois offert, payés en une fois, 1 650 € / 3 080 €) : contrats bsport 62365 / 62366 en vente, choix Au mois / À l'année sur Tarifs, CGV, FAQ. Mensuel : plus de frais de résiliation (engagement 6 mois maintenu, puis mois par mois). Avantages : parking, badge nominatif ; « accès prioritaire » retiré (bsport ne sait pas le faire).
+- **E-mails bsport** : 43 e-mails automatiques aux couleurs du Patio (`outils/emails/transactionnels-bsport.md`), logo à la branche d'olivier partout.
+
 ## Points ouverts (à décider ou à faire)
 
+- **Achat test d'un abonnement annuel** (compte client) : facture 1 650 €, 60 séances, blocage à 5 réservations par mois (mois calendaire ou 30 jours ?).
+- **Préavis** pour arrêter l'abonnement mensuel après 6 mois : à décider (CGV « à préciser ») ; vérifier que bsport reconduit bien mois par mois et non par bloc de 6 mois.
+- **Réservation test** avec un compte client pour voir les nouveaux e-mails dans une vraie boîte mail.
+- **Segment « Prévenir à l'ouverture » vide** dans bsport : faire une inscription test sur le pop-up de l'accueil.
+- **Support bsport** : réservation anticipée / priorité de liste d'attente pour les abonnés (pour remettre l'avantage).
 - **E-mails d'ouverture** (pop-up) : activer dans bsport l'automatisation (e-mail 1 à l'entrée dans le segment) et programmer la campagne du 8 février — en attente du feu vert du studio (« Pas maintenant » le 02/12).
 - **Cartes cadeaux** : préciser dans les CGV le remboursement / l'échange d'une carte cadeau ; éventuellement renseigner un « Compte de revenus » sur les 7 fiches bsport (champ vide, recommandé pour les rapports).
 - **Séance du 1er décembre** restée dans bsport : laissée aux développeurs de l'application (ne pas y toucher).
