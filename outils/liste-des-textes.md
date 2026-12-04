@@ -264,7 +264,7 @@
 - 4-T78 : Gel de l'abonnement
 - 4-T79 : Abonnement au mois : à demander au moins 1 semaine avant le mois concerné ; un mois en cours ne peut pas être gelé. À l'année, pas de gel : 1 mois est offert.
 - 4-T80 : Résiliation de l'abonnement
-- 4-T81 : Abonnement au mois : frais de 50 % d'une mensualité, soit 75 € (5 séances) ou 140 € (10 séances). À l'année : payé en une fois, sans remboursement.
+- 4-T81 : Abonnement au mois : sans frais. Les mensualités restent dues jusqu'à la fin des 6 mois d'engagement ; ensuite, vous arrêtez quand vous voulez. À l'année : payé en une fois, sans remboursement.
 - 4-T82 : Parrainage
 - 4-T83 : Pour le parrain : 15 € de crédit. Pour le filleul : 5 € de remise sur l'offre de bienvenue et 10 € sur le premier forfait ou abonnement.
 - 4-T84 : Paiement
@@ -400,7 +400,7 @@
 - 12-A49 : Mes séances ont-elles une date de validité ?
 - 12-A50 : Oui : 14 jours pour la séance à l'unité, 3 mois pour le forfait de 5 séances, 6 mois pour celui de 10, et 1 an pour les forfaits de 20 et 30 séances. L'offre de bienvenue est valable 3 semaines.
 - 12-A51 : Puis-je geler ou résilier mon abonnement ?
-- 12-A52 : Abonnement au mois : un mois de gel est inclus chaque année ; demandez-le au moins une semaine avant le mois concerné (un mois en cours ne peut pas être gelé). La résiliation avant la fin de l'engagement coûte 50 % d'une mensualité, soit 75 € (5 séances) ou 140 € (10 séances). Abonnement à l'année : payé en une fois avec 1 mois offert, il ne se gèle pas et n'est pas remboursable en cas d'arrêt.
+- 12-A52 : Abonnement au mois : un mois de gel est inclus chaque année ; demandez-le au moins une semaine avant le mois concerné (un mois en cours ne peut pas être gelé). La résiliation est sans frais : les mensualités restent dues jusqu'à la fin des 6 mois d'engagement, puis l'abonnement continue de mois en mois et s'arrête quand vous voulez. Abonnement à l'année : payé en une fois avec 1 mois offert, il ne se gèle pas et n'est pas remboursable en cas d'arrêt.
 - 12-A53 : Y a-t-il un parrainage ?
 - 12-A54 : Oui : le parrain reçoit 15 € de crédit ; le filleul a 5 € de remise sur l'offre de bienvenue et 10 € sur son premier forfait ou abonnement.
 - 12-A55 : Que se passe-t-il si j'arrive en retard ?
@@ -490,7 +490,7 @@
 - 8-T15 : 6. Abonnements
 - 8-T165 : Deux abonnements sont proposés, de 5 ou de 10 séances par mois. Les séances d'un mois s'utilisent dans le mois : celles qui ne sont pas utilisées ne sont pas reportées sur le mois suivant. Les abonnements sont personnels et ne peuvent pas être cédés.
 - 8-T166 : Abonnement au mois (150 € ou 280 € par mois)
-- 8-T16 : Durée : les abonnements au mois sont souscrits avec un engagement de 6 mois. Gel : un abonnement au mois peut être gelé un mois par an, sur demande faite au moins une semaine avant le mois concerné. Un mois en cours ne peut pas être gelé. Résiliation anticipée : elle entraîne des frais de 50 % d'une mensualité, soit 75 € pour l'abonnement 5 séances et 140 € pour l'abonnement 10 séances. [à préciser : reconduction après les 6 mois]
+- 8-T16 : Durée : les abonnements au mois sont souscrits avec un engagement de 6 mois. Gel : un abonnement au mois peut être gelé un mois par an, sur demande faite au moins une semaine avant le mois concerné. Un mois en cours ne peut pas être gelé. Résiliation : elle se fait sans frais. Un abonnement au mois ne peut pas être résilié avant la fin des 6 mois d'engagement : les mensualités restantes jusqu'à cette date restent dues. Après 6 mois : l'abonnement est reconduit de mois en mois et peut être résilié à tout moment, sans frais. [à préciser : délai de préavis]
 - 8-T167 : Abonnement à l'année (1 650 € ou 3 080 € par an)
 - 8-T168 : Paiement : l'abonnement à l'année est réglé en une seule fois, à la souscription. Il comprend 1 mois offert : 12 mois pour le prix de 11. Durée : il est souscrit avec un engagement de 12 mois, sans reconduction automatique. Gel : l'abonnement à l'année ne peut pas être gelé. Arrêt anticipé : l'abonnement à l'année n'est pas remboursable, en tout ou en partie, en cas d'arrêt avant la fin de l'engagement, sous réserve du droit de rétractation prévu à l'article 9. [à faire valider]
 - 8-T17 : 7. Réservation et annulation
