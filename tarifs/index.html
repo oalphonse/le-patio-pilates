@@ -108,14 +108,12 @@ a:focus-visible{outline:2px solid var(--olive);outline-offset:3px}
 
 /* Mobile et tablette : zones tactiles ≥ 44 px. Sans effet au-dessus de 980 px. */
 
-/* ===== Cartes cadeaux (« Offrir Le Patio », S26) : texte + visuel à gauche, widget bsport « giftcard » à droite ===== */
+/* ===== Cartes cadeaux (« Offrir Le Patio », S26) : texte centré, puis widget bsport « giftcard » en vitrine (commun/bsport-cartes-cadeaux.css) ===== */
 .cadeau{background:var(--cream);scroll-margin-top:110px}
 .cadeau .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:56px;align-items:start;padding-block:56px 64px}
 .cadeau-txt{display:grid;gap:16px;position:sticky;top:150px}
 .cadeau-txt h2{font-size:clamp(30px,3.4vw,44px);line-height:1.15}
 .cadeau-txt > p{color:var(--brown);font-size:17px;line-height:1.6}
-.cadeau-visuel{margin-top:8px;border-radius:18px;overflow:hidden;box-shadow:0 18px 40px rgba(69,61,10,.14)}
-.cadeau-visuel img{display:block;width:100%;height:auto}
 .cadeau-points{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:15.5px;color:var(--ink)}
 .cadeau-points li{display:flex;gap:12px;align-items:flex-start}
 .cadeau-points li::before{content:"✓";flex:none;width:22px;height:22px;border-radius:50%;background:var(--olive);color:var(--paper);font-size:10px;display:grid;place-items:center;margin-top:1px}
@@ -325,6 +323,7 @@ function MountBsportWidget(config, repeat = 1) {
 
   <!-- Cartes cadeaux : widget bsport « giftcard » (7 cartes : séance, offre découverte, forfaits 5/10/20/30, montant libre).
        Tant que les cartes ne sont pas publiées dans bsport, le widget est vide : le message .cadeau-attente s'affiche à la place. -->
+  <link rel="stylesheet" href="../commun/bsport-cartes-cadeaux.css">
   <section class="cadeau" id="cartes-cadeaux" aria-label="Cartes cadeaux" data-num="S26">
     <div class="wrap">
       <div class="cadeau-txt">
@@ -336,7 +335,6 @@ function MountBsportWidget(config, repeat = 1) {
           <li>Valable 1 an, sur nos séances et forfaits</li>
           <li>Cours d'1 h, tous niveaux, 6 places au plus</li>
         </ul>
-        <div class="cadeau-visuel" data-num="I20"><img src="../photos-le-patio/carte-cadeau-le-patio.jpg" alt="Carte cadeau Le Patio : une séance de Pilates Reformer" width="1280" height="720" loading="lazy"></div>
       </div>
       <div class="cadeau-widget">
         <div id="bsport-widget-cartes-cadeaux" class="bsport-widget" data-num="C60"></div>
@@ -460,6 +458,7 @@ function MountBsportWidget(config, repeat = 1) {
 </script>
 <script src="../commun/entete.js"></script>
 <script src="../commun/bsport-textes.js"></script>
+<script src="../commun/bsport-cartes-cadeaux.js"></script>
 <script src="../commun/bsport-prix-seance.js"></script>
 <script src="../commun/ancre-centree.js"></script>
 <!-- Outil interne : numéros des éléments, à retirer à la mise en ligne -->

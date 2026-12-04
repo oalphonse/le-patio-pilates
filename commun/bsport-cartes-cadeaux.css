@@ -1,0 +1,62 @@
+/* Habillage du widget bsport « giftcard » : Tarifs, section « Offrir Le Patio » (#cartes-cadeaux, S26).
+   « Vitrine » retenue le 04/12/2026 : texte centré en haut, puis les 7 cartes en vignettes (4 par ligne sur ordinateur,
+   dernière ligne centrée), nom et prix centrés sous chaque image ; le montant libre a le même format que les autres.
+   Textes et ordre posés par commun/bsport-cartes-cadeaux.js (data-nom, data-prix, data-ordre).
+   Propositions non retenues (jamais commitées) : B « Carte des prix » (liste vignette / nom / prix / flèche à droite du texte),
+   C « Carrousel » (grandes cartes en défilement horizontal sous le texte).
+   On ne cible que les classes « bs-… » ; préfixe « .cadeau .bsport-widget.bsport-widget[id] » + !important
+   pour passer devant les règles de bsport ([id*="bsport-widget"] .cleanslate .bs-… !important). */
+
+/* Mise en page de la section : texte centré au-dessus des cartes */
+.cadeau .wrap{grid-template-columns:1fr!important;gap:36px!important}
+.cadeau .cadeau-txt{position:static!important;justify-items:center;text-align:center;max-width:720px;margin:0 auto}
+.cadeau .cadeau-points{grid-auto-flow:column;gap:28px;font-size:14.5px}
+
+/* Conteneur : vignettes de 230 px au plus, 4 par ligne, dernière ligne centrée */
+.cadeau .bsport-widget.bsport-widget[id] .bs-marketplace-giftcard-page{padding:0!important;margin:0!important;background:none!important}
+.cadeau .bsport-widget.bsport-widget[id] .bs-marketplace-giftcard__container{
+  display:flex!important;flex-wrap:wrap!important;justify-content:center!important;gap:24px 20px!important;
+  margin:0 auto!important;width:100%!important;max-width:1040px!important}
+.cadeau .bsport-widget.bsport-widget[id] .bs-marketplace-giftcard__item{
+  position:relative!important;flex:0 0 calc((100% - 60px) / 4)!important;max-width:none!important;padding:10px 10px 16px!important;margin:0!important;
+  display:flex!important;flex-direction:column!important;align-items:center!important;gap:4px;text-align:center;
+  background:var(--paper)!important;border-radius:18px!important;box-shadow:0 8px 24px rgba(69,61,10,.08);
+  font-family:var(--font)!important;color:var(--ink)!important;cursor:pointer;transition:transform .2s,box-shadow .2s}
+@media (hover:hover){.cadeau .bsport-widget.bsport-widget[id] .bs-marketplace-giftcard__item:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(69,61,10,.14)}}
+
+/* Textes d'origine masqués, remplacés par data-nom / data-prix */
+.cadeau .bsport-widget.bsport-widget[id] .bs-marketplace-giftcard__item__name,
+.cadeau .bsport-widget.bsport-widget[id] .bs-marketplace-giftcard__item__price{display:none!important}
+.cadeau .bsport-widget.bsport-widget[id] .bs-marketplace-giftcard__item::before{content:attr(data-nom);order:2;margin-top:10px;font:500 15.5px/1.3 var(--font);color:var(--ink)}
+.cadeau .bsport-widget.bsport-widget[id] .bs-marketplace-giftcard__item::after{content:attr(data-prix);order:3;font:500 15px/1.3 var(--font);color:var(--olive)}
+
+/* Image : toute la carte est cliquable (le bouton s'étend sur la vignette entière) */
+.cadeau .bsport-widget.bsport-widget[id] .bs-marketplace-giftcard__item__button{
+  order:1;position:static!important;display:block!important;width:100%!important;height:auto!important;min-height:0!important;padding:0!important;margin:0!important;
+  border-radius:12px!important;overflow:hidden!important;background:var(--sand)!important}
+.cadeau .bsport-widget.bsport-widget[id] .bs-marketplace-giftcard__item__button::after{content:"";position:absolute;inset:0;z-index:1;border-radius:18px}
+.cadeau .bsport-widget.bsport-widget[id] .bs-marketplace-giftcard__item__button:focus-visible{outline:2px solid var(--olive)!important;outline-offset:3px}
+.cadeau .bsport-widget.bsport-widget[id] .bs-marketplace-giftcard__item__button__image{
+  display:block!important;width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:16/9;object-fit:cover!important;transition:transform .4s ease}
+@media (hover:hover){.cadeau .bsport-widget.bsport-widget[id] .bs-marketplace-giftcard__item:hover .bs-marketplace-giftcard__item__button__image{transform:scale(1.03)}}
+
+/* Ordre : une séance, découverte, 5, 10, 20, 30 séances, montant libre */
+.cadeau .bsport-widget.bsport-widget[id] [data-ordre="1"]{order:1!important}
+.cadeau .bsport-widget.bsport-widget[id] [data-ordre="2"]{order:2!important}
+.cadeau .bsport-widget.bsport-widget[id] [data-ordre="3"]{order:3!important}
+.cadeau .bsport-widget.bsport-widget[id] [data-ordre="4"]{order:4!important}
+.cadeau .bsport-widget.bsport-widget[id] [data-ordre="5"]{order:5!important}
+.cadeau .bsport-widget.bsport-widget[id] [data-ordre="6"]{order:6!important}
+.cadeau .bsport-widget.bsport-widget[id] [data-ordre="7"]{order:7!important}
+.cadeau .bsport-widget.bsport-widget[id] [data-ordre="9"]{order:9!important}
+
+@media (max-width:1000px){
+  .cadeau .bsport-widget.bsport-widget[id] .bs-marketplace-giftcard__item{flex-basis:calc((100% - 40px) / 3)!important}
+}
+@media (max-width:700px){
+  .cadeau .cadeau-points{grid-auto-flow:row;justify-items:start;text-align:left}
+  .cadeau .bsport-widget.bsport-widget[id] .bs-marketplace-giftcard__container{gap:16px 12px!important}
+  .cadeau .bsport-widget.bsport-widget[id] .bs-marketplace-giftcard__item{flex-basis:calc((100% - 12px) / 2)!important;padding:8px 8px 14px!important}
+  .cadeau .bsport-widget.bsport-widget[id] .bs-marketplace-giftcard__item::before{font-size:14.5px}
+  .cadeau .bsport-widget.bsport-widget[id] .bs-marketplace-giftcard__item::after{font-size:14px}
+}
