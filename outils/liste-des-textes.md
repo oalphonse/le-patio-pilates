@@ -295,7 +295,7 @@
 - 4-T160 : Offrir Le Patio
 - 4-T161 : Une carte cadeau, pour offrir un moment au studio.
 - 4-T162 : Une séance, un forfait ou le montant de votre choix : offrez du Pilates Reformer à Senlis.
-- 4-T163 : Envoyée par e-mail, à imprimer ou à transférer · Valable 1 an, sur toutes nos formules · Cours d'1 h, tous niveaux, 6 places au plus
+- 4-T163 : Envoyée par e-mail, à imprimer ou à transférer · Valable 1 an, sur nos séances et forfaits · Cours d'1 h, tous niveaux, 6 places au plus
 - 4-T164 : (tant que les cartes ne sont pas publiées) Les cartes cadeaux arrivent très bientôt. En attendant, écrivez-nous à contact@lepatio-pilates.fr ou appelez le 03 65 65 84 29.
 - 4-A01 : L'offre met plus de temps que prévu à s'afficher. Acheter directement sur bsport.
 - 4-A02 : Les formules mettent plus de temps que prévu à s'afficher. Acheter directement sur bsport.
@@ -484,6 +484,7 @@
 - 8-T12 : Toutes les formules s'achètent en ligne, sur le site ou l'application Le Patio, via la plateforme bsport. Le paiement se fait par carte bancaire au moment de l'achat. Les abonnements sont réglés chaque mois [mode de prélèvement à confirmer].
 - 8-T13 : 5. Séances à l'unité et forfaits
 - 8-T14 : Les séances à l'unité et les forfaits sont sans engagement. Leur durée de validité est indiquée sur chaque formule au moment de l'achat ; les séances non utilisées à la fin de cette période sont perdues et ne sont pas remboursées. Les forfaits sont personnels et ne peuvent pas être cédés.
+- 8-T119 : Cartes cadeaux. Les cartes cadeaux sont valables 1 an à compter de leur achat. Elles s'utilisent en ligne pour acheter des séances à l'unité ou des forfaits ; elles ne peuvent pas servir à payer un abonnement. Si le montant d'un achat est inférieur à la valeur de la carte, le solde reste disponible pour les achats suivants, dans la limite de sa validité. [à préciser : remboursement ou échange d'une carte non utilisée]
 - 8-T15 : 6. Abonnements
 - 8-T16 : Durée : les abonnements sont souscrits avec un engagement de 6 mois. Gel : un abonnement peut être gelé un mois par an, sur demande faite au moins une semaine avant le mois concerné. Un mois en cours ne peut pas être gelé. Résiliation anticipée : elle entraîne des frais de 50 % d'une mensualité, soit 75 € pour l'abonnement 5 séances et 140 € pour l'abonnement 10 séances. [à préciser : report ou non des séances non utilisées d’un mois sur l’autre, reconduction après les 6 mois]
 - 8-T17 : 7. Réservation et annulation

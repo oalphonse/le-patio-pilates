@@ -358,7 +358,7 @@ Le poste et le VPS ont chacun leur copie : avant de travailler sur l'un, récup�
 ## Cartes cadeaux (03/12/2026)
 
 - **bsport (Produits › Cartes cadeaux)** : 7 cartes, **non publiées** en attendant le feu vert du studio. Une carte cadeau bsport = un montant en euros, dépensé ensuite librement (séance, forfait, abonnement). Validité 365 jours après l'achat.
-  - Une séance 35 € · Offre découverte (2 séances) 35 € · 5 séances 165 € · 10 séances 320 € · 20 séances 600 € · 30 séances 810 € · Montant libre (20 à 1 500 €). Les 2 cartes « 1 mois d'abonnement » (150 € et 280 €) ont été **archivées** le 04/12/2026 à la demande du studio (réactivables depuis les archives bsport).
+  - Une séance 35 € · Offre découverte (2 séances) 35 € · 5 séances 165 € · 10 séances 320 € · 20 séances 600 € · 30 séances 810 € · Montant libre (20 à 1 500 €). Une carte cadeau ne peut pas payer un abonnement (limite de bsport, confirmée par son aide ; c'est aussi le choix du studio, 04/12/2026) : la description de la carte libre ne parle que de séances et forfaits, la page Tarifs dit « sur nos séances et forfaits », les CGV (article 5, T119) le précisent. Les 2 cartes « 1 mois d'abonnement » (150 € et 280 €) ont été **archivées** le 04/12/2026 à la demande du studio (réactivables depuis les archives bsport).
   - Abonnements : les « cartes » d'abonnement sont masquées dans bsport car vendues sous forme de contrats (publiés).
   - À la publication : vérifier les moyens de paiement (en ligne + en présentiel), bsport ne les garde pas sur une carte non publiée.
 - **Visuels** : `outils/cartes-cadeaux/carte.html` (3 styles : `?style=lettre|postale|enveloppe&titre=…&detail=…`), rendus en 1280 × 720 avec Chrome headless :
