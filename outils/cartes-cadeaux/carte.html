@@ -170,6 +170,17 @@ if(style==='lettre'){
   const calque=q.get('calque'), st=document.createElement('style');
   if(calque==='fond') st.textContent='.enveloppe .titre,.enveloppe .detail{visibility:hidden}.enveloppe .poche,.enveloppe .ficelle,.enveloppe .noeud{display:none}';
   if(calque==='dessus') st.textContent='html,body,.scene.enveloppe{background:transparent!important}.enveloppe .brin,.enveloppe .brin2,.enveloppe .carton{display:none}';
+  /* ?calque=seul&el=fond|brin|brin2|carton|logo|filet|poche|ficelle|noeud : un seul élément, fond transparent (le reste masqué) */
+  if(calque==='seul'){
+    const el=q.get('el'), dans=['logo','filet'].includes(el);
+    const tous=['brin','brin2','carton','poche','ficelle','noeud'];
+    let css='.enveloppe .titre,.enveloppe .detail{visibility:hidden}';
+    if(el!=='fond') css+='html,body,.scene.enveloppe{background:transparent!important}';
+    tous.filter(n=>n!==el&&!(dans&&n==='carton')).forEach(n=>css+=`.enveloppe .${n}{display:none}`);
+    if(el==='carton') css+='.enveloppe .zone{visibility:hidden}';
+    if(dans) css+=`.enveloppe .carton{background:transparent;box-shadow:none}.enveloppe .carton::after{display:none}.enveloppe .zone>*{visibility:hidden}.enveloppe .zone>.${el==='logo'?'logo':'filet'}{visibility:visible}`;
+    st.textContent=css;
+  }
   document.head.appendChild(st);
 }
 /* Logos : les PNG ont un fond olive plein ; on fabrique un masque (dessin crème = opaque, fond = transparent). */

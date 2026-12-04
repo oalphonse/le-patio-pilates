@@ -1,0 +1,65 @@
+{
+ "fond": {
+  "fichier": "fond.jpg",
+  "left": 0,
+  "top": 0,
+  "width": 1920,
+  "height": 1080
+ },
+ "brin": {
+  "fichier": "brin.png",
+  "left": 1289.8,
+  "top": 0.0,
+  "width": 630.2,
+  "height": 452.2
+ },
+ "brin2": {
+  "fichier": "brin2.png",
+  "left": 0.0,
+  "top": 648.5,
+  "width": 506.4,
+  "height": 431.5
+ },
+ "carton": {
+  "fichier": "carton.png",
+  "left": 343.8,
+  "top": 61.8,
+  "width": 1232.6,
+  "height": 929.2
+ },
+ "logo": {
+  "fichier": "logo.png",
+  "left": 755.2,
+  "top": 167.7,
+  "width": 392.8,
+  "height": 197.5
+ },
+ "filet": {
+  "fichier": "filet.png",
+  "left": 904.9,
+  "top": 380.9,
+  "width": 102.0,
+  "height": 10.8
+ },
+ "poche": {
+  "fichier": "poche.png",
+  "left": 333.8,
+  "top": 635.7,
+  "width": 1252.5,
+  "height": 444.3
+ },
+ "ficelle": {
+  "fichier": "ficelle.png",
+  "left": 265.8,
+  "top": 886.3,
+  "width": 1388.2,
+  "height": 66.2
+ },
+ "noeud": {
+  "fichier": "noeud.png",
+  "left": 892.5,
+  "top": 856.2,
+  "width": 156.2,
+  "height": 150.6
+ }
+}
