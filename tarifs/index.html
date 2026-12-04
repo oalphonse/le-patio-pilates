@@ -5,7 +5,7 @@
 <meta name="robots" content="noindex, nofollow"><!-- RELECTURE : à retirer au lancement (voir PASSATION.md) -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tarifs Pilates Reformer à Senlis : séance, forfaits, abonnements · Le Patio</title>
-<meta name="description" content="Tarifs du studio Le Patio à Senlis : première séance à 35 € pour deux cours, séance à 35 €, forfaits de 5 à 30 séances jusqu'à 27 € la séance, abonnements dès 150 € par mois.">
+<meta name="description" content="Tarifs du studio Le Patio à Senlis : première séance à 35 € pour deux cours, séance à 35 €, forfaits de 5 à 30 séances jusqu'à 27 € la séance, abonnements dès 150 € par mois ou à l'année avec 1 mois offert.">
 <link rel="icon" type="image/png" href="../logo/icone-le-patio.png">
 <link rel="apple-touch-icon" href="../logo/icone-le-patio.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -156,7 +156,7 @@ a:focus-visible{outline:2px solid var(--olive);outline-offset:3px}
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Le Patio Pilates Club">
 <meta property="og:title" content="Tarifs Pilates Reformer à Senlis : séance, forfaits, abonnements · Le Patio">
-<meta property="og:description" content="Tarifs du studio Le Patio à Senlis : première séance à 35 € pour deux cours, séance à 35 €, forfaits de 5 à 30 séances jusqu&#x27;à 27 € la séance, abonnements dès 150 € par mois.">
+<meta property="og:description" content="Tarifs du studio Le Patio à Senlis : première séance à 35 € pour deux cours, séance à 35 €, forfaits de 5 à 30 séances jusqu&#x27;à 27 € la séance, abonnements dès 150 € par mois ou à l&#x27;année avec 1 mois offert.">
 <meta property="og:url" content="https://www.lepatio-pilates.fr/tarifs/">
 <meta property="og:image" content="https://www.lepatio-pilates.fr/photos-le-patio/pilates-reformer-senlis-le-patio.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -281,15 +281,39 @@ function MountBsportWidget(config, repeat = 1) {
         </div>
         <div class="fo-bloc fo-abos" data-num="C32">
           <div class="fo-txt">
-            <div class="eyebrow" data-num="T151">Engagement 6 mois</div>
+            <div class="eyebrow" data-num="T151"><span data-abo-pour="mois">Engagement 6 mois</span><span data-abo-pour="annee" hidden>Engagement 1 an · payé en une fois</span></div>
             <h3 data-num="T152">Abonnements</h3>
+            <!-- Choix Au mois / À l'année : caché tant que les abonnements annuels (contrats bsport 62365 et 62366)
+                 ne sont pas visibles pour les clients dans bsport (le script le montre dès qu'ils apparaissent dans le widget).
+                 Aperçu avant publication : ajouter ?annuel=1 à l'adresse de la page. -->
+            <div class="abo-choix" role="group" aria-label="Durée de l'abonnement" data-abo-choix data-num="C61" hidden>
+              <button type="button" data-abo="mois" aria-pressed="true">Au mois</button>
+              <button type="button" data-abo="annee" aria-pressed="false">À l'année <span class="abo-badge">1 mois offert</span></button>
+            </div>
             <ul class="fo-liste" data-num="T118">
               <li>Accès prioritaire à la réservation</li>
               <li>Ouverture de la barrière du parking privé par lecture de la plaque d'immatriculation</li>
-              <li>1 mois de gel par an</li>
+              <li data-abo-pour="mois">1 mois de gel par an</li>
+              <li data-abo-pour="annee" hidden>1 mois offert : 12 mois pour le prix de 11</li>
             </ul>
           </div>
-          <div class="sq-boite">
+          <!-- Abonnements à l'année : nos propres lignes (le widget bsport afficherait « 0 € par mois + frais de dossier »),
+               bouton vers la page de paiement bsport du contrat. Prix : 11 mensualités (150 € × 11, 280 € × 11). -->
+          <div class="abo-annuel" data-abo-pour="annee" data-num="C62" hidden>
+            <div class="abo-ligne">
+              <div class="abo-nom">Abonnement 5 séances / mois</div>
+              <div class="abo-prix"><span class="num">1 650 €</span> par an</div>
+              <div class="abo-detail">soit 137,50 € par mois · 27,50 € la séance</div>
+              <a class="abo-bouton" href="https://backoffice.bsport.io/checkout/7023/subscription/62365" rel="noopener">M'abonner</a>
+            </div>
+            <div class="abo-ligne">
+              <div class="abo-nom">Abonnement 10 séances / mois</div>
+              <div class="abo-prix"><span class="num">3 080 €</span> par an</div>
+              <div class="abo-detail">soit 256,67 € par mois · 25,67 € la séance</div>
+              <a class="abo-bouton" href="https://backoffice.bsport.io/checkout/7023/subscription/62366" rel="noopener">M'abonner</a>
+            </div>
+          </div>
+          <div class="sq-boite" data-abo-pour="mois">
             <div class="squelette squelette--abos" data-squelette-pour="bsport-widget-formules-abonnements" data-squelette-pret="[class*=&quot;card__right-button&quot;]" aria-busy="true" hidden>
               <span class="sr" role="status">Chargement des abonnements…</span>
               <div class="sq-abo" aria-hidden="true"><i></i><i></i><i></i></div><div class="sq-abo" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -317,7 +341,22 @@ function MountBsportWidget(config, repeat = 1) {
     "companyId": 7023, "franchiseId": null, "dialogMode": 1,
     "widgetType": "subscription", "showFab": false, "fullScreenPopup": false, "styles": undefined,
     "config": { "subscription": {} }
-  })
+  });
+  /* Abonnements : choix Au mois / À l'année. Le choix n'apparaît que si le widget bsport contient un contrat annuel
+     (62365 ou 62366), c'est-à-dire une fois ceux-ci rendus visibles aux clients dans bsport ; ou avec ?annuel=1 (aperçu). */
+  (function(){
+    var bloc=document.querySelector('.fo-abos'), choix=bloc.querySelector('[data-abo-choix]');
+    var w=document.getElementById('bsport-widget-formules-abonnements');
+    function montrer(v){
+      bloc.querySelectorAll('[data-abo-pour]').forEach(function(el){ el.hidden=el.dataset.aboPour!==v; });
+      choix.querySelectorAll('button').forEach(function(b){ b.setAttribute('aria-pressed',String(b.dataset.abo===v)); });
+    }
+    choix.addEventListener('click',function(e){ var b=e.target.closest('button[data-abo]'); if(b) montrer(b.dataset.abo); });
+    function annuelEnVente(){ return /[?&]annuel=1/.test(location.search) || !!w.querySelector('[id$="-62365"],[id$="-62366"]'); }
+    function verifier(){ if(choix.hidden && annuelEnVente()){ choix.hidden=false; if(obs) obs.disconnect(); } }
+    var obs=new MutationObserver(verifier); obs.observe(w,{childList:true,subtree:true});
+    verifier();
+  })();
   </script>
 
 
@@ -342,12 +381,12 @@ function MountBsportWidget(config, repeat = 1) {
         <article class="ca-carte" data-num="C14">
           <svg class="ca-ico" viewBox="0 0 32 32" aria-hidden="true" focusable="false" data-num="I03"><path d="M16 3v26M4.7 9.5l22.6 13M4.7 22.5l22.6-13M12 5l4 3 4-3M12 27l4-3 4 3"/></svg>
           <h3 data-num="T78">Gel de l'abonnement</h3>
-          <p data-num="T79">À demander au moins 1 semaine avant le mois concerné ; un mois en cours ne peut pas être gelé.</p>
+          <p data-num="T79">Abonnement au mois : à demander au moins 1 semaine avant le mois concerné ; un mois en cours ne peut pas être gelé. À l'année, pas de gel : 1 mois est offert.</p>
         </article>
         <article class="ca-carte" data-num="C15">
           <svg class="ca-ico" viewBox="0 0 32 32" aria-hidden="true" focusable="false" data-num="I04"><rect x="6" y="5" width="20" height="23" rx="2"/><path d="M11 11h10M11 16h10M11 21h6"/></svg>
           <h3 data-num="T80">Résiliation de l'abonnement</h3>
-          <p data-num="T81">Frais de 50 % d'une mensualité, soit 75 € (5 séances) ou 140 € (10 séances).</p>
+          <p data-num="T81">Abonnement au mois : frais de 50 % d'une mensualité, soit 75 € (5 séances) ou 140 € (10 séances). À l'année : payé en une fois, sans remboursement.</p>
         </article>
         <article class="ca-carte" data-num="C16">
           <svg class="ca-ico" viewBox="0 0 32 32" aria-hidden="true" focusable="false" data-num="I05"><rect x="5" y="12" width="22" height="16" rx="2"/><path d="M3 12h26M16 12v16M16 12c-3-6-9-6-9-2s6 2 9 2c3 0 9 2 9-2s-6-4-9 2"/></svg>

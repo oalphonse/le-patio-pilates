@@ -262,9 +262,9 @@
 - 4-T76 : Bon à savoir
 - 4-T77 : Les conditions, en clair.
 - 4-T78 : Gel de l'abonnement
-- 4-T79 : À demander au moins 1 semaine avant le mois concerné ; un mois en cours ne peut pas être gelé.
+- 4-T79 : Abonnement au mois : à demander au moins 1 semaine avant le mois concerné ; un mois en cours ne peut pas être gelé. À l'année, pas de gel : 1 mois est offert.
 - 4-T80 : Résiliation de l'abonnement
-- 4-T81 : Frais de 50 % d'une mensualité, soit 75 € (5 séances) ou 140 € (10 séances).
+- 4-T81 : Abonnement au mois : frais de 50 % d'une mensualité, soit 75 € (5 séances) ou 140 € (10 séances). À l'année : payé en une fois, sans remboursement.
 - 4-T82 : Parrainage
 - 4-T83 : Pour le parrain : 15 € de crédit. Pour le filleul : 5 € de remise sur l'offre de bienvenue et 10 € sur le premier forfait ou abonnement.
 - 4-T84 : Paiement
@@ -278,7 +278,7 @@
 - 4-T115 : Informations
 - 4-T116 : Navigation
 - 4-T117 : © Le Patio Pilates Club · Senlis
-- 4-T118 : Accès prioritaire à la réservation Ouverture de la barrière du parking privé par lecture de la plaque d'immatriculation 1 mois de gel par an
+- 4-T118 : Accès prioritaire à la réservation Ouverture de la barrière du parking privé par lecture de la plaque d'immatriculation 1 mois de gel par an (au mois) / 1 mois offert : 12 mois pour le prix de 11 (à l'année)
 - 4-T140 : Offre exclusive première séance
 - 4-T141 : Une séance achetée, une séance offerte.
 - 4-T142 : 35 € les deux séances, valables 3 semaines. Tous niveaux, sans engagement.
@@ -290,7 +290,9 @@
 - 4-T148 : Sans engagement
 - 4-T149 : À la séance ou en forfait
 - 4-T150 : De 35 € la séance à l'unité jusqu'à 27 € la séance avec le forfait de 30.
-- 4-T151 : Engagement 6 mois
+- 4-T151 : Engagement 6 mois (au mois) / Engagement 1 an · payé en une fois (à l'année)
+- 4-C61 : (choix, visible quand les abonnements annuels sont en vente dans bsport) Au mois · À l'année [1 mois offert]
+- 4-C62 : (à l'année) Abonnement 5 séances / mois · 1 650 € par an · soit 137,50 € par mois · 27,50 € la séance · M'abonner — Abonnement 10 séances / mois · 3 080 € par an · soit 256,67 € par mois · 25,67 € la séance · M'abonner
 - 4-T152 : Abonnements
 - 4-T160 : Cartes cadeaux
 - 4-T161 : Offrez une parenthèse au Patio.
@@ -354,7 +356,7 @@
 - 12-A05 : Que dois-je porter et apporter ?
 - 12-A06 : Une tenue souple et près du corps, dans laquelle vous bougez librement, et surtout des chaussettes antidérapantes, obligatoires sur le Reformer. Oubliées ? Elles sont vendues sur place. Des vestiaires et des douches sont à votre disposition.
 - 12-A07 : Combien coûte un cours ?
-- 12-A08 : 35 € la séance à l'unité. Les forfaits font baisser le prix : 165 € les 5 séances, 320 € les 10, 600 € les 20 et 810 € les 30 (27 € la séance). Les abonnements sont à 150 € par mois pour 5 séances et 280 € par mois pour 10 séances. Tous les tarifs →
+- 12-A08 : 35 € la séance à l'unité. Les forfaits font baisser le prix : 165 € les 5 séances, 320 € les 10, 600 € les 20 et 810 € les 30 (27 € la séance). Les abonnements sont à 150 € par mois pour 5 séances et 280 € par mois pour 10 séances, ou à l'année, payés en une fois avec 1 mois offert : 1 650 € et 3 080 €. Tous les tarifs →
 - 12-A09 : Comment se passe la première séance ? Y a-t-il une offre d'essai ?
 - 12-A10 : Oui : l'offre de bienvenue, 2 séances pour le prix de 1, soit 35 € les deux, valables 3 semaines, sans engagement et réservée aux nouveaux membres. Arrivez 5 minutes avant : la professeure vous montre le Reformer et le règle avec vous. Tout savoir sur la première séance →
 - 12-A11 : Combien de fois par semaine faut-il venir ?
@@ -394,11 +396,11 @@
 - 12-A45 : J'habite à Chantilly ou aux alentours. C'est loin ?
 - 12-A46 : Non : le studio est à une quinzaine de minutes en voiture de Chantilly, et facile d'accès depuis Chamant, Courteuil ou Aumont-en-Halatte, avec un parking sur place.
 - 12-A47 : Abonnement ou forfait : que choisir ?
-- 12-A48 : Le forfait est sans engagement : vous achetez un nombre de séances et vous les utilisez à votre rythme. L'abonnement (engagement 6 mois) est plus avantageux si vous venez chaque semaine, et il donne l'accès prioritaire à la réservation, l'ouverture de la barrière du parking par lecture de plaque et un mois de gel par an.
+- 12-A48 : Le forfait est sans engagement : vous achetez un nombre de séances et vous les utilisez à votre rythme. L'abonnement est plus avantageux si vous venez chaque semaine : au mois (engagement 6 mois, un mois de gel par an) ou à l'année (payé en une fois, 1 mois offert). Il donne l'accès prioritaire à la réservation et l'ouverture de la barrière du parking par lecture de plaque.
 - 12-A49 : Mes séances ont-elles une date de validité ?
 - 12-A50 : Oui : 14 jours pour la séance à l'unité, 3 mois pour le forfait de 5 séances, 6 mois pour celui de 10, et 1 an pour les forfaits de 20 et 30 séances. L'offre de bienvenue est valable 3 semaines.
 - 12-A51 : Puis-je geler ou résilier mon abonnement ?
-- 12-A52 : Un mois de gel est inclus chaque année : demandez-le au moins une semaine avant le mois concerné (un mois en cours ne peut pas être gelé). La résiliation avant la fin de l'engagement coûte 50 % d'une mensualité, soit 75 € (5 séances) ou 140 € (10 séances).
+- 12-A52 : Abonnement au mois : un mois de gel est inclus chaque année ; demandez-le au moins une semaine avant le mois concerné (un mois en cours ne peut pas être gelé). La résiliation avant la fin de l'engagement coûte 50 % d'une mensualité, soit 75 € (5 séances) ou 140 € (10 séances). Abonnement à l'année : payé en une fois avec 1 mois offert, il ne se gèle pas et n'est pas remboursable en cas d'arrêt.
 - 12-A53 : Y a-t-il un parrainage ?
 - 12-A54 : Oui : le parrain reçoit 15 € de crédit ; le filleul a 5 € de remise sur l'offre de bienvenue et 10 € sur son premier forfait ou abonnement.
 - 12-A55 : Que se passe-t-il si j'arrive en retard ?
@@ -481,12 +483,16 @@
 - 8-T09 : 3. Offre de bienvenue
 - 8-T10 : Une séance achetée, une séance offerte : deux séances pour 35 €, valables 3 semaines à compter de l'achat. L'offre est réservée aux nouveaux membres et ne peut être utilisée qu'une seule fois par personne.
 - 8-T11 : 4. Commande et paiement
-- 8-T12 : Toutes les formules s'achètent en ligne, sur le site ou l'application Le Patio, via la plateforme bsport. Le paiement se fait par carte bancaire au moment de l'achat. Les abonnements sont réglés chaque mois [mode de prélèvement à confirmer].
+- 8-T12 : Toutes les formules s'achètent en ligne, sur le site ou l'application Le Patio, via la plateforme bsport. Le paiement se fait par carte bancaire au moment de l'achat. Les abonnements au mois sont réglés chaque mois [mode de prélèvement à confirmer] ; les abonnements à l'année sont réglés en une seule fois, à la souscription.
 - 8-T13 : 5. Séances à l'unité et forfaits
 - 8-T14 : Les séances à l'unité et les forfaits sont sans engagement. Leur durée de validité est indiquée sur chaque formule au moment de l'achat ; les séances non utilisées à la fin de cette période sont perdues et ne sont pas remboursées. Les forfaits sont personnels et ne peuvent pas être cédés.
 - 8-T119 : Cartes cadeaux. Les cartes cadeaux sont valables 1 an à compter de leur achat. Elles s'utilisent en ligne pour acheter des séances à l'unité ou des forfaits ; elles ne peuvent pas servir à payer un abonnement. Si le montant d'un achat est inférieur à la valeur de la carte, le solde reste disponible pour les achats suivants, dans la limite de sa validité. [à préciser : remboursement ou échange d'une carte non utilisée]
 - 8-T15 : 6. Abonnements
-- 8-T16 : Durée : les abonnements sont souscrits avec un engagement de 6 mois. Gel : un abonnement peut être gelé un mois par an, sur demande faite au moins une semaine avant le mois concerné. Un mois en cours ne peut pas être gelé. Résiliation anticipée : elle entraîne des frais de 50 % d'une mensualité, soit 75 € pour l'abonnement 5 séances et 140 € pour l'abonnement 10 séances. [à préciser : report ou non des séances non utilisées d’un mois sur l’autre, reconduction après les 6 mois]
+- 8-T165 : Deux abonnements sont proposés, de 5 ou de 10 séances par mois. Les séances d'un mois s'utilisent dans le mois : celles qui ne sont pas utilisées ne sont pas reportées sur le mois suivant. Les abonnements sont personnels et ne peuvent pas être cédés.
+- 8-T166 : Abonnement au mois (150 € ou 280 € par mois)
+- 8-T16 : Durée : les abonnements au mois sont souscrits avec un engagement de 6 mois. Gel : un abonnement au mois peut être gelé un mois par an, sur demande faite au moins une semaine avant le mois concerné. Un mois en cours ne peut pas être gelé. Résiliation anticipée : elle entraîne des frais de 50 % d'une mensualité, soit 75 € pour l'abonnement 5 séances et 140 € pour l'abonnement 10 séances. [à préciser : reconduction après les 6 mois]
+- 8-T167 : Abonnement à l'année (1 650 € ou 3 080 € par an)
+- 8-T168 : Paiement : l'abonnement à l'année est réglé en une seule fois, à la souscription. Il comprend 1 mois offert : 12 mois pour le prix de 11. Durée : il est souscrit avec un engagement de 12 mois, sans reconduction automatique. Gel : l'abonnement à l'année ne peut pas être gelé. Arrêt anticipé : l'abonnement à l'année n'est pas remboursable, en tout ou en partie, en cas d'arrêt avant la fin de l'engagement, sous réserve du droit de rétractation prévu à l'article 9. [à faire valider]
 - 8-T17 : 7. Réservation et annulation
 - 8-T18 : Les cours se réservent en ligne, dans la limite des places disponibles. Vous pouvez annuler un cours jusqu'à 24 h avant le début de la séance : la séance est alors recréditée. Passé ce délai, tout cours réservé est dû, même si vous ne vous présentez pas.
 - 8-T19 : Le studio peut exceptionnellement annuler ou déplacer un cours (absence de la professeure, cas de force majeure) : la séance vous est alors recréditée.

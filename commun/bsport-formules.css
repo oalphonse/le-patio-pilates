@@ -393,3 +393,28 @@
   .fo .bsport-widget.bsport-widget[id] .bs-paymentpack-card__validity__content[data-prix-seance]{text-align:left!important}
   .fo .bsport-widget.bsport-widget[id] .bs-paymentpack-card__validity__content[data-prix-seance]::before{content:attr(data-prix-seance);display:block}
 }
+
+/* =====================================================================
+   Abonnements à l'année (ajoutés le 04/12/2026) : choix Au mois / À l'année et lignes annuelles (notre balisage)
+   Contrats bsport 62365 (5 séances) et 62366 (10 séances) : payés en une fois (frais de dossier = 11 mensualités,
+   0 € par mois sur 12 mois), 5 ou 10 séances par mois. Le widget les afficherait mal : on les y masque.
+   ===================================================================== */
+.fo .bsport-widget.bsport-widget[id] [id$="-62365"],
+.fo .bsport-widget.bsport-widget[id] [id$="-62366"]{display:none!important}
+.fo .fo-abos [hidden]{display:none!important}
+.abo-choix{display:inline-flex;flex-wrap:wrap;gap:4px;width:max-content;max-width:100%;margin:6px 0 2px;padding:4px;border-radius:999px;background:rgba(253,252,249,.12)}
+.abo-choix button{border:0;background:none;color:var(--paper);font:500 14px/1 var(--font);padding:10px 16px;min-height:40px;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:background .15s,color .15s}
+.abo-choix button[aria-pressed="true"]{background:var(--paper);color:var(--olive-d)}
+.abo-choix button:focus-visible{outline:2px solid var(--tan-2);outline-offset:2px}
+.abo-badge{font-size:11.5px;font-weight:600;letter-spacing:.02em;padding:4px 8px;border-radius:999px;background:var(--tan-2);color:var(--olive-d)}
+.abo-annuel{display:grid;align-content:start}
+.abo-ligne{display:grid;gap:6px;padding:16px 4px;border-bottom:1px solid rgba(253,252,249,.18)}
+.abo-ligne:first-child{border-top:1px solid rgba(253,252,249,.18)}
+.abo-nom{font-size:17px;color:var(--paper)}
+.abo-prix{color:var(--tan-2);font-size:14px}
+.abo-prix span{font-size:26px;font-weight:300;color:var(--paper);margin-right:4px}
+.abo-detail{color:var(--sand);font-size:13.5px}
+.abo-bouton{margin-top:6px;display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:999px;background:var(--paper);color:var(--olive-d);font:500 14.5px/1 var(--font);text-decoration:none;transition:background .15s}
+.abo-bouton:hover{background:var(--tan-2)}
+.abo-bouton:focus-visible{outline:2px solid var(--tan-2);outline-offset:3px}
+@media (max-width:380px){.abo-nom{font-size:15px}.abo-choix button{padding:10px 12px}}
