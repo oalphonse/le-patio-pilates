@@ -36,6 +36,7 @@
   if(!abos) return;
   function poserAbos(){
     abos.querySelectorAll('.bs-contract-card__grid').forEach(function(carte){
+      if(carte.closest('[id$="-62365"],[id$="-62366"]')) return;   /* contrats annuels : masqués, nos propres lignes */
       var bloc = carte.querySelector('.bs-contract-card__price-container');
       var titre = carte.querySelector('.bs-contract-card__title');
       var prix = carte.querySelector('.bs-price__container > span');
