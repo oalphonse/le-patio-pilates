@@ -21,6 +21,20 @@ modifications » (bsport ne voit le changement que si l'objet bouge : taper un e
 |---|---|---|
 | Nouvelle réservation, clientèle (21) | Le Patio · Réservation · Nouvelle réservation (236964) | Votre séance est réservée 🌿 |
 
+## Modèles créés le 04/12/2026 (42 + la réservation)
+
+Tous nommés « Le Patio · <catégorie> · <e-mail> » (Marketing › Modèles › Personnalisé). Textes réécrits : vouvoiement,
+pas de mention de bsport, renvois vers le planning (lepatio-pilates.fr/planning/), les tarifs ou « Mon espace » du site,
+contact@lepatio-pilates.fr et 03 65 65 84 29. Texte d'aperçu (pré-en-tête) = titre de l'e-mail + « · Le Patio Pilates Club ».
+**Branchés le 04/12/2026 : 43 e-mails** (les 42 + la réservation), tous vérifiés après rechargement de la page :
+Inscription 6/6, Réservations 8/8 (dont 802 groupée, 30/31 invités, 705 absence), Cours 2/2, Cartes cadeaux 2/2,
+Listes d'attente 6/6, Abonnements 12/12, Factures 5/5, Parrainage 2/2.
+À savoir pour la suite : le choix du modèle dans une notification ne s'enregistre que par un vrai clic, et il faut
+attendre quelques secondes (6 s) avant d'ouvrir une autre notification, sinon bsport ne le garde pas.
+Pour revenir au texte de bsport : ouvrir la notification et vider le champ « Modèle d'email » (croix).
+
+Non traités (inutiles pour le studio) : rendez-vous, pénalités, cours en direct, e-mails des professeurs, « retrait d'abonnement » (33, aperçu vide chez bsport).
+
 ## Inventaire des e-mails clients et de leurs variables (textes bsport d'origine)
 
 Inscription client (`member`)

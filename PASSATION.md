@@ -209,6 +209,10 @@ Règles du projet :
 - On parle de **« première séance »**, jamais d'« essai ».
 - **Ne pas citer bsport dans les textes du site** (ni en français ni en anglais, ni dans les titres et descriptions pour Google) : on pousse les visiteurs vers **notre site et l'application Le Patio**. Formulations utilisées : « en ligne, sur notre site ou l'application Le Patio » / « on our website or the Le Patio app ». La seule mention de bsport acceptée est le « Powered by bsport » affiché par leurs propres modules (widgets). Décidé le 13/11.
 
+## E-mails automatiques bsport aux couleurs du Patio (04/12/2026)
+
+43 e-mails transactionnels (inscription, réservation, annulation, cours, cartes cadeaux, liste d'attente, abonnements, factures, parrainage) utilisent désormais nos modèles « Le Patio · … » (en-tête olive + logo à la branche d'olivier, encadré sable, pied olive foncé, textes réécrits sans mention de bsport). Détail, méthode et variables : `outils/emails/transactionnels-bsport.md`. Rien d'autre n'a changé côté envois : ce sont les mêmes e-mails automatiques qu'avant, seule leur apparence change ; les e-mails marketing (ouverture, mineurs) restent non activés.
+
 ## Popup « Coming soon » (accueil)
 
 Il s'ouvre 2 s après l'arrivée et affiche un compte à rebours jusqu'au 8 février à 9h00, un bouton « Découvrir » et un lien « Me prévenir à l'ouverture » qui déplie l'inscription.
