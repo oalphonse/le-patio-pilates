@@ -1,9 +1,9 @@
 [
- {"fichier": "01-une-seance", "titre": "Une séance", "detail": "de Pilates Reformer, rien que pour toi"},
- {"fichier": "02-offre-decouverte", "titre": "Offre découverte", "detail": "deux séances pour découvrir le Pilates Reformer"},
- {"fichier": "03-5-seances", "titre": "5 séances", "detail": "de Pilates Reformer, rien que pour toi"},
- {"fichier": "04-10-seances", "titre": "10 séances", "detail": "de Pilates Reformer, rien que pour toi"},
- {"fichier": "05-20-seances", "titre": "20 séances", "detail": "de Pilates Reformer, rien que pour toi"},
- {"fichier": "06-30-seances", "titre": "30 séances", "detail": "de Pilates Reformer, rien que pour toi"},
+ {"fichier": "01-une-seance", "titre": "Une séance", "detail": "de Pilates Reformer"},
+ {"fichier": "02-offre-decouverte", "titre": "Découverte", "detail": "deux séances | pour découvrir le Pilates Reformer"},
+ {"fichier": "03-5-seances", "titre": "5 séances", "detail": "de Pilates Reformer"},
+ {"fichier": "04-10-seances", "titre": "10 séances", "detail": "de Pilates Reformer"},
+ {"fichier": "05-20-seances", "titre": "20 séances", "detail": "de Pilates Reformer"},
+ {"fichier": "06-30-seances", "titre": "30 séances", "detail": "de Pilates Reformer"},
  {"fichier": "07-montant-libre", "titre": "Du temps pour soi", "detail": "un cadeau sur mesure à dépenser librement | en séances de Pilates Reformer"}
 ]
