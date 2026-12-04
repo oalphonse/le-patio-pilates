@@ -278,7 +278,7 @@
 - 4-T115 : Informations
 - 4-T116 : Navigation
 - 4-T117 : © Le Patio Pilates Club · Senlis
-- 4-T118 : Accès prioritaire à la réservation Ouverture de la barrière du parking privé par lecture de la plaque d'immatriculation 1 mois de gel par an (au mois) / 1 mois offert : 12 mois pour le prix de 11 (à l'année)
+- 4-T118 : Accès prioritaire à la réservation Ouverture de la barrière du parking privé par lecture de la plaque d'immatriculation Badge nominatif pour accéder au studio 1 mois de gel par an (au mois) / 1 mois offert : 12 mois pour le prix de 11 (à l'année)
 - 4-T140 : Offre exclusive première séance
 - 4-T141 : Une séance achetée, une séance offerte.
 - 4-T142 : 35 € les deux séances, valables 3 semaines. Tous niveaux, sans engagement.
@@ -396,7 +396,7 @@
 - 12-A45 : J'habite à Chantilly ou aux alentours. C'est loin ?
 - 12-A46 : Non : le studio est à une quinzaine de minutes en voiture de Chantilly, et facile d'accès depuis Chamant, Courteuil ou Aumont-en-Halatte, avec un parking sur place.
 - 12-A47 : Abonnement ou forfait : que choisir ?
-- 12-A48 : Le forfait est sans engagement : vous achetez un nombre de séances et vous les utilisez à votre rythme. L'abonnement est plus avantageux si vous venez chaque semaine : au mois (engagement 6 mois, un mois de gel par an) ou à l'année (payé en une fois, 1 mois offert). Il donne l'accès prioritaire à la réservation et l'ouverture de la barrière du parking par lecture de plaque.
+- 12-A48 : Le forfait est sans engagement : vous achetez un nombre de séances et vous les utilisez à votre rythme. L'abonnement est plus avantageux si vous venez chaque semaine : au mois (engagement 6 mois, un mois de gel par an) ou à l'année (payé en une fois, 1 mois offert). Il donne l'accès prioritaire à la réservation, l'ouverture de la barrière du parking par lecture de plaque et un badge nominatif pour accéder au studio.
 - 12-A49 : Mes séances ont-elles une date de validité ?
 - 12-A50 : Oui : 14 jours pour la séance à l'unité, 3 mois pour le forfait de 5 séances, 6 mois pour celui de 10, et 1 an pour les forfaits de 20 et 30 séances. L'offre de bienvenue est valable 3 semaines.
 - 12-A51 : Puis-je geler ou résilier mon abonnement ?
