@@ -5,17 +5,21 @@ Chaque e-mail peut utiliser un « Modèle d'email » (Marketing › Modèles ›
 « Le Patio · <catégorie> · <e-mail> » et reprennent la charte des e-mails d'ouverture (en-tête olive + logo,
 texte centré, encadré sable « Bon à savoir », signature « L'équipe du Patio », pied olive foncé avec adresse,
 téléphone, e-mail, site). Les variables bsport s'écrivent entre accolades : {firstname}, {activity}, {date}…
+Logo de tous les e-mails (demandé le 04/12/2026) : « Le Patio Pilates Club » à la branche d'olivier, exporté de Canva
+(design « logo LE PATIO » DAGpSDWmUbs, page 2, fond transparent ; le fond de la branche est l'olive #5E530E de l'en-tête),
+en ligne sur https://www.lepatio-pilates.fr/logo/logo-le-patio-pilates-club-email.png (633 × 532, affiché à 230 px de large).
+Mis aussi dans « Ouverture · 1 » (236393), « Ouverture · 2 » (236394) et « Mineurs · Autorisation parentale » (236471).
 Règle du site : ne jamais citer bsport (les textes d'origine renvoient à « l'app bsport »).
 
 Méthode (04/12/2026) : l'éditeur des modèles est Unlayer ; on charge la mise en page par script
 (`editor.loadDesign`) à partir du modèle « Ouverture · 1 » (n° 236393), puis objet + nom + « Enregistrer les
-modifications », puis on choisit le modèle dans la notification (le choix s'enregistre aussitôt).
+modifications » (bsport ne voit le changement que si l'objet bouge : taper un espace à la fin de l'objet, il est retiré à l'enregistrement), puis on choisit le modèle dans la notification (le choix s'enregistre aussitôt).
 
 ## Fait
 
 | Notification (id) | Modèle | Objet |
 |---|---|---|
-| Nouvelle réservation, clientèle (21) | Le Patio · Réservation · Nouvelle réservation | Votre séance est réservée 🌿 |
+| Nouvelle réservation, clientèle (21) | Le Patio · Réservation · Nouvelle réservation (236964) | Votre séance est réservée 🌿 |
 
 ## Inventaire des e-mails clients et de leurs variables (textes bsport d'origine)
 
