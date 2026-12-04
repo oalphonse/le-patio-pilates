@@ -418,3 +418,6 @@
 .abo-bouton:hover{background:var(--tan-2)}
 .abo-bouton:focus-visible{outline:2px solid var(--tan-2);outline-offset:3px}
 @media (max-width:380px){.abo-nom{font-size:15px}.abo-choix button{padding:10px 12px}}
+/* Abonnements au mois : prix d'une séance sous le prix mensuel (commun/bsport-prix-seance.js), même style que les lignes annuelles */
+.fo .fo-abos .bsport-widget.bsport-widget[id] .bs-contract-card__price-container[data-prix-seance]::after{
+  content:attr(data-prix-seance);display:block;margin-top:4px;color:var(--sand);font-size:13.5px;font-weight:400}
