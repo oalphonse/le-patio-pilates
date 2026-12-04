@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Cartes cadeaux à imprimer · Le Patio</title>
+<!-- Version imprimable des cartes cadeaux (style A « classique », sans fond ni enveloppe), une carte par page A5 paysage.
+     Liste des cartes : cartes.json. PDF : Chrome headless --print-to-pdf (voir PASSATION.md). -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@1,500&display=block">
+<style>
+@page{size:210mm 148mm;margin:0}
+:root{--olive:#5E530E;--olive-d:#453D0A;--tan:#C2B88F;--khaki:#9E9466;--brown:#574325}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:Inter,sans-serif;background:#fff}
+.page{width:210mm;height:148mm;position:relative;page-break-after:always;break-after:page;overflow:hidden;background:#fff}
+.page:last-child{page-break-after:auto;break-after:auto}
+/* filet de coupe discret à 4 mm du bord, pour une découpe nette si on imprime sur A4 */
+.cadre{position:absolute;inset:7mm;border:.3mm solid var(--tan);border-radius:3mm}
+.contenu{position:absolute;inset:7mm 7mm 15mm;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 16mm}
+.logo{display:block;width:56mm;height:26mm;object-fit:contain}
+.filet{width:14mm;height:.3mm;background:var(--tan);margin:4mm 0 3.5mm}
+.caps{font-size:7.5pt;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--khaki)}
+.titre{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:500;font-variant-numeric:lining-nums;font-size:40pt;line-height:1;color:var(--olive-d);margin-top:3.5mm}
+.detail{font-weight:300;font-size:11.5pt;letter-spacing:.02em;color:var(--brown);margin-top:3mm}
+.lignes{display:grid;grid-template-columns:1fr 1fr;gap:9mm;width:100%;margin-top:11mm}
+.lignes.trois{grid-template-columns:1fr 1fr .7fr}
+.ligne{border-bottom:.3mm solid var(--tan);height:10mm;display:flex;align-items:flex-end;padding-bottom:1.6mm;font-size:6.8pt;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--khaki)}
+.pied{position:absolute;left:15mm;right:15mm;bottom:11mm;display:flex;justify-content:space-between;font-size:6.8pt;color:var(--khaki);letter-spacing:.04em}
+.pied b{font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+</style>
+</head>
+<body>
+<div id="pages"></div>
+<script>
+/* Logo teinté olive sur fond transparent (le PNG d'origine a un fond olive plein) ; bords de l'image ignorés */
+function masque(url){ return new Promise(res=>{ const im=new Image(); im.onload=()=>{ const c=document.createElement('canvas'); c.width=im.width; c.height=im.height;
+  const x=c.getContext('2d'); x.drawImage(im,0,0); const d=x.getImageData(0,0,c.width,c.height), p=d.data; const bg=[p[0],p[1],p[2]];
+  for(let i=0;i<p.length;i+=4){ const dist=Math.hypot(p[i]-bg[0],p[i+1]-bg[1],p[i+2]-bg[2]); const a=Math.max(0,Math.min(1,(dist-25)/140)); const px=(i/4)%c.width, py=Math.floor(i/4/c.width), bord=px<4||py<4||px>=c.width-4||py>=c.height-4; p[i]=0x5E; p[i+1]=0x53; p[i+2]=0x0E; p[i+3]=bord?0:Math.round(a*255); }
+  x.putImageData(d,0,0); res(c.toDataURL()); }; im.src=url; }); }
+Promise.all([fetch('cartes.json').then(r=>r.json()), masque('../../logo/logo-le-patio-menu.png')]).then(([cartes,m])=>{
+  document.getElementById('pages').innerHTML=cartes.map(c=>{
+    const libre=/montant-libre/.test(c.fichier);
+    return `<section class="page"><div class="cadre"></div><div class="contenu">
+      <img class="logo" src="${m}" alt="Le Patio"><div class="filet"></div><span class="caps">Carte cadeau</span>
+      <div class="titre">${c.titre}</div><div class="detail">${c.detail}</div>
+      <div class="lignes${libre?' trois':''}"><span class="ligne">Pour</span><span class="ligne">De la part de</span>${libre?'<span class="ligne">Montant</span>':''}</div>
+    </div><div class="pied"><span><b>Le Patio Pilates Club</b> · 43 avenue Félix Louat, Senlis · lepatio-pilates.fr</span><span>N° ____________ · Valable 1 an</span></div></section>`;
+  }).join('');
+  return document.fonts.ready;
+}).then(()=>document.body.setAttribute('data-pret','1'));
+</script>
+</body>
+</html>
