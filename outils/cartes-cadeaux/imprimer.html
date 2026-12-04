@@ -42,7 +42,7 @@ Promise.all([fetch('cartes.json').then(r=>r.json()), masque('../../logo/logo-le-
     const libre=/montant-libre/.test(c.fichier);
     return `<section class="page"><div class="cadre"></div><div class="contenu">
       <img class="logo" src="${m}" alt="Le Patio"><div class="filet"></div><span class="caps">Carte cadeau</span>
-      <div class="titre">${c.titre}</div><div class="detail">${c.detail}</div>
+      <div class="titre">${c.titre}</div><div class="detail">${c.detail.replace(/\s*\|\s*/g,"<br>")}</div>
       <div class="lignes${libre?' trois':''}"><span class="ligne">Pour</span><span class="ligne">De la part de</span>${libre?'<span class="ligne">Montant</span>':''}</div>
     </div><div class="pied"><span><b>Le Patio Pilates Club</b> · 43 avenue Félix Louat, Senlis · lepatio-pilates.fr</span><span>N° ____________ · Valable 1 an</span></div></section>`;
   }).join('');

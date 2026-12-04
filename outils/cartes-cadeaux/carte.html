@@ -88,7 +88,7 @@ body{font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased}
 /* A · classique : capitales, titre en italique de labeur (Cormorant), texte en Inter */
 .enveloppe .carton.va .caps{font-size:12px;color:var(--khaki)}
 .enveloppe .carton.va .titre{font-variant-numeric:lining-nums;font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:500;font-size:92px;line-height:1;color:var(--olive-d);margin-top:14px}
-.enveloppe .carton.va .detail{font-family:Inter,sans-serif;font-weight:300;font-size:19px;letter-spacing:.02em;color:var(--brown);margin-top:16px}
+.enveloppe .carton.va .detail{font-family:Inter,sans-serif;font-weight:300;font-size:19px;letter-spacing:.02em;line-height:1.4;color:var(--brown);margin-top:14px}
 /* B · plume : titre en écriture anglaise (Pinyon Script), texte en Cormorant italique */
 .enveloppe .carton.vb .caps{font-size:12px;color:var(--khaki)}
 .enveloppe .carton.vb .titre{font-family:"Pinyon Script",cursive;font-size:92px;line-height:1.05;color:var(--olive);margin-top:6px}
@@ -130,7 +130,7 @@ body{font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased}
 <div class="scene" id="scene"></div>
 <script>
 const q=new URLSearchParams(location.search);
-const style=q.get('style')||'lettre', titre=q.get('titre')||'Une séance', detail=q.get('detail')||'de Pilates Reformer, rien que pour toi';
+const style=q.get('style')||'lettre', titre=q.get('titre')||'Une séance', detail=(q.get('detail')||'de Pilates Reformer, rien que pour toi').replace(/\s*\|\s*/g,'<br>');
 const s=document.getElementById('scene');
 const brin='<svg class="BRIN" viewBox="0 0 360 260" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M20 230 C110 170 200 120 340 40"/><path d="M90 186 C70 150 72 120 96 96 C108 132 104 160 90 186Z"/><path d="M130 160 C150 126 180 110 214 110 C196 140 168 156 130 160Z"/><path d="M170 136 C150 100 156 70 182 50 C192 86 188 112 170 136Z"/><path d="M220 104 C244 74 274 62 306 66 C286 94 258 106 220 104Z"/><path d="M256 82 C246 52 256 28 280 14 C286 44 278 66 256 82Z"/><ellipse cx="150" cy="186" rx="14" ry="19" transform="rotate(-30 150 186)"/><ellipse cx="246" cy="130" rx="12" ry="16" transform="rotate(-40 246 130)"/></svg>';
 if(style==='lettre'){
