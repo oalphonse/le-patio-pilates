@@ -483,7 +483,8 @@
 - 8-T09 : 3. Offre de bienvenue et codes promotionnels
 - 8-T10 : Une séance achetée, une séance offerte : deux séances pour 35 €, valables 3 semaines à compter de l'achat. L'offre est réservée aux nouveaux membres et ne peut être utilisée qu'une seule fois par personne.
 - 8-T169 : Codes promotionnels. Certains supports du studio (flyers, cartes remises par des commerçants de Senlis) indiquent un code promotionnel. Ce code s'ajoute à l'offre de bienvenue : il donne 10 % de remise sur le premier forfait ou le premier abonnement acheté au studio. Il est réservé aux nouveaux membres, utilisable une seule fois par personne, et valable jusqu'au 31 mai 2027 inclus. Il se saisit en ligne au moment du paiement.
-- 8-T170 : Le code distribué sur le site du 43 avenue Félix Louat est réservé aux salariés des entreprises qui y sont installées. [à préciser : cumul ou non avec le parrainage]
+- 8-T170 : Le code distribué sur le site du 43 avenue Félix Louat est réservé aux salariés des entreprises qui y sont installées.
+- 8-T171 : Le code promotionnel est cumulable avec les avantages du parrainage (article 8).
 - 8-T11 : 4. Commande et paiement
 - 8-T12 : Toutes les formules s'achètent en ligne, sur le site ou l'application Le Patio, via la plateforme bsport. Le paiement se fait par carte bancaire au moment de l'achat. Les abonnements au mois sont réglés chaque mois [mode de prélèvement à confirmer] ; les abonnements à l'année sont réglés en une seule fois, à la souscription.
 - 8-T13 : 5. Séances à l'unité et forfaits
