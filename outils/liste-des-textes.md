@@ -473,15 +473,17 @@
 
 - 8-T01 : Informations légales
 - 8-T02 : Conditions générales de vente
-- 8-T03 : Dernière mise à jour : 14 novembre 2026
+- 8-T03 : Dernière mise à jour : 7 décembre 2026
 - 8-T04 : Les présentes conditions s'appliquent à tout achat de cours, de forfait ou d'abonnement auprès de Le Patio Pilates Club, 43 avenue Félix Louat, 60300 Senlis. En achetant une formule, vous les acceptez.
 - 8-T05 : 1. Les cours
 - 8-T06 : Le studio propose des cours collectifs de Pilates Reformer d'une heure, ouverts à tous les niveaux et limités à six personnes. Le planning est consultable sur la page Planning.
 - 8-T118 : Les cours sont ouverts à partir de 16 ans. Pour les élèves de 16 et 17 ans, une autorisation parentale remplie et signée par le représentant légal, accompagnée d'une copie de sa pièce d'identité, est obligatoire. Elle se dépose en ligne lors de l'inscription ou se remet au studio avant la première séance. Si elle manque lors de la première séance, le studio peut, à titre exceptionnel, accueillir l'élève pour cette séance ; l'autorisation est ensuite indispensable pour toute nouvelle séance.
 - 8-T07 : 2. Tarifs
 - 8-T08 : Les prix sont indiqués en euros, toutes taxes comprises, sur la page Tarifs. Le prix applicable est celui affiché au moment de l'achat. Aucun frais d'inscription n'est demandé.
-- 8-T09 : 3. Offre de bienvenue
+- 8-T09 : 3. Offre de bienvenue et codes promotionnels
 - 8-T10 : Une séance achetée, une séance offerte : deux séances pour 35 €, valables 3 semaines à compter de l'achat. L'offre est réservée aux nouveaux membres et ne peut être utilisée qu'une seule fois par personne.
+- 8-T169 : Codes promotionnels. Certains supports du studio (flyers, cartes remises par des commerçants de Senlis) indiquent un code promotionnel. Ce code s'ajoute à l'offre de bienvenue : il donne 10 % de remise sur le premier forfait ou le premier abonnement acheté au studio. Il est réservé aux nouveaux membres, utilisable une seule fois par personne, et valable jusqu'au 31 mai 2027 inclus. Il se saisit en ligne au moment du paiement.
+- 8-T170 : Le code distribué sur le site du 43 avenue Félix Louat est réservé aux salariés des entreprises qui y sont installées. [à préciser : cumul ou non avec le parrainage]
 - 8-T11 : 4. Commande et paiement
 - 8-T12 : Toutes les formules s'achètent en ligne, sur le site ou l'application Le Patio, via la plateforme bsport. Le paiement se fait par carte bancaire au moment de l'achat. Les abonnements au mois sont réglés chaque mois [mode de prélèvement à confirmer] ; les abonnements à l'année sont réglés en une seule fois, à la souscription.
 - 8-T13 : 5. Séances à l'unité et forfaits
