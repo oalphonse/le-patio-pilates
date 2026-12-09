@@ -1,6 +1,6 @@
 # Reprise de session — site et bsport du Patio
 
-État au **4 décembre 2026**. Ce fichier sert à reprendre le travail dans une nouvelle session sans tout réexpliquer. Le détail technique de chaque sujet est dans [PASSATION.md](PASSATION.md) (section indiquée entre parenthèses).
+État au **9 décembre 2026**. Ce fichier sert à reprendre le travail dans une nouvelle session sans tout réexpliquer. Le détail technique de chaque sujet est dans [PASSATION.md](PASSATION.md) (section indiquée entre parenthèses).
 
 ## Le projet en bref
 
@@ -39,6 +39,18 @@
 - **Abonnements à l'année** (1 mois offert, payés en une fois, 1 650 € / 3 080 €) : contrats bsport 62365 / 62366 en vente, choix Au mois / À l'année sur Tarifs, CGV, FAQ. Mensuel : plus de frais de résiliation (engagement 6 mois maintenu, puis mois par mois). Avantages : parking, badge nominatif ; « accès prioritaire » retiré (bsport ne sait pas le faire).
 - **E-mails bsport** : 43 e-mails automatiques aux couleurs du Patio (`outils/emails/transactionnels-bsport.md`), logo à la branche d'olivier partout.
 
+## Fait du 7 au 9 décembre 2026
+
+- **CGV article 3 « Offre de bienvenue et codes promotionnels »** (07/12) : −10 % sur le premier forfait ou abonnement jusqu'au 31 mai 2027, cumulable avec le parrainage ; c'est la cible des mentions « Voir conditions » des flyers et affiches.
+- **Future salle de Pilates Mat « Bientôt »** (09/12, § Future salle de Pilates Mat) :
+  - sur le site, à 4 endroits : section en bas de **Les cours** (`#pilates-mat`), **carte** sous Les cours sur l'accueil, **ligne + bouton clair** dans la présentation du studio (accueil), **question 31 de la FAQ** ;
+  - bouton **« Ça m'intéresse »** → formulaire bsport (prénom, nom, e-mail), tag **Salle Mat › Ça m'intéresse (147342)** ; clic compté en local (`/api/interet-mat`) ;
+  - bsport : segment **« Salle Mat : à prévenir » (108973)**, e-mails **« Salle Mat · 1 · Confirmation d'inscription » (238101)** et **« Salle Mat · 2 · Annonce de l'ouverture » (238102)**, **non activés** ;
+  - la salle accueillera peut-être aussi **stretching, Pilates barre, Pilates sculpt** (renforcement musculaire) : pas encore écrit sur le site, textes restés génériques (« Pilates Mat et nouveaux formats ») ; une version de textes qui les cite a été proposée, sans réponse ;
+  - « pour compléter le Reformer » retiré partout.
+- **« Reformer » précisé** sur ce qui se réserve et s'achète : Tarifs (intro, offre de bienvenue, formules, cartes cadeaux), Planning (titre, consigne), accueil (offre de bienvenue, encarts Planning et Tarifs). Les **noms des offres affichés par bsport** (« Séance d'essai », forfaits, abonnements) ne mentionnent pas encore le Reformer : à renommer dans bsport si le studio le veut (proposé, sans réponse).
+- Dossier `instagram/` (réels, consignes Gemini) présent sur le poste, **non suivi par git** (travail d'une autre session) : ne pas le committer sans demander.
+
 ## Points ouverts (à décider ou à faire)
 
 - **Achat test d'un abonnement annuel** (compte client) : facture 1 650 €, 60 séances, blocage à 5 réservations par mois (mois calendaire ou 30 jours ?).
@@ -46,6 +58,9 @@
 - **Réservation test** avec un compte client pour voir les nouveaux e-mails dans une vraie boîte mail.
 - **Segment « Prévenir à l'ouverture » vide** dans bsport : faire une inscription test sur le pop-up de l'accueil.
 - **Support bsport** : réservation anticipée / priorité de liste d'attente pour les abonnés (pour remettre l'avantage).
+- **Salle Mat** : activer dans le segment 108973 l'automatisation (e-mail 238101 à l'entrée) et, le jour venu, la campagne (e-mail 238102) — feu vert du studio ; vérifier l'aperçu des deux e-mails dans bsport (contenu vérifié, rendu non vu) ; faire une inscription test sur le site ; préciser les cours (stretching, barre, sculpt) et la date quand ils seront décidés.
+- **Samedi / dimanche** : pas de segment ni d'e-mail pour ces tags (proposé de faire comme pour la salle Mat).
+- **FAQ question 30** « Proposez-vous des cours particuliers ? » : réponse encore « [à compléter] ».
 - **E-mails d'ouverture** (pop-up) : activer dans bsport l'automatisation (e-mail 1 à l'entrée dans le segment) et programmer la campagne du 8 février — en attente du feu vert du studio (« Pas maintenant » le 02/12).
 - **Cartes cadeaux** : préciser dans les CGV le remboursement / l'échange d'une carte cadeau ; éventuellement renseigner un « Compte de revenus » sur les 7 fiches bsport (champ vide, recommandé pour les rapports).
 - **Séance du 1er décembre** restée dans bsport : laissée aux développeurs de l'application (ne pas y toucher).
