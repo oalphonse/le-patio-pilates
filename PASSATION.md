@@ -223,6 +223,17 @@ Il s'ouvre 2 s après l'arrivée et affiche un compte à rebours jusqu'au 8 fév
 
 Le mode dev est désactivé (`const MODE_DEV=false;` dans `index.html`) : le popup ne s'affiche qu'une fois par heure et par visiteur (localStorage). Le repasser à `true` pour le revoir à chaque chargement pendant les tests.
 
+## Future salle de Pilates Mat (« Bientôt », 09/12/2026)
+
+- **Sur le site** : section « Le Pilates Mat arrive au Patio » en bas de Les cours (`#pilates-mat`), carte « Le Pilates Mat, au sol » sous Les cours sur l'accueil, ligne « Bientôt une seconde salle… » + bouton clair dans la présentation du studio (accueil), question 31 de la FAQ. Styles `commun/salle-mat.css`, script `commun/salle-mat.js`.
+- **Bouton « Ça m'intéresse »** : compte le clic (`POST /api/interet-mat`, choix `interesse`, en local seulement, comme samedi / dimanche) puis ouvre le widget bsport « Acquisition de leads » (prénom, nom, e-mail) avec le tag **Salle Mat › Ça m'intéresse (147342)**. Si le tag est recréé, mettre à jour `TAG` dans `commun/salle-mat.js`.
+- **Segment bsport « Salle Mat : à prévenir »** (Marketing › Segments › Personnalisés, n° 108973) : clients actifs avec ce tag. Aucune automatisation ni campagne active.
+- **E-mails (Marketing › Modèles)**, même charte que ceux de l'ouverture :
+  - « Salle Mat · 1 · Confirmation d'inscription » (n° 238101), objet « C'est noté : on vous prévient dès l'ouverture de la nouvelle salle 🌿 » ; rappelle que les cours Reformer ouvrent le 8 février.
+  - « Salle Mat · 2 · Annonce de l'ouverture » (n° 238102), objet « La nouvelle salle du Patio est ouverte ✨ Réservez votre premier cours » ; bouton « Voir le planning », lien « Voir les tarifs ». Textes génériques (« Pilates Mat et nouveaux formats ») : à préciser quand les cours (stretching, Pilates barre, Pilates sculpt…) et leur date seront décidés.
+- **À activer par le studio** (envoi réel) : segment → **Automatisations** → e-mail 1 à l'entrée dans le segment ; **Campagnes** → e-mail 2 le jour de l'ouverture.
+- Textes « compléter le Reformer » retirés le 09/12 ; les cours du planning et les formules sont désormais précisés « Pilates Reformer » (Tarifs, Planning, accueil).
+
 ## Compteurs « samedi » et « dimanche » (`serveur.py`)
 
 - `POST /api/interet-samedi` et `POST /api/interet-dimanche` enregistrent un vote, `GET` renvoie le total. Un vote par adresse IP **et par jour de la semaine** : une même personne peut voter une fois pour le samedi et une fois pour le dimanche (pas une fois par date).
