@@ -445,6 +445,7 @@ html.lb-bloque{overflow:hidden}
 <link rel="stylesheet" href="commun/entete.css">
 <link rel="stylesheet" href="commun/telephone.css">
 <link rel="stylesheet" href="commun/pied.css">
+<link rel="stylesheet" href="commun/salle-mat.css">
 <link rel="stylesheet" href="commun/adresse.css">
 <!-- Langue des widgets et fenêtres bsport = langue de la page (avant tout chargement de bsport) -->
 <script src="commun/bsport-langue.js"></script>
@@ -668,6 +669,7 @@ html.lb-bloque{overflow:hidden}
       <h2 class="h2" data-num="T15">Un club à taille humaine, calme et lumineux.</h2>
       <p data-num="T16">Six Reformers seulement, pour que chaque élève soit vu, corrigé et accompagné tout au long du cours.</p>
       <p data-num="T17">Débutant ou habitué, le Reformer s'adapte à votre corps : on progresse à son rythme, en toute sérénité.</p>
+      <div class="mat-interet mat-interet--ligne" data-mat-interet><p class="mat-ligne"><span class="mat-bientot">Bientôt</span> une seconde salle, dédiée au Pilates Mat. <button type="button" class="mat-lien" data-mat-bouton aria-pressed="false">Ça m'intéresse →</button></p><div class="mat-leads" data-mat-leads hidden></div></div>
       <a class="prof-lien" href="histoire/" data-num="L26">Découvrir l'histoire du Patio →</a>
     </div>
     <div class="studio-imgs" data-tag="photo" data-st="svg">
@@ -699,6 +701,23 @@ html.lb-bloque{overflow:hidden}
       <h2 class="h2" data-num="T28">Le Pilates Reformer, en petit groupe.</h2>
       <p class="cours-infos" data-num="T30">Durée : 1 heure.<br>Tous niveaux.<br>Six personnes maximum, pour un suivi attentif et personnalisé.</p>
       <a href="cours/" class="btn btn-olive cours-btn" data-num="B16">En savoir plus</a>
+    </div>
+  </div>
+</section>
+<!-- Carte Pilates Mat sous Les cours (bouton « Ça m'intéresse » : commun/salle-mat.js) -->
+<section class="mat-carte-zone" aria-label="Bientôt : le Pilates Mat">
+  <div class="wrap">
+    <div data-mat-interet>
+    <div class="mat-carte">
+      <div class="mat-visuel"><svg viewBox="0 0 320 200" aria-hidden="true"><g fill="none" stroke-linecap="round"><rect x="28" y="34" width="70" height="140" rx="10" fill="#C2B88F"/><rect x="125" y="34" width="70" height="140" rx="10" fill="#9E9466"/><rect x="222" y="34" width="70" height="140" rx="10" fill="#C2B88F"/><g stroke="#FDFCF9" stroke-opacity=".55" stroke-width="2"><path d="M40 52h46M137 52h46M234 52h46"/></g><circle cx="63" cy="150" r="13" fill="#FDFCF9" fill-opacity=".8"/><circle cx="257" cy="80" r="16" stroke="#453D0A" stroke-width="4"/><rect x="146" y="118" width="28" height="40" rx="6" fill="#E6DEC7"/></g></svg><span class="mat-coming">Coming soon</span></div>
+      <div>
+        <span class="mat-bientot">Bientôt</span>
+        <h3>Le Pilates Mat, au sol.</h3>
+        <p>Une seconde salle se prépare au Patio : du Pilates sur tapis, en petit groupe, pour compléter le Reformer.</p>
+      </div>
+      <button type="button" class="btn btn-olive mat-btn" data-mat-bouton aria-pressed="false">Ça m'intéresse</button>
+    </div>
+    <div class="mat-leads" data-mat-leads hidden></div>
     </div>
   </div>
 </section>
@@ -1031,6 +1050,7 @@ html.lb-bloque{overflow:hidden}
   });
 })();
 </script>
+<script src="commun/salle-mat.js" defer></script>
 <script src="commun/entete.js"></script>
 <!-- Outil interne : numéros des éléments, à retirer à la mise en ligne -->
 </body>

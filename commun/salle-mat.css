@@ -1,0 +1,61 @@
+/* Annonce de la future salle de Pilates Mat (« Bientôt »). Page Les cours (section), accueil (carte + ligne studio), FAQ (question 31). */
+
+/* Pastille « Bientôt » */
+.mat-bientot{display:inline-flex;align-items:center;gap:7px;background:var(--sand-2,#E6DEC7);color:var(--olive-d,#453D0A);font:600 11.5px/1 var(--font);letter-spacing:.08em;text-transform:uppercase;padding:7px 12px;border-radius:999px}
+.mat-bientot::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--olive,#5E530E);animation:mat-pouls 2.2s ease-in-out infinite}
+@keyframes mat-pouls{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.mat-bientot::before{animation:none}}
+
+/* Illustration de la salle (en attendant une photo) : tapis au sol dessinés */
+.mat-visuel{position:relative;border-radius:var(--r,18px);overflow:hidden;background:var(--sand,#EBE6DC);aspect-ratio:4/3;display:grid;place-items:center}
+.mat-visuel svg{width:78%;height:auto}
+.mat-visuel .mat-coming{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-6deg);background:var(--olive,#5E530E);color:var(--paper,#FDFCF9);font:500 15px/1 var(--font);letter-spacing:.18em;text-transform:uppercase;padding:12px 22px;border-radius:999px;white-space:nowrap;box-shadow:0 8px 24px rgba(69,61,10,.18)}
+
+/* A · Page Les cours : section « Bientôt au Patio » */
+.mat-sec{padding-block:72px}
+.mat-sec .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+.mat-sec h2{font-weight:400;font-size:clamp(28px,3.4vw,40px);line-height:1.15;margin:14px 0 14px;text-wrap:balance}
+.mat-sec p{color:var(--brown,#574325);line-height:1.7;margin:0 0 12px;max-width:52ch}
+.mat-sec ul{list-style:none;padding:0;margin:18px 0 22px;display:grid;gap:8px;color:var(--ink,#222)}
+.mat-sec li{display:flex;gap:10px;align-items:baseline}
+.mat-sec li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--tan,#C2B88F);flex:none;transform:translateY(-2px)}
+.mat-reseaux{display:flex;flex-wrap:wrap;gap:10px}
+.mat-sec .mat-reseaux .btn-line{border:1.5px solid var(--olive,#5E530E);color:var(--olive,#5E530E);background:none}
+@media (max-width:860px){.mat-sec .wrap{grid-template-columns:1fr;gap:28px}.mat-sec{padding-block:48px}}
+
+/* B · Accueil : carte « Pilates Mat » sous la section Les cours */
+.mat-carte-zone .wrap{padding-block:0 60px}
+.mat-carte{display:grid;grid-template-columns:220px 1fr auto;gap:32px;align-items:center;background:var(--paper,#FDFCF9);border:1px solid var(--sand-2,#E6DEC7);border-radius:var(--r,18px);padding:22px 28px 22px 22px}
+.mat-carte .mat-visuel{aspect-ratio:4/3}
+.mat-carte .mat-visuel .mat-coming{font-size:11.5px;padding:8px 14px;letter-spacing:.14em}
+.mat-carte h3{font-weight:400;font-size:24px;margin:10px 0 6px}
+.mat-carte p{margin:0;color:var(--brown,#574325);line-height:1.6;max-width:46ch}
+@media (max-width:860px){.mat-carte{grid-template-columns:1fr;padding:18px;gap:16px}.mat-carte .btn{justify-self:start}}
+
+/* C · Discret : ligne dans la présentation du studio */
+.mat-ligne{display:flex;flex-wrap:wrap;align-items:center;gap:10px;color:inherit}
+
+/* Bouton « Ça m'intéresse » + formulaire bsport (commun/salle-mat.js) */
+.mat-interet{display:grid;gap:14px;justify-items:start;width:100%}
+.mat-btn{border:0;cursor:pointer}
+.mat-btn[aria-pressed="true"]{background:var(--olive-d,#453D0A);cursor:default;transform:none}
+.mat-btn[aria-pressed="true"]::before{content:"✓ ";white-space:pre}
+.mat-leads{width:100%;max-width:560px;background:var(--paper,#FDFCF9);border:1px solid var(--sand-2,#E6DEC7);border-radius:var(--r,18px);padding:8px 14px;color:var(--ink,#222)}
+.mat-leads[hidden]{display:none!important}
+[data-mat-interet] > .mat-leads{margin-top:14px}
+.mat-lien{background:none;border:0;padding:0;font:inherit;font-weight:500;color:inherit;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.mat-lien[aria-pressed="true"]{text-decoration:none;cursor:default}
+.mat-lien[aria-pressed="true"]::after{content:" ✓"}
+.mat-interet--ligne{gap:0}
+
+/* Formulaire bsport (nom, prénom, e-mail) habillé comme celui du planning (samedi / dimanche) */
+.mat-leads{padding:18px 20px;font:400 15px/1.5 var(--font)}
+.mat-leads form{display:grid;gap:10px}
+.mat-leads label{display:grid;gap:6px;font-size:14px;font-weight:500;color:var(--ink,#222)}
+.mat-leads input{width:100%;box-sizing:border-box;min-height:48px;padding:0 18px;border-radius:999px;border:1px solid var(--tan,#C2B88F);background:var(--cream,#F9F7F1);color:var(--ink,#222);font:400 16px var(--font)}
+.mat-leads input::placeholder{color:var(--muted,#8B7B60);opacity:.8}
+.mat-leads input:focus-visible,.mat-leads button:focus-visible{outline:2px solid var(--olive,#5E530E);outline-offset:3px}
+.mat-leads button[type="submit"]{justify-self:start;margin-top:6px;border:0;border-radius:999px;background:var(--olive,#5E530E);color:var(--paper,#FDFCF9);font:500 15px/1 var(--font);min-height:48px;padding:0 26px;cursor:pointer;transition:transform .2s ease-out}
+.mat-leads button[type="submit"]:hover{transform:scale(1.04)}
+.mat-leads a{font-size:11px;color:var(--muted,#8B7B60)}
+@media (prefers-reduced-motion:reduce){.mat-leads button[type="submit"]:hover{transform:none}}

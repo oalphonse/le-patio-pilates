@@ -2,7 +2,7 @@
 """Serveur local du site Le Patio.
 
 - Sert les pages du site (comme un hébergement classique).
-- /api/interet-samedi et /api/interet-dimanche : comptent les personnes intéressées
+- /api/interet-samedi, /api/interet-dimanche et /api/interet-mat (salle Mat, choix « interesse ») : comptent les personnes intéressées
   par des cours ce jour-là, et à quel moment (un fichier par jour dans donnees/).
     POST {"moment": "matin" | "apres-midi" | "les-deux"}
          -> enregistre le clic (1 personne par adresse IP et par jour : si elle reclique,
@@ -31,9 +31,10 @@ from functools import partial
 
 RACINE = os.path.dirname(os.path.abspath(__file__))
 DONNEES = os.path.join(RACINE, "donnees")
-JOURS_INTERET = ("samedi", "dimanche")
+JOURS_INTERET = ("samedi", "dimanche", "mat")   # « mat » : future salle de Pilates Mat (bouton « Ça m'intéresse »)
 MOMENTS = ("matin", "apres-midi", "les-deux")
-LIBELLES = {"matin": "Le matin", "apres-midi": "L'après-midi", "les-deux": "L'un ou l'autre",
+MOMENTS_PAR = {"mat": ("interesse",)}   # choix possibles par compteur (par défaut : MOMENTS)
+LIBELLES = {"interesse": "Ça m'intéresse", "matin": "Le matin", "apres-midi": "L'après-midi", "les-deux": "L'un ou l'autre",
             "inconnu": "Sans précision (clics d'avant le 02/12/2026)"}
 FICHIER_SEL = os.path.join(DONNEES, "sel.txt")
 PORT = int(os.environ.get("PORT", "8765"))
@@ -77,7 +78,7 @@ def moment_du_vote(vote):
 
 def compter(jour):
     votes = lire_votes(jour)["votes"]
-    moments = {m: 0 for m in MOMENTS}
+    moments = {m: 0 for m in MOMENTS_PAR.get(jour, MOMENTS)}
     for v in votes.values():
         m = moment_du_vote(v)
         moments[m] = moments.get(m, 0) + 1
@@ -89,12 +90,13 @@ def page_totaux():
     for jour in JOURS_INTERET:
         c = compter(jour)
         detail = "".join(f"<tr><td>{LIBELLES.get(m, m)}</td><td>{n}</td></tr>" for m, n in c["moments"].items())
-        lignes.append(f"<h2>{jour.capitalize()} : {c['total']} personne(s)</h2><table>{detail}</table>")
+        titre = "Salle Mat" if jour == "mat" else jour.capitalize()
+        lignes.append(f"<h2>{titre} : {c['total']} personne(s)</h2><table>{detail}</table>")
     return ("<!doctype html><meta charset='utf-8'><meta name='robots' content='noindex'>"
             "<title>Intérêt week-end · Le Patio</title>"
             "<style>body{font:16px system-ui,sans-serif;max-width:560px;margin:40px auto;padding:0 20px;color:#222}"
             "h1{font-weight:500}td{padding:6px 16px 6px 0}small{color:#777}</style>"
-            "<h1>Cours du week-end : personnes intéressées</h1>" + "".join(lignes) +
+            "<h1>Week-end et salle Mat : personnes intéressées</h1>" + "".join(lignes) +
             "<p><small>Clics sur « Le matin », « L'après-midi », « L'un ou l'autre » de la page Planning, "
             "une personne par jour (adresse IP). Les noms et e-mails de ceux qui ont rempli le formulaire "
             "sont dans bsport (Clientèle › Tags).</small></p>")
@@ -162,7 +164,7 @@ class Gestionnaire(SimpleHTTPRequestHandler):
         except (ValueError, json.JSONDecodeError):
             corps = {}
         moment = corps.get("moment") if isinstance(corps, dict) else None
-        if moment not in MOMENTS:
+        if moment not in MOMENTS_PAR.get(jour, MOMENTS):
             return self.repondre_json(400, {"ok": False, "erreur": "moment inconnu"})
         empreinte = hashlib.sha256((SEL + self.ip_client()).encode("utf-8")).hexdigest()
         with VERROU:
