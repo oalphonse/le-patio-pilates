@@ -22,7 +22,7 @@
       var credits = nombre(sous && sous.textContent); if(!(credits > 0)) credits = nombre(titre && titre.textContent);
       var p = nombre(prix.textContent);
       if(!(credits > 1) || !(p > 0)){ if(val.hasAttribute('data-prix-seance')) val.removeAttribute('data-prix-seance'); return; }
-      var t = euros(p / credits) + (EN ? ' per class' : ' la séance');
+      var t = euros(p / credits) + (EN ? ' per class' : ' la séance Reformer');
       if(val.getAttribute('data-prix-seance') !== t) val.setAttribute('data-prix-seance', t);
     });
   }
@@ -44,7 +44,7 @@
       var m = /(\d+)\s*(?:s[ée]ances?|classes?)/i.exec(titre ? titre.textContent : '');
       var seances = m ? +m[1] : NaN, p = nombre(prix.textContent);
       if(!(seances > 0) || !(p > 0)){ if(bloc.hasAttribute('data-prix-seance')) bloc.removeAttribute('data-prix-seance'); return; }
-      var t = euros(p / seances) + (EN ? ' per class' : ' la séance');
+      var t = euros(p / seances) + (EN ? ' per class' : ' la séance Reformer');
       if(bloc.getAttribute('data-prix-seance') !== t) bloc.setAttribute('data-prix-seance', t);
     });
   }
