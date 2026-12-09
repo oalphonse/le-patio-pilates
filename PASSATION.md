@@ -4,7 +4,7 @@ Studio de Pilates Reformer à Senlis (43 avenue Félix Louat, 60300). Ouverture 
 
 Site statique (HTML/CSS/JS, sans framework ni build). Chaque sous-page est un dossier avec un `index.html` pour avoir des URL propres.
 
-> **Pour reprendre le travail dans une nouvelle session, lire d'abord [REPRISE.md](REPRISE.md)** (état au 04/12/2026, règles de travail, points ouverts).
+> **Pour reprendre le travail dans une nouvelle session, lire d'abord [REPRISE.md](REPRISE.md)** (état au 09/12/2026, règles de travail, points ouverts).
 
 ## Où on en est (14/11 au soir)
 
