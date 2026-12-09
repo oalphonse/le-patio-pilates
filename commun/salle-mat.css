@@ -59,3 +59,7 @@
 .mat-leads button[type="submit"]:hover{transform:scale(1.04)}
 .mat-leads a{font-size:11px;color:var(--muted,#8B7B60)}
 @media (prefers-reduced-motion:reduce){.mat-leads button[type="submit"]:hover{transform:none}}
+
+/* Bouton clair (fond olive de la présentation du studio, accueil) */
+.mat-interet--ligne{gap:14px}
+.mat-btn--clair[aria-pressed="true"]{background:var(--paper,#FDFCF9);color:var(--olive-d,#453D0A)}
