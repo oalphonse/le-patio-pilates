@@ -204,7 +204,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--olive);outline-offs
       <span class="reseaux-entete"><a href="https://www.instagram.com/lepatio.pilatesclub" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram" data-num="L90"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="plein" cx="17.3" cy="6.7" r="1.1"/></svg></a><a href="https://www.facebook.com/profile.php?id=61596106065468" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook" data-num="L91"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M15.5 8H14a2 2 0 0 0-2 2v11M9.5 13h5.5"/></svg></a></span>
       <button type="button" class="langue" lang="en" aria-label="English version, coming soon" data-num="L00">EN</button>
       <span class="fab-place" data-num="B00"><a class="compte" href="https://backoffice.bsport.io/login?membership=7023&amp;next=%2Fc%2F7023%2Fbooking%2F" aria-label="Mon compte" title="Mon compte"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg></a></span>
-      <a href="#creneaux" class="btn btn-light" data-num="B01">Réserver</a>
+      <a href="#creneaux" class="btn btn-light" data-num="B01">Pré-réserver</a>
     </div>
   </div>
 </header>
@@ -230,7 +230,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--olive);outline-offs
   <section class="week" aria-label="Planning de la semaine" data-num="S02" hidden>
     <div class="wrap">
       <div class="legend">
-        <span data-num="T12">Cliquez sur un créneau pour réserver votre séance de Pilates Reformer.</span>
+        <span data-num="T12">Cliquez sur un créneau pour pré-réserver votre séance de Pilates Reformer.</span>
         <span class="today" id="today-legend" hidden data-num="T13"><i></i>Aujourd'hui</span>
       </div>
       <div class="grid-wrap"><div class="pgrid" id="pgrid" data-num="C05"></div></div>
@@ -243,9 +243,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--olive);outline-offs
   </section>
 
   <!-- Widget calendrier bsport (réservation en direct) -->
-  <section class="bsport" id="creneaux" aria-label="Réserver en ligne" data-num="S07" data-habillage="olive-fonce">
+  <section class="bsport" id="creneaux" aria-label="Pré-réserver en ligne" data-num="S07" data-habillage="olive-fonce">
     <div class="wrap">
-      <div class="eyebrow" data-num="T44">Réserver en ligne</div>
+      <div class="eyebrow" data-num="T44">Pré-réserver en ligne</div>
       <!-- Squelette affiché pendant le chargement de bsport (commun/bsport-squelette.js) -->
       <div class="squelette squelette--calendrier" data-squelette-pour="bsport-widget-574558" data-squelette-pret=".bs-offer-list-item, .bs-calendar--no-offer, .bs-week__listMode__content__day__date" aria-busy="true" hidden>
         <span class="sr" role="status">Chargement du planning…</span>
@@ -436,7 +436,7 @@ document.addEventListener('click',async e=>{
     if(gi>0){h+=`<div class="gap" style="grid-row:${row}"></div>`;row++;}
     times.forEach((t,ti)=>{
       if(ti===0) h+=`<div class="moment" style="grid-row:${row}/span ${times.length};grid-column:1" data-num="${n('T')}">${name}</div>`;
-      for(let d=0;d<5;d++) h+=`<a href="${BOOK}" class="slot${d===todayIdx?' is-today':''}" style="grid-row:${row};grid-column:${d+2}" aria-label="${DAYS[d]} ${t}, Reformer 1 h, réserver" data-num="${n('C')}"><b>${t}</b><small>Reformer · 1 h</small></a>`;
+      for(let d=0;d<5;d++) h+=`<a href="${BOOK}" class="slot${d===todayIdx?' is-today':''}" style="grid-row:${row};grid-column:${d+2}" aria-label="${DAYS[d]} ${t}, Reformer 1 h, pré-réserver" data-num="${n('C')}"><b>${t}</b><small>Reformer · 1 h</small></a>`;
       row++;
     });
   });
@@ -454,7 +454,7 @@ document.addEventListener('click',async e=>{
     const n=numeroteur({T:26,C:42,B:4});
     tabs.innerHTML=DAYS.map((d,i)=>`<button role="tab" type="button" id="tab-${i}" aria-selected="${i===current}" data-num="${n('B')}">${d}</button>`).join('');
     if(current===5){const s=numeroteur({T:29,C:49,B:10});panel.innerHTML=`<div class="soon-day" data-num="${s('C')}"><b>Bientôt</b><br>Les créneaux du samedi seront annoncés prochainement.<br>${boutonInteret(s('B'),s('T'))}</div>`;majInteret();return;}
-    panel.innerHTML=GROUPS.map(([name,times])=>`<div class="group"><h3 data-num="${n('T')}">${name}</h3>${times.map(t=>`<a class="row" href="${BOOK}" data-num="${n('C')}"><span><b>${t}</b><small>Reformer · 1 h · tous niveaux</small></span><span>Réserver →</span></a>`).join('')}</div>`).join('');
+    panel.innerHTML=GROUPS.map(([name,times])=>`<div class="group"><h3 data-num="${n('T')}">${name}</h3>${times.map(t=>`<a class="row" href="${BOOK}" data-num="${n('C')}"><span><b>${t}</b><small>Reformer · 1 h · tous niveaux</small></span><span>Pré-réserver →</span></a>`).join('')}</div>`).join('');
   }
   tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;current=+b.id.split('-')[1];render();});
   render();
