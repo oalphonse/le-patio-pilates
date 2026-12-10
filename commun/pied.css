@@ -2,13 +2,14 @@
    Repris de l'accueil. Sélecteurs « footer .wrap.foot » : ils passent devant
    l'ancien style court des sous-pages (« footer .wrap{display:flex} »). */
 footer{background:var(--olive);color:var(--paper);font-size:inherit}
-footer .wrap.foot{display:grid;grid-template-columns:1.2fr repeat(5,auto);gap:40px;padding-block:56px 28px;justify-content:normal}
+footer .wrap.foot{display:grid;grid-template-columns:minmax(200px,1fr) repeat(5,max-content);gap:28px;padding-block:56px 28px;justify-content:normal}
 .foot h4{font-weight:400;font-size:16px;margin:0 0 12px}
 .foot p,.foot a{font-size:13.5px;color:var(--sand);text-decoration:none;display:block;line-height:1.5}
 .foot-logo{width:170px;height:auto;margin:-28px 0 14px;max-width:none}
 .foot .brand b{font-weight:400;font-size:30px;display:block;margin-bottom:12px;color:var(--paper)}
 footer .wrap.copy{display:block;font-size:12.5px;color:var(--tan-2);padding-block:0 32px}
-@media (max-width:1180px){footer .wrap.foot{grid-template-columns:repeat(3,1fr)}}
+/* 6 colonnes seulement s'il y a la place (colonne logo + adresse jamais écrasée sous 200 px) */
+@media (max-width:1300px){footer .wrap.foot{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:980px){
   footer .foot a{display:flex;align-items:center;min-height:44px;line-height:1.3;padding-block:0;margin-block:0}
 }
@@ -34,6 +35,8 @@ footer .copy .signature{opacity:.8}
   .foot h4{font-size:15px;margin:0 0 6px}
   footer .foot a{min-height:34px}
   .foot > div:has(> h4[data-num="T113"]){display:none}
+  /* Contact et Nous suivre sur toute la largeur : le numéro et l'e-mail ne se coupent plus */
+  .foot > div:has(> h4[data-num="T110"]),.foot > div:has(> h4[data-num="T112"]){grid-column:1/-1}
   .foot > div:has(> h4[data-num="T115"]),.foot > div:has(> h4[data-num="T116"]){grid-column:1/-1;display:flex;flex-wrap:wrap;column-gap:18px}
   .foot > div:has(> h4[data-num="T115"]) h4,.foot > div:has(> h4[data-num="T116"]) h4{flex-basis:100%}
   footer .wrap.copy{padding-block:0 22px}
