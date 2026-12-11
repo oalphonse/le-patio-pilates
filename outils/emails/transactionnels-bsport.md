@@ -11,6 +11,12 @@ en ligne sur https://www.lepatio-pilates.fr/logo/logo-le-patio-pilates-club-emai
 Mis aussi dans « Ouverture · 1 » (236393), « Ouverture · 2 » (236394) et « Mineurs · Autorisation parentale » (236471).
 Règle du site : ne jamais citer bsport (les textes d'origine renvoient à « l'app bsport »).
 
+Réseaux sociaux (11/12/2026) : seuls 4 modèles en affichent, et TikTok (https://www.tiktok.com/@lepatio.pilates) y a été ajouté
+à côté d'Instagram et Facebook, comme dans les maquettes de ce dossier :
+- « Ouverture · 1 » (236393) et « Salle Mat · 1 » (238101) : bouton TikTok olive sous le bouton Facebook (copie du bouton Facebook) ;
+- « Ouverture · 2 » (236394) et « Salle Mat · 2 » (238102) : lien « · TikTok » après Facebook dans le pied de page.
+Les modèles « Le Patio · … » des e-mails automatiques et « Mineurs » n'affichent aucun réseau (vérifié sur une vingtaine d'entre eux, tous bâtis sur la même base).
+
 Méthode (04/12/2026) : l'éditeur des modèles est Unlayer ; on charge la mise en page par script
 (`editor.loadDesign`) à partir du modèle « Ouverture · 1 » (n° 236393), puis objet + nom + « Enregistrer les
 modifications » (bsport ne voit le changement que si l'objet bouge : taper un espace à la fin de l'objet, il est retiré à l'enregistrement), puis on choisit le modèle dans la notification (le choix s'enregistre aussitôt).
