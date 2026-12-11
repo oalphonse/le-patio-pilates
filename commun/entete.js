@@ -132,3 +132,22 @@
     clearTimeout(minuteur); minuteur = setTimeout(function(){ bulle.classList.remove('on'); }, 2600);
   });
 })();
+
+/* Mention « Photo non contractuelle » en petit, en blanc, en bas à droite de chaque photo du studio
+   (toutes les images du dossier photos-le-patio, sauf le visuel de la carte cadeau). Style : commun/entete.css */
+(function(){
+  function poser(){
+    document.querySelectorAll('img[src*="photos-le-patio/"]').forEach(function(img){
+      if (/carte-cadeau/.test(img.getAttribute('src'))) return;
+      var parent = img.parentElement;
+      if (!parent || parent.querySelector(':scope > .photo-nc')) return;
+      if (getComputedStyle(parent).position === 'static') parent.style.position = 'relative';
+      var m = document.createElement('span');
+      m.className = 'photo-nc' + (parent.classList.contains('oval') ? ' photo-nc-oval' : '');
+      m.setAttribute('aria-hidden', 'true');
+      m.textContent = 'Photo non contractuelle';
+      parent.appendChild(m);
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', poser); else poser();
+})();

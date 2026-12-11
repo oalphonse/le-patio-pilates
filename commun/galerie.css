@@ -50,3 +50,6 @@ html.lb-bloque{overflow:hidden}
   .lb-prec{left:calc(50% - 60px)}
   .lb-suiv{right:calc(50% - 60px)}
 }
+
+/* rappel « Photo non contractuelle » sous la légende de la photo agrandie */
+.lb-fig figcaption::after{content:"Photo non contractuelle";font-size:11px;opacity:.7}
