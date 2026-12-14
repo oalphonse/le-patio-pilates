@@ -133,7 +133,7 @@
   });
 })();
 
-/* Mention « Photo non contractuelle » en petit, en blanc, en bas à droite de chaque photo du studio
+/* Mention « Aperçu du futur studio · visuel IA » en petit, en blanc, en bas à droite de chaque photo du studio
    (toutes les images du dossier photos-le-patio, sauf le visuel de la carte cadeau). Style : commun/entete.css */
 (function(){
   function poser(){
@@ -145,7 +145,7 @@
       var m = document.createElement('span');
       m.className = 'photo-nc' + (parent.classList.contains('oval') ? ' photo-nc-oval' : '');
       m.setAttribute('aria-hidden', 'true');
-      m.textContent = 'Photo non contractuelle';
+      m.textContent = 'Aperçu du futur studio · visuel IA';
       parent.appendChild(m);
     });
   }
