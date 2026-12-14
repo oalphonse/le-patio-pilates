@@ -219,7 +219,7 @@ Il s'ouvre 2 s après l'arrivée et affiche un compte à rebours jusqu'au 8 fév
 - **Inscription branchée sur bsport (02/12/2026)** : le lien charge à la demande le widget bsport « Acquisition de leads » (prénom, nom + e-mail depuis le 03/12/2026, conteneur `#bsport-widget-popup-leads` : l'id doit contenir « bsport-widget » pour que bsport applique ses styles). bsport crée la fiche client avec le tag **Ouverture du studio › Me prévenir (146582)** ; si le tag est recréé, mettre à jour `tag_id` dans `index.html`.
 - **Segment bsport « Prévenir à l'ouverture »** (Marketing › Segments › Personnalisés, n° 108162) : clients actifs avec ce tag.
 - **E-mails (Marketing › Modèles)** : « Ouverture · 1 · Confirmation d'inscription » et « Ouverture · 2 · Annonce de l'ouverture (8 février) », aux couleurs du site (olive, crème, sable). Les maquettes d'origine sont dans `outils/emails/` (la version de référence est celle de bsport, modifiable dans son éditeur).
-- **À activer par le studio** (pas fait, envoi réel aux clients) : dans le segment, onglet **Automatisations** → e-mail 1 à l'entrée dans le segment (bsport vérifie toutes les 24 h) ; onglet **Campagnes** → e-mail 2 programmé pour le 8 février au matin. bsport n'envoie les campagnes qu'aux clients ayant accepté les communications marketing : vérifier avec une vraie inscription test.
+- **E-mail 1 activé le 11/12/2026** : segment → **Automatisations** → « Ouverture · 1 » à l'entrée dans le segment, 1 fois par personne (bsport vérifie une fois par jour). **Reste à faire** : onglet **Campagnes** → e-mail 2 programmé pour le 8 février au matin. bsport n'envoie les campagnes qu'aux clients ayant accepté les communications marketing : vérifier avec une vraie inscription test.
 
 Le mode dev est désactivé (`const MODE_DEV=false;` dans `index.html`) : le popup ne s'affiche qu'une fois par heure et par visiteur (localStorage). Le repasser à `true` pour le revoir à chaque chargement pendant les tests.
 
@@ -227,11 +227,11 @@ Le mode dev est désactivé (`const MODE_DEV=false;` dans `index.html`) : le pop
 
 - **Sur le site** : section « Le Pilates Mat arrive au Patio » en bas de Les cours (`#pilates-mat`), carte « Le Pilates Mat, au sol » sous Les cours sur l'accueil, ligne « Bientôt une seconde salle… » + bouton clair dans la présentation du studio (accueil), question 31 de la FAQ. Styles `commun/salle-mat.css`, script `commun/salle-mat.js`.
 - **Bouton « Ça m'intéresse »** : compte le clic (`POST /api/interet-mat`, choix `interesse`, en local seulement, comme samedi / dimanche) puis ouvre le widget bsport « Acquisition de leads » (prénom, nom, e-mail) avec le tag **Salle Mat › Ça m'intéresse (147342)**. Si le tag est recréé, mettre à jour `TAG` dans `commun/salle-mat.js`.
-- **Segment bsport « Salle Mat : à prévenir »** (Marketing › Segments › Personnalisés, n° 108973) : clients actifs avec ce tag. Aucune automatisation ni campagne active.
+- **Segment bsport « Salle Mat : à prévenir »** (Marketing › Segments › Personnalisés, n° 108973) : clients actifs avec ce tag. Automatisation de l'e-mail 1 active (11/12/2026), aucune campagne.
 - **E-mails (Marketing › Modèles)**, même charte que ceux de l'ouverture :
   - « Salle Mat · 1 · Confirmation d'inscription » (n° 238101), objet « C'est noté : on vous prévient dès l'ouverture de la nouvelle salle 🌿 » ; rappelle que les cours Reformer ouvrent le 8 février.
   - « Salle Mat · 2 · Annonce de l'ouverture » (n° 238102), objet « La nouvelle salle du Patio est ouverte ✨ Réservez votre premier cours » ; bouton « Voir le planning », lien « Voir les tarifs ». Textes génériques (« Pilates Mat et nouveaux formats ») : à préciser quand les cours (stretching, Pilates barre, Pilates sculpt…) et leur date seront décidés.
-- **À activer par le studio** (envoi réel) : segment → **Automatisations** → e-mail 1 à l'entrée dans le segment ; **Campagnes** → e-mail 2 le jour de l'ouverture.
+- **E-mail 1 activé le 11/12/2026** : segment → **Automatisations** → « Salle Mat · 1 » à l'entrée dans le segment, 1 fois par personne. **Reste à faire** : **Campagnes** → e-mail 2 le jour de l'ouverture de la salle.
 - Textes « compléter le Reformer » retirés le 09/12 ; les cours du planning et les formules sont désormais précisés « Pilates Reformer » (Tarifs, Planning, accueil).
 
 ## Compteurs « samedi » et « dimanche » (`serveur.py`)
