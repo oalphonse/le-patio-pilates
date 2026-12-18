@@ -133,7 +133,7 @@
   });
 })();
 
-/* Mention « Aperçu du futur studio · visuel IA » en petit, en blanc, en bas à droite de chaque photo du studio
+/* Mention « Visuel de projection – généré par IA » en petit, en blanc, en bas à droite de chaque photo du studio
    (toutes les images du dossier photos-le-patio, sauf le visuel de la carte cadeau). Style : commun/entete.css */
 (function(){
   function poser(){
@@ -145,7 +145,7 @@
       var m = document.createElement('span');
       m.className = 'photo-nc' + (parent.classList.contains('oval') ? ' photo-nc-oval' : '');
       m.setAttribute('aria-hidden', 'true');
-      m.textContent = 'Aperçu du futur studio · visuel IA';
+      m.textContent = 'Visuel de projection\u00a0– généré\u00a0par\u00a0IA'; // espaces insécables : coupe seulement après le tiret
       parent.appendChild(m);
     });
   }

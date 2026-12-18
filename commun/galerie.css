@@ -51,5 +51,5 @@ html.lb-bloque{overflow:hidden}
   .lb-suiv{right:calc(50% - 60px)}
 }
 
-/* rappel « Aperçu du futur studio, visuel IA » sous la légende de la photo agrandie */
-.lb-fig figcaption::after{content:"Aperçu du futur studio, visuel créé avec l’aide de l’IA. Photos réelles à venir.";font-size:11px;opacity:.7}
+/* rappel « Visuel de projection – généré par IA » sous la légende de la photo agrandie */
+.lb-fig figcaption::after{content:"Visuel de projection – généré par IA. Photos réelles à venir.";font-size:11px;opacity:.7}
