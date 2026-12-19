@@ -27,6 +27,17 @@ modifications » (bsport ne voit le changement que si l'objet bouge : taper un e
 |---|---|---|
 | Nouvelle réservation, clientèle (21) | Le Patio · Réservation · Nouvelle réservation (236964) | Votre séance est réservée 🌿 |
 
+**Infos pratiques dans le mail de réservation (19/12/2026, demande d'Olivia)** : le modèle 236964 se termine par le bloc
+« Infos pratiques » de l'accueil (3 lignes ajoutées entre la signature et le pied : titre + adresse + itinéraire + horaires ;
+photos Accès et Parking ; mention IA). Différences avec le site : la carte est une image fixe (une carte interactive est
+impossible dans un e-mail), capture de la carte Google du site, `outils/emails/carte-studio-senlis.jpg`, cliquable vers l'itinéraire, pas de « arriver 5 min avant » (déjà dans « Bon à savoir »), et « Accès au studio sécurisé, par code. » au lieu de
+« les codes vous sont envoyés à la réservation » : Olivia n'a pas encore les codes (19/12/2026) ; à ajouter dans ce modèle quand elle les aura. Si la section change sur le site
+(samedi, parking, photos…), reporter le changement dans ce modèle. Pour revenir en arrière : supprimer ces 3 lignes.
+
+**Écrans de fin bsport (lu dans le code public de bsport le 19/12/2026, pas testé avec un vrai achat)** : aucune redirection
+vers une page du site. Réservation : « Bonne séance ! » ; achat : « Paiement confirmé ! ». Dans la fenêtre ouverte sur le site,
+« Retour au calendrier » et « Mes cartes de cours » ferment la fenêtre ; « Mes réservations » ouvre les réservations dans la fenêtre.
+
 ## Modèles créés le 04/12/2026 (42 + la réservation)
 
 Tous nommés « Le Patio · <catégorie> · <e-mail> » (Marketing › Modèles › Personnalisé). Textes réécrits : vouvoiement,
