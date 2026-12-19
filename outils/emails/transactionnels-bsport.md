@@ -38,6 +38,10 @@ impossible dans un e-mail), capture de la carte Google du site, `outils/emails/c
 vers une page du site. Réservation : « Bonne séance ! » ; achat : « Paiement confirmé ! ». Dans la fenêtre ouverte sur le site,
 « Retour au calendrier » et « Mes cartes de cours » ferment la fenêtre ; « Mes réservations » ouvre les réservations dans la fenêtre.
 
+**Encart « Infos pratiques » sur l'écran de fin (19/12/2026)** : `commun/entete.js` (fin du fichier) écoute le message
+`PAYMENT_SUCCESS` de bsport et pose par-dessus la fenêtre un encart vers /#infos-pratiques. Testé en simulant le message ;
+à vérifier avec une vraie réservation, un vrai achat et un abonnement (position par rapport aux boutons de bsport).
+
 ## Modèles créés le 04/12/2026 (42 + la réservation)
 
 Tous nommés « Le Patio · <catégorie> · <e-mail> » (Marketing › Modèles › Personnalisé). Textes réécrits : vouvoiement,

@@ -172,3 +172,15 @@ body > div:has(> button[title="Mon panier"], > button[title="My basket"]):not(.f
   font:400 10px/1.2 "Inter",system-ui,sans-serif;letter-spacing:.02em;opacity:.9;text-shadow:0 1px 3px rgba(0,0,0,.55);max-width:calc(100% - 20px);text-align:right}
 .photo-nc-oval{right:50%;transform:translateX(50%);bottom:5%;max-width:62%;text-align:center}
 .hero > .photo-nc{right:18px;bottom:14px}
+
+/* encart « Infos pratiques » posé par-dessus la fenêtre bsport après une réservation ou un achat (commun/entete.js) */
+.infos-fin{position:fixed;left:50%;bottom:max(16px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:10002;
+  box-sizing:border-box;width:max-content;max-width:calc(100% - 24px);display:flex;align-items:center;gap:18px;
+  padding:12px 10px 12px 22px;border-radius:18px;background:#F3EFE5;border:1px solid #E4DCC6;
+  box-shadow:0 10px 34px rgba(34,34,34,.22);color:#222;font-family:"Inter",system-ui,sans-serif}
+.infos-fin p{margin:0;font-size:13px;line-height:1.4;color:#574325}
+.infos-fin b{display:block;font-size:15px;font-weight:500;color:#222}
+.infos-fin a{flex:none;background:#5E530E;color:#FDFCF9;text-decoration:none;font-size:14px;font-weight:500;line-height:1;padding:14px 20px;border-radius:999px}
+.infos-fin button{flex:none;width:36px;height:36px;margin-left:-10px;padding:0;border:0;background:none;color:#574325;font-size:22px;line-height:1;cursor:pointer}
+.infos-fin a:focus-visible,.infos-fin button:focus-visible{outline:2px solid #5E530E;outline-offset:2px}
+@media (max-width:480px){.infos-fin{width:calc(100% - 24px);gap:12px;padding-left:16px;justify-content:space-between}.infos-fin a{padding:14px 16px}}

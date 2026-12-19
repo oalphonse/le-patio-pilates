@@ -151,3 +151,32 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', poser); else poser();
 })();
+
+/* Encart « Infos pratiques » après une réservation ou un achat (demandé le 19/12/2026).
+   L'écran de fin est affiché par bsport dans un cadre (iframe) qu'on ne peut pas modifier. Mais bsport envoie à la page
+   le message { source:'bsport', type:'PAYMENT_SUCCESS' } à l'affichage de cet écran, réservation sans paiement comprise :
+   on pose alors notre encart par-dessus la fenêtre, en bas. Le message peut aussi arriver si l'opération a échoué
+   (même écran, texte d'erreur) : l'encart ne doit donc jamais dire que la réservation est confirmée.
+   Le lien s'ouvre dans un nouvel onglet pour ne pas faire perdre l'écran de fin. */
+(function(){
+  const script=document.currentScript; if(!script) return;
+  const lien=new URL('../#infos-pratiques',script.src).href;
+  const EN=/^en/i.test(document.documentElement.lang);
+  let encart=null;
+  function montrer(){
+    if(encart&&encart.isConnected) return;
+    encart=document.createElement('div');
+    encart.className='infos-fin'; encart.setAttribute('role','status');
+    encart.innerHTML='<p><b></b><span></span></p><a target="_blank" rel="noopener"></a><button type="button">×</button>';
+    encart.querySelector('b').textContent=EN?'Coming to the studio':'Venir au studio';
+    encart.querySelector('span').textContent=EN?'Address, access and parking':'Adresse, accès et parking';
+    const a=encart.querySelector('a'); a.href=lien; a.textContent=EN?'Practical info':'Infos pratiques';
+    const x=encart.querySelector('button'); x.setAttribute('aria-label',EN?'Close':'Fermer');
+    x.addEventListener('click',()=>encart.remove());
+    document.body.appendChild(encart);
+  }
+  window.addEventListener('message',e=>{
+    if(e.origin!=='https://backoffice.bsport.io') return;
+    const d=e.data; if(d&&d.source==='bsport'&&d.type==='PAYMENT_SUCCESS') montrer();
+  });
+})();
