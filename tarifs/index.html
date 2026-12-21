@@ -221,6 +221,13 @@ function MountBsportWidget(config, repeat = 1) {
             <p class="squelette__lent" data-squelette-lent hidden>L'offre met plus de temps que prévu à s'afficher. <a href="https://backoffice.bsport.io/c/7023/booking/" rel="noopener">Acheter directement sur bsport</a>.</p>
           </div>
           <div id="bsport-widget-premiere-seance" class="bsport-widget" data-num="C51"></div>
+          <!-- Montré à la place du coupon quand bsport ne propose pas l'offre à la personne connectée
+               (déjà cliente : l'offre est réservée à une première venue) ; voir le script plus bas. -->
+          <div class="offre-bs-deja" id="offre-bs-deja" hidden>
+            <p class="offre-bs-deja__titre">Offre réservée à une première venue</p>
+            <p>Vous êtes déjà venu·e au Patio ? Choisissez une séance à l'unité ou un forfait.</p>
+            <a class="offre-bs-deja__btn" href="#formules">Voir les séances et forfaits</a>
+          </div>
         </div>
       </div>
     </div>
@@ -246,14 +253,31 @@ function MountBsportWidget(config, repeat = 1) {
           "hidePaymentCombo": true
         }
       }
-    })
+    });
+    /* Si bsport n'envoie pas le pack 817521 (personne connectée déjà cliente), le coupon resterait vide :
+       on montre alors #offre-bs-deja à la place. Décidé une fois les cartes là et stables 1,5 s. */
+    (function(){
+      var w = document.getElementById('bsport-widget-premiere-seance'), deja = document.getElementById('offre-bs-deja');
+      if(!w || !deja) return;
+      var t;
+      function verifier(){
+        clearTimeout(t);
+        if(!w.querySelector('[id^="payment-pack-button-container-"]')) return;
+        t = setTimeout(function(){
+          var absente = !w.querySelector('#payment-pack-button-container-817521');
+          deja.hidden = !absente;
+          w.classList.toggle('offre-bs-absente', absente);
+        }, 1500);
+      }
+      new MutationObserver(verifier).observe(w, {childList:true, subtree:true});
+    })();
   </script>
 
   <!-- Formules : widgets Cartes (packs) et Abonnement, achat en direct.
        Habillage « Carte des prix » (retenu le 14/11) : commun/bsport-formules.css -->
   <link rel="stylesheet" href="../commun/bsport-formules.css">
   <link rel="stylesheet" href="../commun/bsport-squelette.css">
-  <section class="fo" aria-label="Formules" data-num="S20">
+  <section class="fo" id="formules" aria-label="Formules" data-num="S20">
     <div class="wrap">
       <div class="fo-head">
         <div class="eyebrow" data-num="T145">Nos formules</div>
