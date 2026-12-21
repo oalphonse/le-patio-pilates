@@ -109,6 +109,27 @@
   /* bsport bloque le défilement pendant sa fenêtre (body style="overflow:hidden"), puis à la fermeture pose
      overflow:auto au lieu de rendre la main : le <body> devient une zone de défilement interne et l'en-tête
      (sticky) ne suit plus. On retire ce overflow:auto dès qu'il apparaît (le overflow-x:clip des pages revient). */
+  /* Clic sur le lien bonhomme de secours (affiché tant que le bouton bsport n'est pas prêt, ou pendant que bsport
+     le recrée, par exemple juste après une connexion) : on ne quitte PAS le site. On clique à sa place sur le
+     bouton bsport s'il existe (fenêtre de connexion ou menu), en l'attendant jusqu'à 5 s s'il charge encore ;
+     on ne suit le lien vers bsport que si le bouton n'arrive jamais (signalé le 21/12/2026). */
+  function rondBsport(){
+    const b=(bloc&&bloc.isConnected)?bloc:blocFlottant();
+    const rond=b&&b.querySelector(':scope > button:last-child');
+    if(!rond) return null;
+    habiller(b); suivre();
+    return rond;
+  }
+  place.addEventListener('click',e=>{
+    const lien=e.target.closest('a.compte'); if(!lien||e.ctrlKey||e.metaKey||e.shiftKey) return;
+    e.preventDefault();
+    if(place.dataset.attente) return;
+    place.dataset.attente='1';
+    attendre(rondBsport,50).then(rond=>{
+      delete place.dataset.attente;
+      if(rond) rond.click(); else window.location.href=lien.href;
+    });
+  });
   new MutationObserver(()=>{ if(document.body.style.overflow==='auto') document.body.style.removeProperty('overflow'); })
     .observe(document.body,{attributes:true,attributeFilter:['style']});
   if(document.readyState==='complete') installer(); else window.addEventListener('load',installer);
