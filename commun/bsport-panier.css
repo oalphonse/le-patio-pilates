@@ -6,3 +6,11 @@
 .btn-panier[aria-busy="true"] .btn-panier__ico{animation:btnPanier 1s ease-in-out infinite}
 @keyframes btnPanier{50%{transform:translateY(-2px)}}
 @media (prefers-reduced-motion:reduce){.btn-panier[aria-busy="true"] .btn-panier__ico{animation:none}}
+
+/* Offre non proposée par bsport à la personne connectée (déjà cliente) : message à la place du bouton (bsport-panier.js) */
+.btn-panier-deja{flex:1 1 100%;display:grid;gap:8px;justify-items:start;padding:18px 20px;border-radius:16px;background:var(--paper,#FDFCF9);border:1px solid var(--sand-2,#E6DEC7)}
+.btn-panier-deja[hidden]{display:none}
+.btn-panier-deja p{margin:0;color:var(--brown,#574325);font-size:15px;line-height:1.5}
+.btn-panier-deja .btn-panier-deja__titre{color:var(--ink);font-size:19px;font-weight:500;line-height:1.25}
+.btn-panier-deja .btn{margin-top:6px}
+.btn-panier[hidden]{display:none!important}
