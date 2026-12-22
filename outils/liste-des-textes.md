@@ -266,7 +266,7 @@
 - 4-T80 : Résiliation de l'abonnement
 - 4-T81 : Abonnement au mois : sans frais, en ligne depuis votre espace membre. Les mensualités restent dues jusqu'à la fin des 6 mois d'engagement ; ensuite, vous arrêtez quand vous voulez. À l'année : payé en une fois, sans remboursement.
 - 4-T82 : Parrainage
-- 4-T83 : Pour le parrain : 15 € de crédit. Pour le filleul : 5 € de remise sur l'offre de bienvenue et 10 € sur le premier forfait ou abonnement.
+- 4-T83 : Pour le parrain : 10 € de crédit. Pour le filleul : 10 € de remise sur un achat d'au moins 35 €, dans le mois qui suit son inscription.
 - 4-T84 : Paiement
 - 4-T85 : Toutes les formules s'achètent en ligne, sur notre site ou l'application Le Patio.
 - 4-T109 : 43 avenue Félix Louat 60300 Senlis Y aller →
@@ -402,7 +402,7 @@
 - 12-A51 : Puis-je geler ou résilier mon abonnement ?
 - 12-A52 : Abonnement au mois : un mois de gel est inclus chaque année ; demandez-le au moins une semaine avant le mois concerné (un mois en cours ne peut pas être gelé). La résiliation est sans frais : les mensualités restent dues jusqu'à la fin des 6 mois d'engagement, puis l'abonnement continue de mois en mois et s'arrête quand vous voulez, avec un préavis d'un mois. Pour résilier, c'est en ligne, depuis votre espace membre (« Mon compte ») : Mes souscriptions, « Voir détails » sur l'abonnement, puis « Se désabonner » et confirmer. Abonnement à l'année : payé en une fois avec 1 mois offert, il ne se gèle pas et n'est pas remboursable en cas d'arrêt.
 - 12-A53 : Y a-t-il un parrainage ?
-- 12-A54 : Oui : le parrain reçoit 15 € de crédit ; le filleul a 5 € de remise sur l'offre de bienvenue et 10 € sur son premier forfait ou abonnement.
+- 12-A54 : Oui : le parrain reçoit 10 € de crédit ; le filleul a 10 € de remise sur un achat d'au moins 35 €, à utiliser dans le mois qui suit son inscription.
 - 12-A55 : Que se passe-t-il si j'arrive en retard ?
 - 12-A56 : Nous acceptons un retard de 10 minutes au plus : vous profitez ainsi au moins d'une partie de l'échauffement. Au-delà, nous ne pouvons pas vous accueillir, pour votre sécurité : l'échauffement prépare les muscles et les articulations au travail sur le Reformer, et un cours sans échauffement expose à des blessures. Pensez à arriver 5 minutes avant le début du cours.
 - 12-A57 : Y a-t-il un âge minimum ?
@@ -500,7 +500,7 @@
 - 8-T18 : Les cours se réservent en ligne, dans la limite des places disponibles. Vous pouvez annuler un cours jusqu'à 24 h avant le début de la séance : la séance est alors recréditée. Passé ce délai, tout cours réservé est dû, même si vous ne vous présentez pas.
 - 8-T19 : Le studio peut exceptionnellement annuler ou déplacer un cours (absence de la professeure, cas de force majeure) : la séance vous est alors recréditée.
 - 8-T20 : 8. Parrainage
-- 8-T21 : Le parrain reçoit 15 € de crédit. Le filleul bénéficie de 5 € de remise sur l'offre de bienvenue et de 10 € sur son premier forfait ou abonnement. [à préciser : conditions d’attribution du crédit au parrain]
+- 8-T21 : Le parrain reçoit 10 € de crédit. Le filleul bénéficie de 10 € de remise sur un achat d'au moins 35 €, à utiliser dans le mois qui suit son inscription. Le crédit du parrain lui est attribué dès le premier achat de son filleul.
 - 8-T22 : 9. Droit de rétractation
 - 8-T23 : [à faire valider] Conformément au Code de la consommation, vous disposez de 14 jours après l'achat d'un forfait ou d'un abonnement en ligne pour vous rétracter. Si vous avez demandé à commencer les cours avant la fin de ce délai, les séances déjà effectuées restent dues. Ce droit ne s'applique pas à la réservation d'un cours à une date déterminée.
 - 8-T24 : 10. Santé et règles du studio
