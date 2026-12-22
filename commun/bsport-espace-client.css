@@ -59,5 +59,16 @@
   .bsport-widget.bsport-widget[id] .bs-disconnected-status__content .bs-typography-body-lg{text-align:center!important}
   .bsport-widget.bsport-widget[id] .bs-disconnected-status__content .bs-typography-title-lg{font-size:26px!important}
   .bsport-widget.bsport-widget[id] .bs-disconnected-status__bottom-buttons{flex-direction:column-reverse!important;width:100%!important}
-  .bsport-widget.bsport-widget[id] .bs-fabrique-button-base-root{width:100%!important;justify-content:center!important}
+  /* boutons pleine largeur : seulement l'écran « déconnecté » (appliqué à tous les boutons, la règle écrasait
+     les onglets « À venir / Passé / Sur liste d'attente », écrits lettre par lettre à la verticale) */
+  .bsport-widget.bsport-widget[id] .bs-disconnected-status__root .bs-fabrique-button-base-root{width:100%!important;justify-content:center!important}
+  /* onglets (réservations, cartes…) : à la ligne si besoin, jamais coupés au milieu d'un mot */
+  .bsport-widget.bsport-widget[id] .bs-consumer-generic-filters__tabs{flex-wrap:wrap!important}
+  .bsport-widget.bsport-widget[id] .bs-consumer-generic-filters__tabs__tab{padding:0 16px!important;white-space:nowrap!important}
 }
+
+/* Menu de l'espace client (bouton « Menu ») : volet plein écran de bsport sans z-index, il passait sous notre
+   en-tête collé (z-index 50) et son haut (nom, flèche de retour) était caché. Le bonhomme de l'en-tête est masqué
+   tant que le volet est ouvert (voir aussi commun/entete.css pour les fenêtres bsport). */
+.bsport-widget.bsport-widget[id] .bs-navigation-side-drawer__root--widget{z-index:1250!important}
+body:has(.bs-navigation-side-drawer__root--widget:not(.bs-navigation-side-drawer__root--hidden)) .fab-bsport{visibility:hidden!important}

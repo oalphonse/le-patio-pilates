@@ -67,6 +67,17 @@ body > div:has(> button[title="Mon panier"], > button[title="My basket"]):not(.f
 .fab-bsport > button:not(:last-child) > span[class*="MuiBadge-root"]{position:relative!important}
 .fab-bsport > button:not(:last-child) svg{width:18px!important;height:18px!important}
 
+/* Fenêtre bsport ouverte (panier, connexion, réservation…) : le bonhomme et sa pastille panier (z-index 9999) restaient
+   par-dessus, flottant au milieu de la barre du haut de la fenêtre sur mobile. On le masque tant qu'elle est ouverte. */
+body:has(.bsport-user-interaction-modal__container) .fab-bsport{visibility:hidden!important}
+/* Sur mobile la fenêtre bsport est plein écran : barre du haut moins haute (75 → 56 px) et contenu (panier, paiement)
+   décollé des bords de l'écran (bsport ne laisse que 8 px) */
+@media (max-width:600px){
+  .bsport-user-interaction-modal__topBar{height:56px!important;min-height:0!important;align-items:center!important}
+  .bsport-user-interaction-modal__closeIcon{padding:8px!important}
+  .bsport-user-interaction-modal__iframe{box-sizing:border-box!important;padding:0 8px!important}
+}
+
 /* Les widgets bsport de service sont montés hors de l'écran : seules leurs fenêtres s'affichent */
 .compte-widget{position:fixed!important;left:-10000px;top:0;width:240px;height:80px;overflow:hidden}
 
