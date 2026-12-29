@@ -201,6 +201,10 @@ form.cform h3{grid-column:1/-1;font-size:26px}
 .consent input{width:18px;height:18px;accent-color:var(--olive)}
 form.cform .btn{grid-column:1/-1;justify-self:start}
 .form-ok{grid-column:1/-1;font-size:14px;color:var(--olive)}
+.form-ok.erreur{color:#9a3b26}
+.form-ok a{color:inherit}
+.piege{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+form.cform .btn[disabled]{opacity:.6;cursor:default;transform:none}
 @media (max-width:1000px){.contact .wrap{grid-template-columns:1fr;gap:40px}}
 @media (max-width:640px){.contact .wrap{padding-block:32px}form.cform{grid-template-columns:1fr;padding:26px 20px}}
 
@@ -274,10 +278,11 @@ form.cform .btn{grid-column:1/-1;justify-self:start}
       <div class="field" data-num="F03"><label for="c-mail">E-mail</label><input id="c-mail" name="email" type="email" autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="vous@exemple.fr" required></div>
       <div class="field full" data-num="F04"><label for="c-objet">Objet</label>
         <select id="c-objet" name="objet"><option value="">Choisissez un sujet : première séance, abonnement, autre…</option><option>Première séance</option><option>Abonnement</option><option>Forfait</option><option>Autre</option></select></div>
-      <div class="field full" data-num="F05"><label for="c-msg">Message</label><textarea id="c-msg" name="message" placeholder="Votre message…"></textarea></div>
+      <div class="field full" data-num="F05"><label for="c-msg">Message</label><textarea id="c-msg" name="message" placeholder="Votre message…" maxlength="5000" required></textarea></div>
+      <div class="piege" aria-hidden="true"><label>Ne pas remplir <input type="text" name="site_web" tabindex="-1" autocomplete="off"></label></div>
       <label class="consent" data-num="F06"><input type="checkbox" id="c-ok" required> J'accepte que mes données soient utilisées pour répondre à ma demande.</label>
       <button class="btn btn-olive" type="submit" data-num="B03">Envoyer le message</button>
-      <p class="form-ok" id="form-ok" hidden data-num="T07"></p>
+      <p class="form-ok" id="form-ok" role="status" hidden data-num="T07"></p>
     </form>
   </div>
 </section>
@@ -295,16 +300,33 @@ form.cform .btn{grid-column:1/-1;justify-self:start}
   <div class="wrap copy"><span data-num="T117">© Le Patio Pilates Club · Senlis</span><span class="signature">Site réalisé par Fabian Le Maux - LEMAUX&amp;SCHODER</span></div>
 </footer>
 <script>
-document.getElementById('cform').addEventListener('submit',e=>{
-  e.preventDefault();const ok=document.getElementById('form-ok');
-  const f=e.currentTarget;
-  if(!f.querySelector('#c-nom').value||!f.querySelector('#c-mail').validity.valid||!f.querySelector('#c-ok').checked){ok.hidden=false;ok.textContent="Renseignez votre nom, un e-mail valide et cochez la case de consentement.";return;}
-  /* Pas de serveur d'envoi : on ouvre la messagerie du visiteur avec un e-mail prérempli pour contact@lepatio-pilates.fr */
+/* Adresse du script Google qui envoie le message à contact@lepatio-pilates.fr (code : outils/formulaire-contact/).
+   Tant qu'elle est vide, le formulaire ouvre la messagerie du visiteur. */
+const ENVOI_CONTACT='https://script.google.com/macros/s/AKfycbw5ZFOsqfH6V8I-pPd0KQBgsfmMsDYwdJ4K-DycNfHjo_Xjk_WAYqvKfUvuBmFp_Mjn/exec';
+document.getElementById('cform').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const f=e.currentTarget,info=document.getElementById('form-ok'),btn=f.querySelector('button[type=submit]');
   const v=s=>f.querySelector(s).value.trim();
-  const objet='[Site] '+(v('#c-objet')||'Demande')+' · '+v('#c-nom');
-  const corps=(v('#c-msg')||'')+'\n\n—\n'+v('#c-nom')+'\n'+v('#c-mail');
-  window.location.href='mailto:contact@lepatio-pilates.fr?subject='+encodeURIComponent(objet)+'&body='+encodeURIComponent(corps);
-  ok.hidden=false;ok.innerHTML='Votre messagerie s\'ouvre avec votre message : il ne reste qu\'à l\'envoyer. Rien ne s\'ouvre ? Écrivez-nous directement à <a href="mailto:contact@lepatio-pilates.fr">contact@lepatio-pilates.fr</a>.';
+  const dire=(html,erreur)=>{info.hidden=false;info.classList.toggle('erreur',!!erreur);info.innerHTML=html;};
+  if(btn.disabled)return;
+  if(!v('#c-nom')||!v('#c-mail')||!f.querySelector('#c-mail').validity.valid||!v('#c-msg')||!f.querySelector('#c-ok').checked){
+    dire('Renseignez votre nom, un e-mail valide et votre message, puis cochez la case de consentement.',true);return;}
+  const mailto='mailto:contact@lepatio-pilates.fr?subject='+encodeURIComponent('[Site] '+(v('#c-objet')||'Demande')+' · '+v('#c-nom'))
+    +'&body='+encodeURIComponent(v('#c-msg')+'\n\n—\n'+v('#c-nom')+'\n'+v('#c-mail'));
+  if(!ENVOI_CONTACT){
+    window.location.href=mailto;
+    dire('Votre messagerie s\'ouvre avec votre message : il ne reste qu\'à l\'envoyer. Rien ne s\'ouvre ? Écrivez-nous directement à <a href="mailto:contact@lepatio-pilates.fr">contact@lepatio-pilates.fr</a>.');
+    return;}
+  const texte=btn.textContent;btn.disabled=true;btn.textContent='Envoi en cours…';info.hidden=true;
+  try{
+    const rep=await fetch(ENVOI_CONTACT,{method:'POST',body:new URLSearchParams(new FormData(f))});
+    if(!(await rep.json()).ok)throw new Error('refus');
+    f.reset();
+    dire('Merci, votre message est bien envoyé. Nous vous répondrons par e-mail.');
+  }catch(err){
+    dire('Votre message n\'a pas pu être envoyé. Réessayez dans un instant ou écrivez-nous à <a>contact@lepatio-pilates.fr</a>.',true);
+    info.querySelector('a').href=mailto;
+  }finally{btn.disabled=false;btn.textContent=texte;}
 });
 </script>
 <script src="../commun/entete.js?v=2"></script>
