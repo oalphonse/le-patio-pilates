@@ -70,15 +70,17 @@ body > div:has(> button[title="Mon panier"], > button[title="My basket"]):not(.f
 /* Fenêtre bsport ouverte (panier, connexion, réservation…) : le bonhomme et sa pastille panier (z-index 9999) restaient
    par-dessus, flottant au milieu de la barre du haut de la fenêtre sur mobile. On le masque tant qu'elle est ouverte. */
 body:has(.bsport-user-interaction-modal__container) .fab-bsport{visibility:hidden!important}
-/* Taille de la fenêtre bsport : au-delà de 600 px de large, bsport la limite à une taille calculée par son script
+/* Taille de la fenêtre bsport : au-delà de 680 px de large, bsport la limite à une taille calculée par son script
    (293 × 633 px sur un écran de 700 px de large) : panier écrasé, nom du client sur trois lignes, bande vide à droite.
-   On impose une fenêtre de 560 px de large (moins sur un écran étroit) sur presque toute la hauteur ; en dessous de
-   600 px, plein écran sans arrondi. */
-@media (min-width:600px){
-  .bsport-user-interaction-modal__innerContainer{flex:none!important;width:min(560px,calc(100vw - 48px))!important;max-width:none!important;
+   On impose une fenêtre de 640 px de large sur presque toute la hauteur ; en dessous, plein écran sans arrondi.
+   NE PAS descendre sous 600 px de large ni dépasser 930 px : la page « Mon Profil » de bsport se superpose quand sa
+   fiche fait moins de 500 px (leur CSS lui donne alors une hauteur fixe de 100 px : « height:100px » dans
+   @container bsConsumerSummaryCard (width<500px)), et passe sur deux colonnes trop étroites à partir de 930 px. */
+@media (min-width:680px){
+  .bsport-user-interaction-modal__innerContainer{flex:none!important;width:min(640px,calc(100vw - 40px))!important;max-width:none!important;
     height:min(880px,calc(100dvh - 48px))!important;max-height:none!important}
 }
-@media (max-width:599.98px){
+@media (max-width:679.98px){
   .bsport-user-interaction-modal__innerContainer{width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;border-radius:0!important}
 }
 /* Sur mobile la fenêtre bsport est plein écran : barre du haut moins haute (75 → 56 px) et contenu (panier, paiement)
@@ -87,6 +89,15 @@ body:has(.bsport-user-interaction-modal__container) .fab-bsport{visibility:hidde
   .bsport-user-interaction-modal__topBar{height:56px!important;min-height:0!important;align-items:center!important}
   .bsport-user-interaction-modal__closeIcon{padding:8px!important}
   .bsport-user-interaction-modal__iframe{box-sizing:border-box!important;padding:0 8px!important}
+}
+/* « Mon Profil » sur téléphone : même défaut bsport (voir plus haut), et l'écran est trop étroit pour l'éviter. On donne
+   au cadre 584 px de large (fiche de 500 px au moins) et on le réduit à la largeur de l'écran. Seulement pour cette page :
+   à retirer quand bsport aura corrigé son CSS. --reduc = largeur de l'écran / 584 (tan(atan2()) : division de longueurs). */
+@media (max-width:599.98px){
+  .bsport-user-interaction-modal__topBar:has(+ .bsport-user-interaction-modal__iframe[src*="profile"]){flex:none!important}
+  .bsport-user-interaction-modal__iframe[src*="profile"]{--reduc:tan(atan2(100vw,584px));flex:none!important;padding:0!important;
+    width:584px!important;max-width:none!important;height:calc((100dvh - 56px) / var(--reduc))!important;
+    transform:scale(var(--reduc))!important;transform-origin:0 0!important}
 }
 
 /* Les widgets bsport de service sont montés hors de l'écran : seules leurs fenêtres s'affichent */
