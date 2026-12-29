@@ -30,7 +30,7 @@ function doPost(e) {
       to: DESTINATAIRE,
       replyTo: email,
       name: 'Site Le Patio',
-      subject: '[Site] ' + objet + ' · ' + nom,
+      subject: 'Formulaire de contact · ' + objet + ' · ' + nom,
       body: message + '\n\n—\n' + nom + '\n' + email
     });
     return reponse(true);
