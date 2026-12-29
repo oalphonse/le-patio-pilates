@@ -311,7 +311,7 @@ document.getElementById('cform').addEventListener('submit',async e=>{
   if(btn.disabled)return;
   if(!v('#c-nom')||!v('#c-mail')||!f.querySelector('#c-mail').validity.valid||!v('#c-msg')||!f.querySelector('#c-ok').checked){
     dire('Renseignez votre nom, un e-mail valide et votre message, puis cochez la case de consentement.',true);return;}
-  const mailto='mailto:contact@lepatio-pilates.fr?subject='+encodeURIComponent('Formulaire de contact · '+(v('#c-objet')||'Demande')+' · '+v('#c-nom'))
+  const mailto='mailto:contact@lepatio-pilates.fr?subject='+encodeURIComponent('[Formulaire de contact] '+(v('#c-objet')||'Demande')+' · '+v('#c-nom'))
     +'&body='+encodeURIComponent(v('#c-msg')+'\n\n—\n'+v('#c-nom')+'\n'+v('#c-mail'));
   if(!ENVOI_CONTACT){
     window.location.href=mailto;

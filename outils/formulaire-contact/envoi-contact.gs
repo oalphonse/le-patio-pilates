@@ -29,8 +29,8 @@ function doPost(e) {
     MailApp.sendEmail({
       to: DESTINATAIRE,
       replyTo: email,
-      name: 'Site Le Patio',
-      subject: 'Formulaire de contact · ' + objet + ' · ' + nom,
+      name: 'Client Le Patio',
+      subject: '[Formulaire de contact] ' + objet + ' · ' + nom,
       body: message + '\n\n—\n' + nom + '\n' + email
     });
     return reponse(true);
