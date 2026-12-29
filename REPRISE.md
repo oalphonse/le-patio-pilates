@@ -67,7 +67,7 @@
 - Proposé, sans réponse : remplacer les autres logos du site (500 px, un peu flous) par la version HD `logo/logo-le-patio-hd.png`.
 - À vérifier avec bsport : le widget leads ajoute-t-il aussi le tag « Newsletter » ; e-mail du studio dans Paramètres › Général.
 - Liste plus ancienne (novembre) : § « Où on en est (14/11) », § « Demandes notées » (abonnements à l'année, places restantes sur le planning, photo de fond de Tarifs, propositions mobiles) et § « Autres points ouverts » de PASSATION.md.
-- **Référencement coupé (`noindex`)** sur tout le site pendant la relecture : à retirer au lancement (§ Référencement).
+- **Référencement ouvert le 29/12/2026** : `noindex` retiré ; restent la Search Console et la fiche Google Business (§ Référencement).
 
 ## Fichiers utiles
 

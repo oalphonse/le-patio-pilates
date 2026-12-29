@@ -10,7 +10,7 @@ Site statique (HTML/CSS/JS, sans framework ni build). Chaque sous-page est un do
 
 **Tous les commits du 14/11 sont poussés sur GitHub** (le VPS pousse désormais lui-même, voir Versionnement).
 
-**⚠️ Référencement coupé (`noindex`) sur tout le site pendant la relecture : à retirer au lancement, voir « Référencement ».**
+**Site visible par Google depuis le 29/12/2026 (`noindex` retiré des 11 pages). Fichiers internes exclus du site en ligne par `_config.yml`.**
 
 Fait les 13 et 14/11 (détails dans « Widgets bsport sur le site ») :
 - **Planning** : calendrier bsport à la place de notre grille, couleur olive foncé, séances en colonnes Matin | Midi | Soir, bloc samedi / dimanche « Ça m'intéresse plutôt… » (inscription bsport avec tags).
@@ -272,14 +272,8 @@ En attendant :
 
 ## Référencement (préparé le 13/11)
 
-> ⚠️ **RÉFÉRENCEMENT COUPÉ PENDANT LA RELECTURE (depuis le 14/11)** : chaque page porte
-> `<meta name="robots" content="noindex, nofollow"><!-- RELECTURE : à retirer au lancement … -->`
-> pour que Google ne l'affiche pas pendant que des proches relisent le site. **À retirer au lancement**, sinon
-> le site reste invisible sur Google :
-> `grep -rl 'RELECTURE : à retirer' --include=*.html . | xargs sed -i '/RELECTURE : à retirer/d'`
-> (le `noindex` sans ce commentaire, sur `/espace-client/`, reste).
-> Ne pas bloquer `robots.txt` à la place : Google ne verrait plus le `noindex`. Pas de Search Console ni de lien
-> public (Instagram…) vers le site avant le lancement.
+> **Référencement ouvert le 29/12/2026** : `noindex` retiré des 11 pages (`/espace-client/`, page de test, le garde).
+> `_config.yml` exclut du site en ligne `PASSATION.md`, `REPRISE.md`, `outils/`, `versions/`, `donnees/`, `instagram/`, `serveur.py` : y ajouter tout nouveau fichier interne. Ils restent visibles dans le dépôt GitHub, qui est public.
 
 Objectif : sortir sur « Pilates Senlis » et « Pilates Chantilly ».
 

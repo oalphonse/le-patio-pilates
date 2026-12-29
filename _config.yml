@@ -1,0 +1,10 @@
+# Réglages de publication GitHub Pages.
+# Fichiers de travail gardés dans le dépôt mais absents du site en ligne.
+exclude:
+  - PASSATION.md
+  - REPRISE.md
+  - outils
+  - versions
+  - donnees
+  - instagram
+  - serveur.py
